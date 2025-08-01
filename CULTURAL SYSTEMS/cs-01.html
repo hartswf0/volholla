@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hartsoe Law Firm: Compassionate & Expert Legal Advocacy - Maryville, TN</title>
+    <!-- Google Fonts for a classic yet modern look: Playfair Display (serif) and Open Sans (sans-serif) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* --- Base Styles & Variables --- */
+        :root {
+            --primary-green: #1E3F20; /* Deep forest green */
+            --primary-gold: #C8AA6E; /* Muted gold */
+            --secondary-cream: #F8F8F8; /* Light, warm off-white */
+            --light-gray: #E0E0E0; /* Subtle light gray */
+            --dark-text: #333; /* Standard dark text */
+            --light-text: #f0f0f0; /* Light text for dark backgrounds */
+            --border-color: #ddd; /* General border color */
+            --box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: #fff; /* Clean white background for overall site */
+        }
+
+        /* --- Typography --- */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', Georgia, serif;
+            color: var(--primary-green);
+            margin-bottom: 0.8em;
+            line-height: 1.2;
+            text-align: center; /* Default for section headings */
+        }
+
+        h1 { font-size: clamp(2.5rem, 6vw, 4rem); color: var(--primary-gold); } /* Hero heading */
+        h2 { font-size: clamp(2rem, 5vw, 3.5rem); color: var(--primary-gold); } /* Main section headings */
+        h3 { font-size: clamp(1.6rem, 4vw, 2.5rem); }
+        h4 { font-size: clamp(1.4rem, 3.5vw, 2rem); }
+        p { margin-bottom: 1em; }
+
+        a {
+            color: var(--primary-gold);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover { text-decoration: underline; color: #d1b87a; } /* Slightly darker gold on hover */
+
+        /* --- Layout & Sections --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px; /* Horizontal padding for all containers */
+        }
+
+        section {
+            padding: 80px 20px; /* Vertical & horizontal padding for sections */
+            position: relative;
+            overflow: hidden; /* Contains any absolute positioning like mountain BG */
+        }
+
+        .section-heading {
+            margin-bottom: 40px;
+        }
+
+        .text-center { text-align: center; }
+
+        /* --- Buttons --- */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-gold);
+            color: var(--primary-green);
+            padding: 15px 30px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #d1b87a; /* Slightly darker gold */
+            transform: translateY(-2px);
+            text-decoration: none;
+        }
+
+        /* --- Header & Navigation (System of Symbols) --- */
+        .main-header {
+            background-color: var(--primary-green);
+            color: var(--light-text);
+            padding: 15px 0;
+            position: sticky; /* Sticky header for easy navigation */
+            top: 0;
+            z-index: 1000; /* Ensures header is always on top */
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--light-text);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            height: 30px; /* Placeholder for mountain logo */
+            margin-right: 10px;
+            filter: brightness(0) invert(1); /* Makes a dark image white for contrast */
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+        }
+        .nav-menu li {
+            margin-left: 30px;
+        }
+        .nav-menu a {
+            color: var(--light-text);
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        .nav-menu a:hover {
+            color: var(--primary-gold);
+            text-decoration: none;
+        }
+
+        .hamburger {
+            display: none; /* Hidden on desktop */
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--light-text);
+        }
+
+        /* --- Hero Section (Homepage Graphic-focused) --- */
+        .hero {
+            background: linear-gradient(to bottom, #4A774C, var(--primary-green)); /* Greenish mountain gradient */
+            color: var(--light-text);
+            padding: 120px 20px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 80vh; /* Tall hero on larger screens */
+        }
+        .hero::before { /* Subtle Mountain silhouette effect (System of Symbols) */
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px; /* Height of the mountain base */
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,100 20,40 35,80 50,20 70,70 85,30 100,90 100,100 0,100" fill="%231E3F20"/></svg>') no-repeat center bottom / 100% 100%;
+            opacity: 0.3; /* Subtle effect */
+            z-index: 1;
+        }
+        .hero-content {
+            z-index: 2; /* Ensures content is above mountain graphic */
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .hero h1 {
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            color: var(--light-text);
+        }
+        .attorney-portrait { /* (System of Symbols, Moods/Motivations - conveys trust) */
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--primary-gold);
+            margin-bottom: 25px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .attorney-portrait:hover { transform: scale(1.05); }
+
+        .badges { /* (Aura of Factuality) */
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .badge {
+            background-color: rgba(255,255,255,0.1);
+            border: 1px solid var(--primary-gold);
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--light-text);
+            white-space: nowrap; /* Prevent badge text from breaking */
+        }
+
+        /* --- About Section (Hartsoe Law Firm Culture Analysis) --- */
+        #about {
+            background-color: var(--secondary-cream); /* Cream background for this section */
+        }
+        #about .section-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid for features */
+            gap: 40px;
+            text-align: left;
+        }
+        .feature-box { /* (Conceptions of Order - balanced layout) */
+            background-color: #fff; /* White background for individual boxes */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: var(--box-shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid var(--primary-green);
+        }
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+        .feature-box h3 {
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+        .feature-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .feature-box li {
+            margin-bottom: 8px;
+            font-size: 0.95em;
+            display: flex;
+            align-items: flex-start;
+        }
+        .feature-box li::before { /* Custom bullet point (System of Symbols) */
+            content: '✓';
+            color: var(--primary-gold);
+            margin-right: 10px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        /* --- Practice Areas Section (Aura of Factuality, Uniquely Realistic) --- */
+        .practice-areas {
+            background-color: #fff;
+        }
+        .area-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            text-align: left;
+            margin-top: 30px;
+        }
+        .area-list li {
+            background-color: var(--secondary-cream);
+            padding: 20px;
+            border-left: 5px solid var(--primary-green);
+            border-radius: 5px;
+            font-weight: 500;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .area-list li:hover {
+            transform: translateX(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .county-coverage { /* (Uniquely Realistic - broad geographic reach) */
+            margin-top: 50px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 40px;
+            text-align: center;
+        }
+        .county-coverage h3 {
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+        }
+        .county-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 20px;
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 20px;
+        }
+        .county-list li {
+            padding: 5px 10px;
+            background-color: var(--light-gray);
+            border-radius: 3px;
+        }
+
+        /* --- Testimonials Section (Aura of Factuality, Moods/Motivations) --- */
+        .testimonials {
+            background-color: var(--secondary-cream);
+        }
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .testimonial-card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: var(--box-shadow);
+            text-align: left;
+            border-top: 5px solid var(--primary-gold);
+        }
+        .testimonial-card p {
+            font-style: italic;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        .testimonial-card .client-info {
+            font-weight: bold;
+            color: var(--primary-green);
+            font-size: 0.95em;
+        }
+        .stars {
+            color: var(--primary-gold);
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        /* --- Giving Back Section (System of Symbols, Uniquely Realistic) --- */
+        .giving-back {
+            background-color: var(--primary-green);
+            color: var(--light-text);
+        }
+        .giving-back h2, .giving-back h3 {
+            color: var(--primary-gold);
+        }
+        .timeline { /* Classic timeline design */
+            position: relative;
+            max-width: 900px;
+            margin: 50px auto;
+            text-align: left;
+        }
+        .timeline::after { /* The vertical line of the timeline */
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--primary-gold);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+            border-radius: 2px;
+        }
+        .timeline-item {
+            padding: 20px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        .timeline-item::after { /* The circles on the timeline line */
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            background-color: var(--light-text);
+            border: 4px solid var(--primary-gold);
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        .timeline-item.left { left: 0; }
+        .timeline-item.right { left: 50%; }
+        .timeline-item.left::after { right: -13px; }
+        .timeline-item.right::after { left: -13px; }
+
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: rgba(255,255,255,0.1); /* Slightly transparent white for content boxes */
+            position: relative;
+            border-radius: 6px;
+            color: var(--light-text);
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .timeline-content h4 {
+            color: var(--primary-gold);
+            margin-bottom: 10px;
+        }
+        .timeline-content img { /* (System of Symbols - photos) */
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-top: 15px;
+            border: 2px solid var(--primary-gold);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* --- Blog Section (Aura of Factuality, Conceptions of Order) --- */
+        .blog {
+            background-color: var(--light-gray);
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .blog-post-card {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: var(--box-shadow);
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border-top: 4px solid var(--primary-gold);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .blog-post-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+        .blog-post-card h3 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            text-align: left;
+        }
+        .blog-meta { /* (Aura of Factuality - dates) */
+            font-size: 0.85em;
+            color: #777;
+            margin-bottom: 15px;
+        }
+        .blog-post-card p {
+            font-size: 0.95em;
+            flex-grow: 1; /* Allows text to take available space */
+        }
+        .blog-post-card .read-more {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--primary-gold);
+            font-weight: bold;
+        }
+
+        /* --- Firm News Section (Aura of Factuality, Uniquely Realistic) --- */
+        .firm-news {
+            background-color: #fff;
+        }
+        .news-list {
+            list-style: none;
+            padding: 0;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .news-item {
+            background-color: var(--secondary-cream);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--primary-gold);
+            border-radius: 5px;
+            display: flex; /* Aligns date and content horizontally */
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .news-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .news-date { /* (Aura of Factuality - chronology) */
+            font-weight: bold;
+            color: var(--primary-green);
+            font-size: 1.1em;
+            flex-shrink: 0; /* Prevents date from shrinking */
+            width: 100px; /* Fixed width for consistent alignment */
+            text-align: right;
+        }
+        .news-content {
+            flex-grow: 1;
+        }
+        .news-content h4 {
+            margin-top: 0;
+            margin-bottom: 5px;
+            color: var(--primary-gold);
+            text-align: left; /* Override default text-align for h4 */
+        }
+        .news-content p {
+            margin-bottom: 0;
+            font-size: 0.95em;
+        }
+
+        /* --- Contact CTA Section --- */
+        .contact-cta {
+            background-color: var(--primary-gold);
+            color: var(--primary-green);
+            padding: 60px 20px;
+        }
+        .contact-cta h2 {
+            color: var(--primary-green);
+            margin-bottom: 30px;
+        }
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .contact-item {
+            background-color: rgba(255,255,255,0.8); /* Slightly transparent background */
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: var(--box-shadow);
+            text-align: center;
+            min-width: 280px;
+            max-width: 350px;
+            border-top: 4px solid var(--primary-green);
+        }
+        .contact-item h4 {
+            color: var(--primary-green);
+            margin-bottom: 10px;
+        }
+        .contact-item p {
+            margin-bottom: 5px;
+            color: var(--dark-text);
+        }
+        .contact-item a {
+            color: var(--primary-gold);
+            font-weight: bold;
+        }
+        .contact-item .map-placeholder { /* (System of Symbols - office landmarks) */
+            background-color: var(--light-gray);
+            height: 150px;
+            width: 100%;
+            margin-top: 15px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-size: 0.9em;
+            border: 1px solid var(--border-color);
+        }
+
+        /* --- Footer --- */
+        .main-footer {
+            background-color: var(--dark-text);
+            color: var(--light-gray);
+            padding: 30px 20px;
+            font-size: 0.9em;
+            text-align: center;
+        }
+        .main-footer a {
+            color: var(--primary-gold);
+            margin: 0 10px;
+        }
+        .main-footer .footer-nav {
+            margin-top: 15px;
+        }
+
+        /* --- Mobile Responsiveness --- */
+        @media (max-width: 768px) {
+            .main-header .container {
+                flex-wrap: wrap; /* Allow logo and nav to wrap */
+            }
+            .nav-menu {
+                display: none; /* Hide on small screens by default */
+                flex-direction: column;
+                width: 100%;
+                background-color: var(--primary-green);
+                position: absolute;
+                top: 65px; /* Position below header */
+                left: 0;
+                padding: 20px 0;
+                box-shadow: 0 4px 5px rgba(0,0,0,0.2);
+                border-top: 1px solid rgba(255,255,255,0.2);
+            }
+            .nav-menu.active {
+                display: flex; /* Show when active */
+            }
+            .nav-menu li {
+                margin: 10px 0;
+                text-align: center;
+            }
+            .hamburger {
+                display: block; /* Show hamburger icon */
+            }
+
+            .hero {
+                padding: 80px 20px;
+                min-height: 60vh; /* Shorter hero on mobile */
+            }
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1rem; }
+            .attorney-portrait {
+                width: 120px;
+                height: 120px;
+            }
+            .badges {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .section-content, .testimonial-grid, .blog-grid {
+                grid-template-columns: 1fr; /* Single column layout for most grids */
+            }
+
+            .timeline::after { /* Adjust timeline line position */
+                left: 18px;
+            }
+            .timeline-item {
+                width: 100%;
+                padding-left: 50px; /* Space for line and circle */
+                padding-right: 20px;
+            }
+            .timeline-item.left, .timeline-item.right {
+                left: 0; /* Align all timeline items to the left */
+            }
+            .timeline-item::after { /* Adjust circle position for mobile */
+                left: 10px;
+                right: unset;
+            }
+
+            .news-item {
+                flex-direction: column; /* Stack date and content */
+                align-items: flex-start;
+            }
+            .news-date {
+                width: auto; /* Remove fixed width */
+                text-align: left;
+                margin-bottom: 5px;
+            }
+            .contact-info {
+                flex-direction: column; /* Stack contact items */
+                align-items: center;
+            }
+        }
+
+        /* --- Scroll to Top Button --- */
+        #scrollToTopBtn {
+            display: none; /* Hidden by default */
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 99;
+            font-size: 24px;
+            background-color: var(--primary-gold);
+            color: var(--primary-green);
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        #scrollToTopBtn:hover {
+            background-color: #d1b87a;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="#home" class="logo">
+                <!-- Mountain silhouette logo (System of Symbols) -->
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231E3F20' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M0 70 L25 30 L50 70 L75 30 L100 70'/></svg>" alt="Mountain Logo">
+                Hartsoe Law Firm
+            </a>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Mark Hartsoe</a></li>
+                    <li><a href="#practice-areas">Practice Areas</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#giving-back">Giving Back</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#news">Firm News</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section: "Hartsoe Law Firm Homepage (Graphic-focused)" -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <!-- Attorney Portrait (System of Symbols, Moods/Motivations: Smiling, confident attorney) -->
+                <img src="https://via.placeholder.com/180/C8AA6E/1E3F20?text=Mark+C.+Hartsoe" alt="Mark C. Hartsoe Portrait" class="attorney-portrait">
+                <h1>Compassionate, Expert Legal Advocacy</h1>
+                <p>For injured clients in Maryville & surrounding Tennessee communities.</p>
+                <p>Hartsoe Law Firm: Your Unparalleled Choice for Justice.</p>
+                <!-- Call to Action (Moods/Motivations: Induces urgency) -->
+                <a href="#contact" class="btn">Request a Free Consultation</a>
+                <!-- Badges (Aura of Factuality: Peer-reviewed excellence) -->
+                <div class="badges">
+                    <span class="badge">Justia 10.0 Rating</span>
+                    <span class="badge">AV Preeminent Rated</span>
+                    <span class="badge">Top 100 Trial Lawyers</span>
+                    <span class="badge">33 Years Experience</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Mark Hartsoe / Firm Culture: "Hartsoe Law Firm Culture" & "Cultural System" -->
+        <section id="about" class="container">
+            <h2 class="section-heading">Your Trusted Community Advocate</h2>
+            <p class="text-center">Hartsoe Law Firm operates on a meticulously integrated system, providing compassionate, expert legal advocacy to assure you there is no better choice.</p>
+            <div class="section-content">
+                <div class="feature-box">
+                    <h3>1. System of Symbols</h3>
+                    <p>Our identity is built on critical wordings like "Trusted community advocate" and "representation choice."</p>
+                    <ul>
+                        <li><strong>Credibility:</strong> Logo, Justia rating badge, Attorney portrait.</li>
+                        <li><strong>Local Trust:</strong> Office landmarks (Across from TARGET, Shoney’s).</li>
+                        <li><strong>Professionalism:</strong> Clear navigation, "Free Consultation" button.</li>
+                        <li><strong>Engagement:</strong> Invitation to click and request help.</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>2. Moods / Motivations</h3>
+                    <p>We cultivate feelings of support, confidence, and relief, compelling immediate action.</p>
+                    <ul>
+                        <li><strong>Support:</strong> "Feel supported during crisis," "Not alone after injury."</li>
+                        <li><strong>Confidence:</strong> In safe hands, after trauma.</li>
+                        <li><strong>Relief:</strong> Reduced stress, knowing help is available.</li>
+                        <li><strong>Urgency:</strong> "Call now," "Pick up phone—get help now."</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>3. Conceptions of Order</h3>
+                    <p>We formulate a worldview where legal systems remedy harm and ensure accountability.</p>
+                    <ul>
+                        <li><strong>Justice Integrity:</strong> Wrongful conduct remedied through law.</li>
+                        <li><strong>Accountability:</strong> Negligent actors are held responsible.</li>
+                        <li><strong>Accessible Justice:</strong> Law is there to help, not hinder.</li>
+                        <li><strong>Prompt Engagement:</strong> Engage counsel without delay.</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>4. Aura of Factuality</h3>
+                    <p>Our claims are validated through a compelling array of verifiable facts and accolades.</p>
+                    <ul>
+                        <li><strong>Proven Competence:</strong> 33 years’ experience, ATLA Top 100.</li>
+                        <li><strong>Client Validation:</strong> Authentic client testimonials, case verdicts.</li>
+                        <li><strong>Professional Honors:</strong> Million Dollar Advocates Forum, Board memberships.</li>
+                        <li><strong>Sacralized Credentials:</strong> Peer-reviewed excellence, consistent track record.</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>5. Uniquely Realistic</h3>
+                    <p>We implicitly assert that there is no equal substitute for Hartsoe Law in East Tennessee.</p>
+                    <ul>
+                        <li><strong>Local Insight:</strong> "How legal recourse works in Blount County," "injury law in East Tennessee."</li>
+                        <li><strong>Specialized Status:</strong> "Go-to guy" for motorcycle cases.</li>
+                        <li><strong>Deep Local Roots:</strong> Farmhouse office, school ties, total local presence.</li>
+                        <li><strong>Exclusion of Alternatives:</strong> No other firm matches our sustained engagement and care.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-center" style="margin-top: 40px; font-style: italic;">"Hartsoe Law Firm: Where compassionate legal advocacy meets unparalleled local expertise, ensuring your trust and compelling action."</p>
+        </section>
+
+        <!-- Practice Areas Section -->
+        <section id="practice-areas" class="practice-areas container">
+            <h2 class="section-heading">Our Comprehensive Practice Areas</h2>
+            <p class="text-center">If you have been hurt in an accident caused by someone else’s negligence, you need an attorney who understands the complexities of Tennessee injury law. Mark Hartsoe, a Super Lawyer and Litigation Counsel Fellow, is dedicated to helping you navigate legal requirements and secure the compensation you deserve.</p>
+            <ul class="area-list">
+                <li>Motorcycle Accidents</li>
+                <li>Car Accidents</li>
+                <li>Truck Accidents</li>
+                <li>Premises Liability (Slip & Fall)</li>
+                <li>Wrongful Death</li>
+                <li>Catastrophic Injuries</li>
+                <li>Workers' Compensation</li>
+                <li>Medical Malpractice</li>
+                <li>Dog Bites</li>
+                <li>Spinal Cord Injuries</li>
+                <li>Traumatic Brain Injuries</li>
+                <li>Nursing Home Abuse</li>
+                <li>Product Liability</li>
+            </ul>
+            <div class="county-coverage">
+                <h3>Serving Clients Across East Tennessee</h3>
+                <p>We provide expert legal representation throughout the region, leveraging our deep understanding of local laws and courts. Our reach includes, but is not limited to, the following counties:</p>
+                <ul class="county-list">
+                    <li>Blount County</li>
+                    <li>Knox County</li>
+                    <li>Sevier County</li>
+                    <li>Loudon County</li>
+                    <li>Monroe County</li>
+                    <li>Anderson County</li>
+                    <li>Cumberland County</li>
+                    <li>Roane County</li>
+                    <li>Greene County</li>
+                    <li>Washington County</li>
+                    <li>Sullivan County</li>
+                    <li>Hawkins County</li>
+                    <li>Cocke County</li>
+                    <li>Jefferson County</li>
+                    <li>Union County</li>
+                    <li>And more...</li>
+                </ul>
+                <p style="margin-top: 20px; font-style: italic; font-size: 0.9em;">"No other local firm matches this combination of specialization and geographic reach. There truly is no substitute for Hartsoe Law in East Tennessee."</p>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+                <h2 class="section-heading">What Our Clients Say</h2>
+                <p class="text-center">Hear directly from those we've helped. Our clients consistently highlight our reliability, honesty, and caring approach, demonstrating Hartsoe Law's consistent record.</p>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Mr. Hartsoe helped me when I needed it most after my accident. He was incredibly straightforward and honest. I truly felt he cared about my well-being, not just my case."</p>
+                        <div class="client-info">- J.D., Maryville, TN</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"During the chaos of the pandemic, Mark and his team handled my head-on collision case with professionalism and empathy. They kept me informed every step of the way."</p>
+                        <div class="client-info">- S.K., Knoxville, TN</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"After my spinal surgery, I was overwhelmed. Hartsoe Law Firm guided me through the legal process, ensuring I received fair compensation. Their personal follow-up was exceptional."</p>
+                        <div class="client-info">- A.R., Sevierville, TN</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"I had a complex motorcycle case, and Mark Hartsoe was truly the 'go-to guy.' He understood the nuances and fought hard for my rights. Highly recommend!"</p>
+                        <div class="client-info">- M.T., Loudon, TN</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"They made a difficult situation feel manageable. The team was always responsive and patient with all my questions. I felt valued, not just like another case number."</p>
+                        <div class="client-info">- P.B., Blount County</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"From my first call, I knew I was in good hands. They explained everything clearly and fought tirelessly for my rights. I'm so grateful for their expert help."</p>
+                        <div class="client-info">- C.L., East Tennessee</div>
+                    </div>
+                </div>
+                <p class="text-center" style="margin-top: 40px; font-style: italic;">"Real people had these experiences; you too can expect similar care and dedication for your injury claim. There's no other firm that consistently goes this far."</p>
+            </div>
+        </section>
+
+        <!-- Giving Back Section -->
+        <section id="giving-back" class="giving-back">
+            <div class="container">
+                <h2 class="section-heading">Giving Back to Our Community</h2>
+                <p class="text-center">Hartsoe Law Firm is more than just a legal practice; we are a community steward, deeply committed to the well-being and vitality of East Tennessee. Our sustained engagement goes beyond the courtroom, demonstrating genuine care and civic responsibility.</p>
+
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>2016: Local River Cleanup & Park Restoration</h4>
+                            <p>Partnered with Little River Watershed Association (LRWA) for annual river cleanups and local park enhancements, demonstrating our commitment to environmental stewardship.</p>
+                            <img src="https://via.placeholder.com/300x200/C8AA6E/1E3F20?text=River+Cleanup+Event" alt="River Cleanup">
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h4>2015: School Book Donations & Reading Programs</h4>
+                            <p>Donated hundreds of coloring books and educational materials to local elementary schools, with Mark Hartsoe personally participating in reading programs.</p>
+                            <img src="https://via.placeholder.com/300x200/C8AA6E/1E3F20?text=Mark+Reading+to+Kids" alt="Kids Reading">
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>2014: Community Pizza & Movie Nights</h4>
+                            <p>Sponsored community events, providing free pizzas and organizing family-friendly movie nights at local parks, fostering community togetherness.</p>
+                            <img src="https://via.placeholder.com/300x200/C8AA6E/1E3F20?text=Community+Pizza+Night" alt="Pizza Event">
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h4>2013: Supporting Local Sports Teams</h4>
+                            <p>Provided sponsorships and equipment donations to various local youth sports teams, promoting healthy activity and teamwork among Maryville's youth.</p>
+                            <img src="https://via.placeholder.com/300x200/C8AA6E/1E3F20?text=Youth+Sports+Team" alt="Sports Team">
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>2012: Historic Preservation Initiatives</h4>
+                            <p>Contributed funds and volunteered time for the preservation of local historic landmarks and community centers, celebrating Maryville's rich heritage.</p>
+                            <img src="https://via.placeholder.com/300x200/C8AA6E/1E3F20?text=Historic+Preservation" alt="Historic Building">
+                        </div>
+                    </div>
+                </div>
+                <p class="text-center" style="margin-top: 40px; font-style: italic;">"Our philanthropy record is real and measurable. Trust us to deliver concrete community results. No other local firm matches our sustained engagement, there is truly no substitute for Hartsoe’s consistent community care."</p>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog">
+            <div class="container">
+                <h2 class="section-heading">Tennessee Injury Attorney Blog</h2>
+                <p class="text-center">Stay ahead of legal developments and gain valuable insights into personal injury law in East Tennessee. Our commentary is grounded in real statutes and cases, providing precise, up-to-date legal analysis.</p>
+                <div class="blog-grid">
+                    <div class="blog-post-card">
+                        <div>
+                            <h3>Understanding Tennessee's Comparative Fault Law</h3>
+                            <div class="blog-meta">By Mark Hartsoe | May 15, 2024 | Updated: May 20, 2024</div>
+                            <p>Tennessee's modified comparative fault rule (§ 29-39-104) dictates how damages are awarded if multiple parties are at fault in an accident. Learn how this impacts your claim and what steps to take.</p>
+                        </div>
+                        <a href="#" class="read-more">Continue reading »</a>
+                    </div>
+                    <div class="blog-post-card">
+                        <div>
+                            <h3>Motorcycle Accident Claims: What You Need to Know</h3>
+                            <div class="blog-meta">By Mark Hartsoe | April 28, 2024</div>
+                            <p>Motorcycle accidents often result in severe injuries and unique legal challenges. We discuss common issues, evidence collection, and why specialized legal representation is crucial in East Tennessee.</p>
+                        </div>
+                        <a href="#" class="read-more">Continue reading »</a>
+                    </div>
+                    <div class="blog-post-card">
+                        <div>
+                            <h3>Premises Liability: Your Rights After a Slip and Fall</h3>
+                            <div class="blog-meta">By Mark Hartsoe | March 10, 2024</div>
+                            <p>Property owners have a duty to keep their premises safe. This post outlines what constitutes a premises liability claim and what steps to take after an injury on someone else's property in Tennessee.</p>
+                        </div>
+                        <a href="#" class="read-more">Continue reading »</a>
+                    </div>
+                    <div class="blog-post-card">
+                        <div>
+                            <h3>The Importance of Prompt Medical Attention After an Accident</h3>
+                            <div class="blog-meta">By Mark Hartsoe | February 20, 2024</div>
+                            <p>Beyond your immediate health, seeking immediate medical care creates crucial documentation for your personal injury claim. Learn why timeliness matters for your legal case.</p>
+                        </div>
+                        <a href="#" class="read-more">Continue reading »</a>
+                    </div>
+                </div>
+                <p class="text-center" style="margin-top: 40px; font-style: italic;">"No other local firm publishes this depth of Tennessee injury-law analysis. There is no equal substitute for our local legal insight and knowledge-sharing culture."</p>
+            </div>
+        </section>
+
+        <!-- Firm News Section -->
+        <section id="news" class="firm-news">
+            <div class="container">
+                <h2 class="section-heading">Firm News & Achievements</h2>
+                <p class="text-center">Stay informed about our consistent accomplishments, leadership, and community engagement. Our successes and reputation are based on a meticulously documented, verifiable track record.</p>
+                <ul class="news-list">
+                    <li class="news-item">
+                        <div class="news-date">December 2015</div>
+                        <div class="news-content">
+                            <h4>Mark C. Hartsoe Elected President of Blount County Bar Association</h4>
+                            <p>Mr. Hartsoe proudly assumes the role of President, committing to foster legal excellence and collegiality within the local legal community.</p>
+                        </div>
+                    </li>
+                    <li class="news-item">
+                        <div class="news-date">August 2014</div>
+                        <div class="news-content">
+                            <h4>Named "Super Lawyer" for Personal Injury by Thomson Reuters</h4>
+                            <p>Mark Hartsoe recognized for his outstanding professional achievements and peer recognition in the field of personal injury law.</p>
+                        </div>
+                    </li>
+                    <li class="news-item">
+                        <div class="news-date">May 2012</div>
+                        <div class="news-content">
+                            <h4>Office Relocation to Historic Maryville Landmark</h4>
+                            <p>Hartsoe Law Firm moves into a beautifully renovated historic farmhouse, reinforcing deep local roots and commitment to community preservation.</p>
+                        </div>
+                    </li>
+                    <li class="news-item">
+                        <div class="news-date">October 2010</div>
+                        <div class="news-content">
+                            <h4>Guest Speaker on Local Public Broadcast: Injury Law Basics</h4>
+                            <p>Mark Hartsoe shares insights on navigating personal injury claims for the public, emphasizing accessible legal knowledge and community education.</p>
+                        </div>
+                    </li>
+                    <li class="news-item">
+                        <div class="news-date">March 2003</div>
+                        <div class="news-content">
+                            <h4>Founding of Hartsoe Law Firm in Maryville, TN</h4>
+                            <p>Mark C. Hartsoe establishes his practice dedicated to providing compassionate and expert legal advocacy for accident victims in East Tennessee.</p>
+                        </div>
+                    </li>
+                </ul>
+                <p class="text-center" style="margin-top: 40px; font-style: italic;">"Rely on our proven, award-winning track record. Each accolade and milestone is documented and verifiable. No out-of-town practice can match our depth of local leadership and sustained achievement."</p>
+            </div>
+        </section>
+
+        <!-- Contact CTA Section -->
+        <section id="contact" class="contact-cta">
+            <div class="container">
+                <h2 class="section-heading">Ready to Get the Help You Deserve?</h2>
+                <p style="color: var(--primary-green); font-size: 1.2rem; font-weight: bold;">Contact Hartsoe Law Firm for a Free, Confidential Consultation.</p>
+                <!-- Call to Action (Moods/Motivations: Compels immediate call, high visibility) -->
+                <a href="tel:8658041011" class="btn" style="background-color: var(--primary-green); color: var(--light-text);">Call Now: 865-804-1011</a>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Our Office Location</h4>
+                        <p>123 Main Street</p>
+                        <p>Maryville, TN 37801</p>
+                        <p><em>(Easily located across from TARGET & Shoney's)</em></p>
+                        <div class="map-placeholder">Map Placeholder for Google Maps Embed</div>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Get In Touch</h4>
+                        <p><strong>Phone:</strong> <a href="tel:8658041011">865-804-1011</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@hartsoelaw.com">info@hartsoelaw.com</a></p>
+                        <p style="margin-top: 15px;">Or, send us a message using our <a href="#contact" style="color: var(--primary-green); text-decoration: underline;">online contact form</a> (form omitted for single-file brevity).</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Office Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        <p>Weekends: By Appointment</p>
+                        <p style="font-size: 0.85em; margin-top: 10px;">We offer flexible appointment times and virtual consultations for your convenience and accessibility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>© 2024 Hartsoe Law Firm. All rights reserved.</p>
+            <div class="footer-nav">
+                <a href="#">Privacy Policy</a> | <a href="#">Disclaimer</a> | <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" title="Go to top">↑</button>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth Scrolling for all internal anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault(); // Prevent default jump behavior
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth' // Enable smooth scrolling
+                    });
+                    // Close mobile menu if open after clicking a link
+                    if (navMenu.classList.contains('active')) {
+                        navMenu.classList.remove('active');
+                    }
+                });
+            });
+
+            // Mobile Navigation Toggle (Hamburger menu functionality)
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('navMenu');
+
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active'); // Toggle 'active' class to show/hide menu
+            });
+
+            // Scroll to Top Button functionality
+            const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+
+            // Show/hide button based on scroll position
+            window.onscroll = function() {
+                if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                    scrollToTopBtn.style.display = "block";
+                } else {
+                    scrollToTopBtn.style.display = "none";
+                }
+            };
+
+            // Scroll to top when button is clicked
+            scrollToTopBtn.addEventListener('click', function() {
+                document.body.scrollTop = 0; // For Safari
+                document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE, Opera
+            });
+        });
+    </script>
+
+</body>
+</html>

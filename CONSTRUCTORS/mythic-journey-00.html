@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hartsoe Law Firm – Mythic Journey</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!--  BASIC STYLES  -->
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial;
+      background:#111;
+      color:#f5f5f5;
+      overflow-x:hidden;
+    }
+    #journey{position:relative}
+
+    /* each mountain layer */
+    .mountain-layer{
+      position:relative;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      z-index:2;
+      scroll-snap-align:start;
+    }
+    .mountain-layer .content{
+      max-width:40rem;
+      padding:2rem;
+      text-align:center;
+    }
+    h1,h2{margin-bottom:.5em}
+    ul{list-style:none}
+    li{margin:.5em 0}
+    a{color:#00e0ff;text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    /* fallback nav */
+    .fallback-sitemap{
+      display:none;
+      padding:2rem;
+      background:#000;
+      color:#fff;
+    }
+    @media (scripting:none){
+      .fallback-sitemap{display:block}
+    }
+
+    /* scrollbar snap for smooth jump */
+    html{scroll-snap-type:y mandatory}
+  </style>
+</head>
+
+<body>
+  <main id="journey">
+
+    <!-- Layer 0 -->
+    <section class="mountain-layer" data-depth="0" id="index" role="region" tabindex="0">
+      <div class="content">
+        <h1>Hartsoe Law Firm</h1>
+        <p>Responsive, Results-Oriented Representation</p>
+      </div>
+    </section>
+
+    <!-- Layer 1 -->
+    <section class="mountain-layer" data-depth="1" id="attorney-profile" role="region" tabindex="0">
+      <div class="content">
+        <h2>Attorney Profile</h2>
+        <p>Meet Mark C. Hartsoe, dedicated advocate for justice.</p>
+      </div>
+    </section>
+
+    <!-- Layer 2 -->
+    <section class="mountain-layer" data-depth="2" id="car-accidents" role="region" tabindex="0">
+      <div class="content">
+        <h2>Auto Accidents</h2>
+        <ul>
+          <li><a href="#cell-phone">Cell Phone-Related Car Accidents</a></li>
+          <li><a href="#drunk-driving">Drunk Driving Accidents</a></li>
+          <li><a href="#head-on">Head-On Collisions</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Layer 3 -->
+    <section class="mountain-layer" data-depth="3" id="truck-accidents" role="region" tabindex="0">
+      <div class="content">
+        <h2>Truck Accidents</h2>
+        <ul>
+          <li><a href="#fatigue">Truck Driver Fatigue</a></li>
+          <li><a href="#jackknife">Jackknife and Rollover Accidents</a></li>
+          <li><a href="#regulations">Trucking Regulations</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Layer 4 -->
+    <section class="mountain-layer" data-depth="4" id="motorcycle" role="region" tabindex="0">
+      <div class="content">
+        <h2>Motorcycle Accidents</h2>
+        <ul>
+          <li><a href="#dragon">Motorcycle Wrecks on the Dragon</a></li>
+          <li><a href="#helmet-law">Motorcycle Helmet Law</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Layer 5 -->
+    <section class="mountain-layer" data-depth="5" id="premises" role="region" tabindex="0">
+      <div class="content">
+        <h2>Premises Liability</h2>
+        <ul>
+          <li><a href="#maintenance">Inadequate Maintenance</a></li>
+          <li><a href="#drowning">Swimming Pool Drowning</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Layer 6 -->
+    <section class="mountain-layer" data-depth="6" id="other-areas" role="region" tabindex="0">
+      <div class="content">
+        <h2>Additional Practice Areas</h2>
+        <ul>
+          <li><a href="#boating">Boating Accidents</a></li>
+          <li><a href="#product">Product Liability</a></li>
+          <li><a href="#bicycle">Bicycle Accidents</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Layer 7 -->
+    <section class="mountain-layer" data-depth="7" id="final" role="region" tabindex="0">
+      <div class="content">
+        <h2>Reach Out</h2>
+        <ul>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- fallback for no-js -->
+  <noscript>
+    <nav class="fallback-sitemap">
+      <h2>Site Map</h2>
+      <ul>
+        <li><a href="/attorney-profile">Attorney Profile</a></li>
+        <li><a href="/auto-accidents">Auto Accidents</a></li>
+        <li><a href="/truck-accidents">Truck Accidents</a></li>
+        <li><a href="/motorcycle-accidents">Motorcycle Accidents</a></li>
+        <li><a href="/premises-liability">Premises Liability</a></li>
+        <li><a href="/other-practice-areas">Other Practice Areas</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </noscript>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+  <!--  SCENE SCRIPT  -->
+  <script>
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(45, innerWidth/innerHeight, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({alpha:true});
+    renderer.setSize(innerWidth, innerHeight);
+    renderer.setPixelRatio(devicePixelRatio);
+    document.body.prepend(renderer.domElement);
+
+    camera.position.z = 50;
+
+    // helper to create mountain planes
+    function createMountainLayer(index){
+      const plane = new THREE.PlaneGeometry(50, 30);
+      // simple procedural texture for demo
+      const canvas = document.createElement('canvas');
+      canvas.width = 512; canvas.height = 256;
+      const ctx = canvas.getContext('2d');
+      const grad = ctx.createLinearGradient(0,0,0,256);
+      grad.addColorStop(0,'#000');
+      grad.addColorStop(.5,'#111');
+      grad.addColorStop(1,'#222');
+      ctx.fillStyle=grad; ctx.fillRect(0,0,512,256);
+      ctx.fillStyle='#00e0ff22';
+      for(let i=0;i<7;i++){
+        ctx.beginPath();
+        ctx.moveTo(i*100,256);
+        ctx.lineTo(i*100+50,100+Math.random()*50);
+        ctx.lineTo(i*100+100,256);
+        ctx.fill();
+      }
+      const tex = new THREE.CanvasTexture(canvas);
+      const mat = new THREE.MeshBasicMaterial({map:tex,transparent:true});
+      const mesh = new THREE.Mesh(plane, mat);
+      mesh.position.z = -index * 20;
+      scene.add(mesh);
+      return mesh;
+    }
+
+    // build layers from data-depth
+    const layers = [];
+    document.querySelectorAll('.mountain-layer').forEach((el, idx)=>{
+      layers.push(createMountainLayer(idx));
+    });
+
+    // parallax scroll
+    let targetZ = 0;
+    window.addEventListener('scroll', ()=>{
+      const scrollTop = document.documentElement.scrollTop;
+      const maxScroll = document.documentElement.scrollHeight - innerHeight;
+      targetZ = (scrollTop / maxScroll) * ((layers.length-1) * 20);
+    });
+
+    // animation loop
+    function animate(){
+      requestAnimationFrame(animate);
+      camera.position.z += (50 - targetZ - camera.position.z) * .05;
+      renderer.render(scene,camera);
+    }
+    animate();
+
+    // resize
+    addEventListener('resize', ()=>{
+      camera.aspect = innerWidth/innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(innerWidth, innerHeight);
+    });
+  </script>
+</body>
+</html>

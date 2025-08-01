@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Saga of Volholla: Hartsoe Law Firm – Champion-Warriors of East Tennessee</title>
+    <style>
+        /* Global Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', 'Open Sans', sans-serif; /* Secondary Font */
+            line-height: 1.6;
+            color: #333;
+            background-color: #f0f0f0; /* Lighter background for contrast */
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Color Palette */
+        :root {
+            --color-steel-blue-gray: #4F6D7A; /* Primary: Strength, Justice, Loyalty */
+            --color-dark-forest-green: #264653; /* Primary: Deep roots, endurance */
+            --color-valor-gold: #E9C46A; /* Secondary: Victory, Honor, Excellence */
+            --color-sunstone-orange: #F4A261; /* Secondary: Warmth, Energy, Compassion */
+            --color-light-bg: #fdfdfd; /* Clean background for sections */
+            --color-dark-text: #222; /* Readability */
+            --color-subtle-gray: #777; /* For meta info */
+        }
+
+        /* Typography - Primary & Secondary Fonts */
+        h1, h2, h3, h4, h5, h6,
+        .btn, .logo-wordmark, .logo-wordmark-small, .phone-highlight,
+        .credential-badge strong, .track-record-proof {
+            font-family: 'Playfair Display', 'Merriweather', serif; /* Primary Font: Gravitas, Strength */
+            color: var(--color-dark-forest-green);
+            margin-bottom: 0.5em;
+            font-weight: 700;
+        }
+
+        h1 { font-size: 3.8em; line-height: 1.1; text-shadow: 2px 2px 6px rgba(0,0,0,0.15); }
+        h2 { font-size: 2.8em; line-height: 1.2; }
+        h3 { font-size: 2.1em; line-height: 1.3; }
+        h4 { font-size: 1.6em; }
+
+        p, ul, ol, blockquote, cite, input, textarea {
+            font-family: 'Lato', 'Open Sans', sans-serif; /* Secondary Font: Readability, Clarity */
+            color: var(--color-dark-text);
+        }
+
+        a {
+            color: var(--color-steel-blue-gray);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--color-valor-gold);
+            text-decoration: underline;
+        }
+
+        /* Layout & Structure */
+        .container {
+            max-width: 1280px; /* Wider for more imposing feel */
+            margin: 0 auto;
+            padding: 0 30px; /* More internal padding */
+        }
+
+        section {
+            padding: 100px 0; /* Generous whitespace */
+            margin-bottom: 30px;
+            background-color: var(--color-light-bg);
+            border-bottom: 1px solid #e0e0e0;
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease-out, transform 1s ease-out; /* Slower, more deliberate transition */
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05); /* Subtle depth */
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+            padding: 0 20px;
+        }
+        .section-header p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2em;
+            color: var(--color-subtle-gray);
+        }
+
+        .two-column-layout {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 80px; /* More space between columns */
+            align-items: flex-start;
+        }
+
+        .two-column-layout > div {
+            flex: 1;
+            min-width: 350px; /* Ensures columns maintain size */
+        }
+
+        /* Buttons (CTATypology Theming) */
+        .btn {
+            display: inline-block;
+            padding: 18px 35px;
+            background-color: var(--color-valor-gold);
+            color: var(--color-dark-forest-green); /* Text matches primary color for authority */
+            font-weight: bold;
+            text-transform: uppercase;
+            border: none;
+            border-radius: 8px; /* Slightly rounded for "forged" feel */
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.3); /* Stronger shadow */
+            letter-spacing: 0.08em; /* More pronounced letter spacing */
+            font-size: 1.2em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            background-color: #F8D882; /* Brighter valor gold */
+            transform: translateY(-5px); /* More pronounced lift */
+            box-shadow: 0 10px 22px rgba(0,0,0,0.4);
+        }
+
+        .btn-steel {
+            background-color: var(--color-steel-blue-gray);
+            color: white;
+        }
+
+        .btn-steel:hover {
+            background-color: #5A7E8C;
+        }
+
+        .btn-forest {
+            background-color: var(--color-dark-forest-green);
+            color: white;
+        }
+        .btn-forest:hover {
+            background-color: #1F3841;
+        }
+
+        /* Specific Section Styles */
+
+        /* Hero Section (The Great Hall) */
+        .hero {
+            background: linear-gradient(to right top, #6A8CA1, #B9D1E0); /* More muted, steel-like sunrise */
+            color: var(--color-dark-text);
+            padding: 150px 0 120px; /* Even more vertical space */
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 2s ease-out; /* Slower fade-in */
+            opacity: 1; transform: translateY(0); /* Default visible */
+            text-align: center;
+        }
+
+        /* Mountain/Shield background element */
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 200px; /* Taller mountains */
+            background: linear-gradient(to top, var(--color-dark-forest-green) 0%, rgba(38,70,83, 0) 100%),
+                        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20"><path fill="%23264653" d="M0 20 L20 0 L40 20 L60 0 L80 20 L100 0 V20 Z"/></svg>') repeat-x bottom center;
+            background-size: auto 200px;
+            opacity: 0.9; /* Stronger presence */
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px; /* Wider content for grand feel */
+            margin: 0 auto;
+        }
+
+        .logo-wordmark {
+            font-size: 5.5em; /* Grand scale */
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--color-dark-forest-green);
+        }
+        .logo-wordmark::after {
+            content: "Law Firm";
+            font-size: 0.3em; /* Smaller relative size */
+            letter-spacing: 0.2em; /* More prominent */
+            color: var(--color-valor-gold);
+            margin-top: -20px;
+            font-weight: normal;
+        }
+
+        .attorney-portrait {
+            width: 250px;
+            height: 250px;
+            background-color: var(--color-steel-blue-gray); /* Placeholder color for warrior imagery */
+            border-radius: 50%;
+            margin: 50px auto 40px;
+            border: 8px solid var(--color-valor-gold); /* Thicker border */
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif; /* Primary font for name */
+            font-size: 1.8em; /* Larger name */
+            color: white;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.4); /* Deeper shadow */
+            text-align: center;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            font-weight: bold;
+        }
+        .attorney-portrait::before {
+            content: "Mark Hartsoe:\A Shield-Bearer of Volholla"; /* Themed text for image */
+            white-space: pre-wrap;
+            padding: 10px;
+        }
+
+        .hero h2 {
+            font-size: 2.8em; /* Larger impactful message */
+            color: var(--color-steel-blue-gray); /* Matches steel blue */
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .hero p {
+            font-size: 1.4em;
+            color: #333;
+            margin-bottom: 50px;
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .phone-highlight {
+            font-size: 2.8em; /* Prominent "Summoning Horn" */
+            font-weight: bold;
+            color: var(--color-sunstone-orange); /* Warm, urgent color */
+            margin-top: 40px;
+            display: block;
+            animation: pulse 1.8s infinite ease-in-out; /* Slower pulse */
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+            letter-spacing: 0.05em;
+        }
+
+        /* Top Navigation Bar (Paths to Wisdom) */
+        .top-nav {
+            background-color: var(--color-dark-forest-green);
+            padding: 20px 0; /* More padding */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .top-nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-nav .logo-wordmark-small {
+            font-size: 1.8em; /* Larger small logo */
+            line-height: 1.1;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+        .top-nav .logo-wordmark-small span {
+            color: var(--color-valor-gold);
+            font-size: 0.6em;
+            display: block;
+            margin-top: -10px;
+            letter-spacing: 0.1em;
+            font-weight: normal;
+        }
+
+        .top-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px; /* More space between menu items */
+        }
+
+        .top-nav ul li a {
+            color: white;
+            font-family: 'Lato', sans-serif; /* Secondary font for readability */
+            font-weight: 600;
+            padding: 8px 0;
+            position: relative;
+            text-transform: uppercase;
+            font-size: 1em;
+            letter-spacing: 0.05em;
+        }
+
+        .top-nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0%;
+            height: 4px; /* Thicker underline */
+            bottom: -8px; /* Further below text */
+            left: 0;
+            background-color: var(--color-valor-gold);
+            transition: width 0.3s ease-in-out;
+        }
+
+        .top-nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* Credentials Section (Runes of Perfection, Seals of the Chosen) */
+        .credentials-section .icon-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px; /* More spacing */
+            margin-top: 40px;
+            margin-bottom: 80px;
+        }
+
+        .credential-badge {
+            width: 160px; /* Larger badges */
+            height: 160px;
+            background-color: var(--color-steel-blue-gray); /* Steel-gray background */
+            border-radius: 15px; /* More rounded */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            font-size: 1em;
+            padding: 15px;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.2); /* Stronger shadow */
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .credential-badge:hover {
+            transform: translateY(-10px); /* More pronounced lift */
+            background-color: #5A7E8C; /* Lighter steel-blue */
+        }
+        .credential-badge.gold-accent {
+            background-color: var(--color-valor-gold);
+            color: var(--color-dark-forest-green); /* Text from primary for contrast */
+        }
+        .credential-badge.gold-accent:hover {
+            background-color: #F8D882;
+        }
+        .credential-badge.green-accent {
+            background-color: var(--color-dark-forest-green);
+        }
+        .credential-badge.green-accent:hover {
+            background-color: #1F3841;
+        }
+        .credential-badge strong {
+            display: block;
+            margin-top: 10px;
+            font-size: 1.4em; /* Larger text */
+            letter-spacing: 0.05em;
+        }
+        .credential-badge span {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        /* Services Section (Our War Crafts & Realms of Dominion) */
+        .services-section .service-item {
+            padding: 35px; /* More padding */
+            border: 1px solid #dcdcdc;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        .services-section .service-item:hover {
+            transform: translateY(-10px);
+        }
+        .services-section .service-item h4 {
+            color: var(--color-steel-blue-gray);
+            margin-bottom: 15px;
+        }
+        .services-section .action-block ol {
+            list-style: none;
+            counter-reset: my-awesome-counter;
+            padding-left: 0;
+            margin-bottom: 25px;
+        }
+        .services-section .action-block ol li {
+            counter-increment: my-awesome-counter;
+            padding: 12px 0 12px 45px; /* More padding for number */
+            position: relative;
+            margin-bottom: 10px;
+            font-size: 1.15em;
+            color: #444;
+            line-height: 1.4;
+        }
+        .services-section .action-block ol li::before {
+            content: counter(my-awesome-counter);
+            background-color: var(--color-valor-gold);
+            color: var(--color-dark-forest-green); /* Themed number color */
+            width: 35px; /* Larger circle */
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1em;
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* Testimonials Section (Echoes of Gratitude) */
+        .factuality-section {
+            background-color: #ededed; /* Slightly darker grey for contrast */
+        }
+        .client-testimonial {
+            background-color: white;
+            border-left: 8px solid var(--color-sunstone-orange); /* Orange for empathy/warmth */
+            padding: 40px; /* More padding */
+            margin-bottom: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            font-style: italic;
+            position: relative;
+        }
+        .client-testimonial blockquote {
+            margin: 0;
+            padding: 0;
+            font-size: 1.25em; /* Larger quotes */
+            color: #333;
+            line-height: 1.7;
+        }
+        .client-testimonial cite {
+            display: block;
+            text-align: right;
+            margin-top: 25px;
+            font-style: normal;
+            font-weight: bold;
+            color: var(--color-steel-blue-gray); /* Steel blue for authority of source */
+            font-size: 1.1em;
+        }
+        .client-testimonial cite::before {
+            content: '— ';
+        }
+
+        .track-record-proof {
+            text-align: center;
+            font-weight: bold;
+            color: var(--color-dark-forest-green);
+            font-size: 2.2em; /* Larger, more impactful */
+            margin-top: 60px;
+            line-height: 1.4;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        }
+        .track-record-proof span {
+            color: var(--color-valor-gold);
+        }
+
+        /* Blog Section (The Elder's Lore) */
+        .blog-section .blog-post {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            padding: 35px;
+            margin-bottom: 35px;
+            border-left: 6px solid var(--color-steel-blue-gray); /* Steel blue for intellectual authority */
+        }
+        .blog-section .blog-post h3 {
+            color: var(--color-steel-blue-gray);
+            margin-bottom: 12px;
+        }
+        .blog-section .blog-post .meta {
+            font-size: 0.95em;
+            color: var(--color-subtle-gray);
+            margin-bottom: 18px;
+        }
+        .blog-section .blog-post .citation {
+            font-style: italic;
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 15px;
+        }
+
+        /* Firm News Section (War Council Dispatches) */
+        .firm-news-section {
+            background-color: #f9f9f9;
+        }
+        .firm-news-section .news-item {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+            border-bottom: 4px solid var(--color-valor-gold); /* Gold for triumph/recognition */
+        }
+        .firm-news-section .news-item h4 {
+            color: var(--color-valor-gold);
+            margin-bottom: 10px;
+        }
+        .firm-news-section .news-item .date {
+            font-size: 1em;
+            color: var(--color-subtle-gray);
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+
+        /* Local Identity & Giving Back Section (The Sacred Acts of the Hearth Keepers) */
+        .local-identity-section {
+            background-color: #f6f6f6;
+        }
+
+        .local-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .local-detail {
+            flex: 1;
+            min-width: 380px; /* Wider min-width */
+            padding: 40px; /* More internal padding */
+            border: 1px solid #e5e5e5;
+            border-radius: 15px;
+            background-color: white;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .landmark-callout {
+            font-weight: bold;
+            color: var(--color-dark-forest-green);
+            font-size: 1.35em; /* Larger, more prominent */
+            margin-top: 18px;
+            line-height: 1.5;
+        }
+
+        .farmhouse-origin {
+            height: 200px; /* Taller, more substantial */
+            background-color: #A08365; /* Darker, richer tan */
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 30px;
+            margin-bottom: 25px;
+            font-family: 'Playfair Display', serif;
+            color: white;
+            font-size: 1.25em;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="%23A08365"/><path d="M50 10 L20 40 L20 90 L80 90 L80 40 Z M35 60 V75 H45 V60 Z M55 60 V75 H65 V60 Z" fill="%235C3317"/></svg>'); /* Darker brown for details */
+            background-size: 65% auto;
+            background-repeat: no-repeat;
+            background-position: center 35%;
+            position: relative;
+        }
+        .farmhouse-origin span {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            padding: 0 15px;
+        }
+
+        .community-highlights ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-top: 25px;
+        }
+        .community-highlights ul li {
+            background-color: #edf5ed; /* Soft green */
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border-left: 5px solid var(--color-dark-forest-green); /* Darker green border */
+            display: flex;
+            align-items: center;
+            font-size: 1.1em;
+        }
+        .community-highlights ul li::before {
+            content: '🌱'; /* Default icon */
+            font-size: 1.3em;
+            margin-right: 12px;
+        }
+        .community-highlights ul li:nth-child(1)::before { content: '🌰'; } /* For food drives - acorn for harvest/abundance */
+        .community-highlights ul li:nth-child(2)::before { content: '🏆'; } /* For sports - trophy for achievement */
+        .community-highlights ul li:nth-child(3)::before { content: '📜'; } /* For workshops - scroll for lore/knowledge */
+        .community-highlights ul li:nth-child(4)::before { content: '📚'; } /* For reading - open book */
+        .community-highlights ul li:nth-child(5)::before { content: '🌳'; } /* For clean-ups - tree for nature */
+        .community-highlights ul li:nth-child(6)::before { content: '🎒'; } /* For school supplies - backpack */
+
+
+        /* Contact Section (Enlist Your Warrior) */
+        #contact {
+            background: linear-gradient(to right, var(--color-steel-blue-gray), #3d5e6e); /* Deeper blue gradient */
+            color: white;
+            padding-bottom: 60px;
+        }
+        #contact h2 {
+            color: white;
+            font-weight: 600;
+        }
+        #contact p {
+            color: #cfe0ea; /* Lighter white for readability */
+            font-size: 1.2em;
+        }
+        #contact .phone-highlight {
+            color: var(--color-valor-gold); /* Gold for call to action */
+            animation: none;
+            margin-bottom: 40px;
+            font-size: 3em; /* Very prominent */
+            text-shadow: none;
+        }
+        #contact form {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 50px; /* More padding */
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            display: flex;
+            flex-direction: column;
+            gap: 20px; /* More space between fields */
+        }
+        #contact form input,
+        #contact form textarea {
+            width: 100%;
+            padding: 16px 20px; /* More padding */
+            border: 1px solid #ccc;
+            border-radius: 8px; /* Slightly more rounded */
+            font-size: 1.1em;
+            font-family: 'Lato', sans-serif;
+            color: var(--color-dark-text);
+        }
+        #contact form textarea {
+            resize: vertical;
+            min-height: 150px; /* Taller text area */
+        }
+        #contact form .btn {
+            align-self: flex-end;
+            background-color: var(--color-sunstone-orange); /* Orange for warmth of contact */
+            color: white;
+        }
+        #contact form .btn:hover {
+            background-color: #F8B47E;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--color-dark-forest-green);
+            color: white;
+            text-align: center;
+            padding: 50px 30px; /* More padding */
+            font-size: 1em;
+            margin-top: 0;
+            line-height: 1.8;
+        }
+        footer p {
+            color: #d0dcdc; /* Lighter white */
+            margin-bottom: 10px;
+        }
+        footer a {
+            color: var(--color-valor-gold);
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .container { padding: 0 20px; }
+            h1 { font-size: 3.5em; }
+            h2 { font-size: 2.5em; }
+            .hero h2 { font-size: 2.2em; }
+            .attorney-portrait { width: 220px; height: 220px; font-size: 1.6em; }
+            .logo-wordmark { font-size: 5em; }
+            .logo-wordmark::after { font-size: 0.3em; }
+            .phone-highlight { font-size: 2.5em; }
+        }
+
+        @media (max-width: 992px) {
+            section { padding: 80px 0; }
+            .section-header { margin-bottom: 60px; }
+            h1 { font-size: 3em; }
+            h2 { font-size: 2.2em; }
+            .logo-wordmark { font-size: 4em; }
+            .hero h2 { font-size: 2em; }
+            .hero p { font-size: 1.2em; }
+            .attorney-portrait { width: 180px; height: 180px; font-size: 1.4em; }
+            .phone-highlight { font-size: 2.2em; }
+
+            .top-nav .container {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .top-nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 25px;
+            }
+            .top-nav .logo-wordmark-small { font-size: 1.6em; }
+
+            .two-column-layout {
+                flex-direction: column;
+                gap: 50px;
+            }
+            .two-column-layout > div {
+                min-width: unset;
+            }
+
+            .credential-badge {
+                width: 130px;
+                height: 130px;
+                font-size: 0.9em;
+            }
+            .credential-badge strong { font-size: 1.2em; }
+
+            .client-testimonial blockquote { font-size: 1.1em; }
+            .track-record-proof { font-size: 1.8em; }
+
+            .local-detail {
+                min-width: unset;
+                flex-basis: 100%;
+            }
+            .farmhouse-origin { height: 180px; font-size: 1.1em; }
+
+            #contact form { padding: 40px; }
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 60px 0; }
+            .section-header { margin-bottom: 40px; }
+            h1 { font-size: 2.5em; }
+            h2 { font-size: 1.9em; }
+            h3 { font-size: 1.7em; }
+
+            .logo-wordmark { font-size: 3.5em; }
+            .logo-wordmark::after { font-size: 0.25em; margin-top: -15px; }
+            .hero { padding: 100px 0 80px; }
+            .attorney-portrait { width: 150px; height: 150px; font-size: 1.2em; }
+            .phone-highlight { font-size: 2em; }
+            .hero p { font-size: 1.1em; }
+
+            .btn {
+                padding: 15px 30px;
+                font-size: 1.1em;
+            }
+
+            .credential-badge {
+                width: 110px;
+                height: 110px;
+                font-size: 0.8em;
+            }
+            .credential-badge strong { font-size: 1.1em; }
+
+            .services-section .service-item { padding: 25px; }
+            .services-section .action-block ol li { padding-left: 40px; }
+            .services-section .action-block ol li::before { width: 30px; height: 30px; font-size: 0.9em; }
+
+            .client-testimonial { padding: 30px; }
+            .client-testimonial blockquote { font-size: 1.1em; }
+            .track-record-proof { font-size: 1.6em; }
+
+            .blog-section .blog-post { padding: 30px; }
+            .firm-news-section .news-item { padding: 25px; }
+
+            .farmhouse-origin { height: 150px; font-size: 1em; }
+            .local-detail { padding: 30px; }
+            .community-highlights ul li { font-size: 1em; padding: 12px 15px; }
+
+            #contact form { padding: 30px; }
+        }
+
+        @media (max-width: 480px) {
+            .container { padding: 0 15px; }
+            h1 { font-size: 2em; }
+            h2 { font-size: 1.6em; }
+            h3 { font-size: 1.4em; }
+
+            .logo-wordmark { font-size: 3em; }
+            .logo-wordmark::after { font-size: 0.2em; margin-top: -10px; }
+            .hero { padding: 80px 0 60px; }
+            .attorney-portrait { width: 120px; height: 120px; font-size: 1em; }
+            .phone-highlight { font-size: 1.8em; }
+
+            .top-nav ul { gap: 15px; }
+            .top-nav ul li a { font-size: 0.9em; }
+
+            .credential-badge {
+                width: 90px;
+                height: 90px;
+                font-size: 0.7em;
+            }
+            .credential-badge strong { font-size: 0.9em; }
+
+            .btn {
+                padding: 12px 20px;
+                font-size: 0.9em;
+            }
+
+            .client-testimonial { padding: 20px; }
+            .track-record-proof { font-size: 1.4em; }
+
+            .farmhouse-origin { height: 120px; font-size: 0.9em; }
+            .community-highlights ul li { padding: 10px; font-size: 0.9em; }
+            .community-highlights ul li::before { margin-right: 8px; }
+
+            #contact form { padding: 20px; }
+            #contact form input, #contact form textarea { padding: 12px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation Bar (Paths to Wisdom / War Council Dispatches) -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="logo-wordmark-small">Hartsoe <span>Law Firm</span></div>
+            <ul>
+                <li><a href="#home" title="Welcome to our stronghold, where the battle plans are forged and champions gather.">The Great Hall</a></li>
+                <li><a href="#about" title="Meet Mark C. Hartsoe, the seasoned Shield-Bearer of Volholla, whose saga leads our charge.">The Champion's Chronicle</a></li>
+                <li><a href="#practice-areas" title="Discover the specialized battles we wage and the potent strategies we employ to secure your victory.">Our War Crafts</a></li>
+                <li><a href="#blog" title="Insights and wisdom from the battlefield, shared by our seasoned Elders to empower your fight.">The Elder's Lore</a></li>
+                <li><a href="#results" title="Witness the documented triumphs and spoils of war we've secured for our allies, etched in history.">The Ledger of Victories</a></li>
+                <li><a href="#news" title="Updates from our ongoing campaigns, leadership endeavors, and the continued vitality of our alliance.">War Council Dispatches</a></li>
+                <li><a href="#community" title="The Sacred Acts of the Hearth Keepers: Our commitment to the land and its people.">The Hearth's Acts</a></li>
+                <li><a href="#contact" title="Sound the horn—your champion awaits your call to arms to join our ranks.">Enlist Your Warrior</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section (The Great Hall / Opening of the Sacred Scrolls) -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="logo-wordmark">Hartsoe</h1>
+            <h2>In the ancient lands of East Tennessee, a champion awaits. Trust your hometown advocate.</h2>
+            <div class="attorney-portrait" role="img" aria-label="Portrait of Mark Hartsoe, the Shield-Bearer of Volholla, a fiercely loyal and confident champion."></div>
+            <p>In safe hands after trauma, you are not alone. Our lineage of protectors is bound by an unbreakable oath to the injured. Relax enough to pick up the summoning horn.</p>
+            <a href="#contact" class="btn">Summon Your Champion</a>
+            <a href="tel:+18651234567" class="phone-highlight" aria-label="Call the Hartsoe Law Firm to enlist your warrior">(865) 123-4567</a>
+        </div>
+    </section>
+
+    <!-- About Us Section (The Champion's Chronicle / Foundation Stones of Volholla) -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Champion's Chronicle: A Garrison Rooted in East Tennessee.</h2>
+                <p>Our Stronghold is strategically placed, a digital and physical fortress where allies are welcomed and battle plans forged, ensuring total local presence.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="local-detail">
+                    <h3>The Stronghold's Location</h3>
+                    <p>123 Champion's Lane, Suite 101<br>Maryville, TN 37801</p>
+                    <p class="landmark-callout">Strategically located across from TARGET & Shoney's! Your path to us is clear.</p>
+                    <a href="https://maps.google.com/?q=Hartsoe+Law+Firm" target="_blank" class="btn btn-steel" style="margin-top: 25px;">Survey the Path →</a>
+                </div>
+                <div class="local-detail">
+                    <h3>The Saga's Beginning: Ancient Homestead, Enduring Oath</h3>
+                    <div class="farmhouse-origin" role="img" aria-label="A stylized farmhouse, symbolizing the firm's deep roots and familial origins in East Tennessee.">
+                        <span>Our Roots: From Ancient Homestead to Unyielding Garrison</span>
+                    </div>
+                    <p>The core narrative of our firm's saga begins in the heart of East Tennessee. Our values are forged in the very land, from generations of local presence. This celebrates our personal backstory and implicitly asserts our uniqueness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials & Expertise Section (The Ledger of Victories / Runes of Perfection) -->
+    <section class="credentials-section" id="credentials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Peer-Reviewed Excellence: Runes of Perfection Etched in History.</h2>
+                <p>Witness our documented triumphs. Choose a proven winner whose valor is recognized by the greatest tribunals, authenticating our authority.</p>
+            </div>
+            <div class="icon-row">
+                <div class="credential-badge gold-accent" role="img" aria-label="Justia 10.0 Rating Badge: Mark of Divine Favor">
+                    <span>Justia</span>
+                    <strong>10.0 Rating</strong>
+                </div>
+                <div class="credential-badge" role="img" aria-label="Martindale-Hubbell AV Preeminent Badge: Sigil of Unmatched Skill">
+                    <span>Martindale-Hubbell</span>
+                    <strong>AV Preeminent</strong>
+                </div>
+                <div class="credential-badge green-accent" role="img" aria-label="ATLA Top 100 Trial Lawyers Seal: Seal of the Chosen">
+                    <span>ATLA</span>
+                    <strong>Top 100 Trial Lawyers</strong>
+                </div>
+                <div class="credential-badge" role="img" aria-label="Super Lawyers Badge: Honored by the Elders of the Council">
+                    <span>Selected By</span>
+                    <strong>Super Lawyers</strong>
+                </div>
+                <div class="credential-badge gold-accent" role="img" aria-label="33+ Years of Legal Experience: Cycles of Battle">
+                    <span>Over</span>
+                    <strong>33 Years' Experience</strong>
+                </div>
+            </div>
+             <div style="text-align: center; margin-top: 40px;">
+                <a href="#results" class="btn btn-steel">View Our Battle Records</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas Section (Our War Crafts & Realms of Dominion) -->
+    <section class="services-section" id="practice-areas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our War Crafts & Realms of Dominion: Strategies Forged, Victory Secured.</h2>
+                <p>Wrongful conduct must be remedied through immutable laws of righteousness. We empower your action with our sacred strategies and unyielding tactics.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="services-list">
+                    <h3>Specialized War Crafts: The Blades We Wield</h3>
+                    <div class="service-item">
+                        <h4>Personal Injury Law</h4>
+                        <p>Our champions wield the blade of justice for all injured allies, ensuring righteous recompense. Legal help can be both expert and human.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Motorcycle Accidents</h4>
+                        <p>We are the Destined Protectors of the Iron Steeds, the 'go-to guy' for motorcycle wrecks in East Tennessee, covering every realm of dominion.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Workers' Compensation</h4>
+                        <p>Defending the valiant who fall in labor's field, navigating the treacherous claims to ensure their rightful due.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Social Security Disability</h4>
+                        <p>Guiding our allies through the trials to secure the sustenance they need for a stable future.</p>
+                    </div>
+                </div>
+                <div class="action-block">
+                    <h3>Forge Your Battle Plan: The Summoning of the Champion.</h3>
+                    <p>Understanding your options is the first vital strategy. Legal knowledge can and should be publicly disseminated for all allies.</p>
+                    <div class="service-item">
+                        <h4>Your First Council with the Champion:</h4>
+                        <ol>
+                            <li>The Champion will listen to your unique saga with empathetic understanding.</li>
+                            <li>We shall analyze your legal standing within the immutable legal frameworks.</li>
+                            <li>Your rights and strategic options will be clearly unveiled.</li>
+                            <li>The path forward, step-by-step, will be illuminated.</li>
+                            <li>All your questions shall be answered with decisive clarity.</li>
+                        </ol>
+                    </div>
+                    <p>Do not falter, compel immediate action to rally your champion for justice.</p>
+                    <a href="#contact" class="btn btn-forest">Draft Your Battle Plan →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section (Echoes of Gratitude) -->
+    <section class="factuality-section" id="results">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Ledger of Victories: Echoes of Gratitude from Allies.</h2>
+                <p>Our track record proves competence and our unwavering commitment. Hear the victorious words of those we've championed, reverberating through our halls, confirming our profound reassurance.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="client-testimonial">
+                    <blockquote>
+                        "After my devastating accident, I felt like my spirit was broken. Mark Hartsoe and his kin, the champions of this stronghold, handled everything with such care and heroic precision. They secured a settlement that truly changed my destiny and brought the quiet of the storm's end. I was in the embrace of a true protector."
+                    </blockquote>
+                    <cite>— Sarah L., Knoxville, TN (Tale of a Motor Vehicle Trial)</cite>
+                </div>
+                <div class="client-testimonial">
+                    <blockquote>
+                        "Mark is truly the 'go-to guy' for motorcycle cases, the Guardian of the Dragon's Tail. He understood the unique trials of my situation and charged tirelessly for my rights. His straightforward and honest gentleman approach proved his heart of service."
+                    </blockquote>
+                    <cite>— David R., Blount County (Saga of a Motorcycle Scrutiny)</cite>
+                </div>
+                 <div class="client-testimonial">
+                    <blockquote>
+                        "I was wary about my worker's comp claim, but Hartsoe Law Firm provided such empathetic reassurance, like a seasoned Elder's counsel. They unveiled every step and always followed up. Their expertise is undeniable, a true sacred bond."
+                    </blockquote>
+                    <cite>— Michael T., Maryville, TN (Chronicle of Labor's Trial)</cite>
+                </div>
+                 <div class="client-testimonial">
+                    <blockquote>
+                        "When pandemic chaos scenarios threatened my destiny, Mark's firm was a beacon of clarity and confidence. They knew the prophecies, guided me successfully, and earned my absolute fealty. An undeniable and superior choice, forging alliance when most needed."
+                    </blockquote>
+                    <cite>— Emily V., Sevier County (Saga of a Fated Disability)</cite>
+                </div>
+            </div>
+            <p class="track-record-proof">Our commitment to allies is <span>real and measured</span> in the Ledger of Victories. We build credibility through relentless documentation.</p>
+        </div>
+    </section>
+
+    <!-- Firm News Section (War Council Dispatches) -->
+    <section class="firm-news-section" id="news">
+        <div class="container">
+            <div class="section-header">
+                <h2>War Council Dispatches: Proclamations of Ongoing Valor & Leadership.</h2>
+                <p>Chronicles of our continuous valor, leadership, and community service, inspiring deep pride and unwavering trust in our active and evolving greatness.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="news-item">
+                    <h4>Named "Best Personal Injury Firm - Maryville"</h4>
+                    <p class="date">October 2023</p>
+                    <p>A formal recognition from the local tribunal for our outstanding service and client triumphs. (Divine Anointment)</p>
+                </div>
+                <div class="news-item">
+                    <h4>Mark Hartsoe Re-elected to TN Bar Association Board</h4>
+                    <p class="date">June 2023</p>
+                    <p>Continuing leadership among the Chieftains of the Clan in the Tennessee legal realm, fostering justice system integrity. (Mandate of the Chieftain)</p>
+                </div>
+                <div class="news-item">
+                    <h4>Honored as "Super Lawyer" for 10th Consecutive Year</h4>
+                    <p class="date">March 2023</p>
+                    <p>A decade of peer-reviewed excellence, solidifying our reputation in the legal field, an unbroken chain of victories. (Eternal Saga)</p>
+                </div>
+                <div class="news-item">
+                    <h4>Successful Resolution in Landmark Motorcycle Case</h4>
+                    <p class="date">January 2023</p>
+                    <p>Secured a significant verdict for a client, demonstrating our expertise as the 'go-to guy' for motorcycle accidents. (Spoils of Dominion)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section (The Elder's Lore) -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Elder's Lore: Wisdom from the Battlefield, Shared for All Allies.</h2>
+                <p>Legal knowledge can and should be publicly disseminated. We provide ongoing legal insights, prophecies, and annals grounded in real statutes and cases, fostering intellectual engagement and absolute trust.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="blog-post">
+                    <h3>Understanding Tennessee's Comparative Fault Law: Prophecy & Precedent</h3>
+                    <p class="meta">Published: November 15, 2023 | Last Updated: Dec 1, 2023</p>
+                    <p>A deep dive into how shared responsibility impacts personal injury claims in Tennessee, crucial for intellectual engagement in the sacred geometry of knowledge.</p>
+                    <p class="citation"><em>Per Tablets of Decree: Tenn. Code Ann. § 29-11-101 et seq.</em></p>
+                </div>
+                <div class="blog-post">
+                    <h3>What to Do After a Motorcycle Accident in Blount County: Lore of the Land</h3>
+                    <p class="meta">Published: October 28, 2023 | Last Updated: Nov 10, 2023</p>
+                    <p>Specific guidance for riders, emphasizing the unique aspects of local law enforcement and insurance practices in our homeland, Blount County.</p>
+                    <p class="citation"><em>Based on local legal precedent and traffic statutes.</em></p>
+                </div>
+                <div class="blog-post">
+                    <h3>Navigating Workers' Compensation During a Pandemic: Elder's Counsel in Chaos</h3>
+                    <p class="meta">Published: September 5, 2023 | Last Updated: Oct 1, 2023</p>
+                    <p>Expert advice on claims amidst complex scenarios, offering clarity and assurance, a seer's confidence in uncertain times.</p>
+                    <p class="citation"><em>Refer to TN Workers' Compensation Act, specifically during declared emergencies.</em></p>
+                </div>
+                <div class="blog-post">
+                    <h3>Demystifying Social Security Disability: Your Rights & Revelation</h3>
+                    <p class="meta">Published: August 10, 2023 | Last Updated: Sept 5, 2023</p>
+                    <p>Breaking down the application process and common pitfalls, ensuring you have the wisdom to pursue your benefits, from the open archives of knowledge.</p>
+                    <p class="citation"><em>Per Social Security Act Title II & XVI regulations.</em></p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#" class="btn btn-forest">Consult More Lore Scrolls</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community & Giving Back Section (The Sacred Acts of the Hearth Keepers) -->
+    <section class="local-identity-section" id="community">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Sacred Acts of the Hearth Keepers: Justice includes caring for community well-being.</h2>
+                <p>Our philanthropy record is real and measurable, reflecting our deep local roots and sustained commitment to our neighbors, proving our heart extends beyond the battlefield.</p>
+            </div>
+            <div class="local-info">
+                <div class="local-detail community-highlights" style="flex: 2; min-width: 500px;">
+                    <h3>Our Commitment in Action: Chronicles of the Hearth's Blessings</h3>
+                    <ul>
+                        <li><p><strong>2023: Annual Food Drives - Mark's Personal Participation:</strong> Mark himself offered tribute, ensuring hundreds of families were fed for the harvest feast. (The Abundance of the Bountiful)</p></li>
+                        <li><p><strong>2022: Youth Sports Sponsorship - Maryville Little League:</strong> Supported local clans in their youthful trials, fostering growth and pride in the shared realm. (Spirit of Kinship)</p></li>
+                        <li><p><strong>2021: Community Legal Workshops (Virtual) - Navigating Pandemic Chaos:</strong> Provided free wisdom sessions, disseminating knowledge and offering assurance during times of great uncertainty. (The Blade and the Seed)</p></li>
+                        <li><p><strong>2020: Library Story Time Sponsor - Mark Reading to Kids:</strong> Fostered early learning, proving the champion's own hand nurtures the realm. (Twin Paths of Law and Love)</p></li>
+                        <li><p><strong>2019: Local Park Clean-ups - Green Spaces for Blount County:</strong> Organized and participated in making our homeland beautiful, a sacred act of civic responsibility. (The Champion's Own Hand)</p></li>
+                        <li><p><strong>2018: School Supply Drive - Supporting Local Students:</strong> Collected and distributed essential provisions to young minds, ensuring their path to knowledge was clear. (Ever-Flowing Wellspring)</p></li>
+                    </ul>
+                </div>
+                <div class="local-detail" style="flex: 1; min-width: 350px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <h3>Visual Testimony of Our Vows</h3>
+                    <div style="height: 180px; background-color: #ededed; border-radius: 10px; margin-bottom: 25px; display: flex; align-items: center; justify-content: center; font-size: 1em; color: #666; border: 1px dashed #ccc;" role="img" aria-label="Placeholder for an image showing Mark Hartsoe personally engaging in a community service event, like gardening or distributing aid.">
+                        [Placeholder: Image of Mark's Personal Participation / Seals of Tribute]
+                    </div>
+                    <p>Our commitment is not merely a decree; it's manifested through consistent, verifiable action and the Champion's Own Hand.</p>
+                    <a href="#" class="btn btn-steel">View Our Full Oath Chronicle</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Enlist Your Warrior) -->
+    <section id="contact">
+        <div class="container" style="text-align: center;">
+            <h2>Enlist Your Warrior: Sound the Summoning Horn Today.</h2>
+            <p>Your champion awaits your call to arms. We are here to lead you through your trials with unwavering confidence and empathetic reassurance. Compel immediate action towards your rightful victory.</p>
+            <a href="tel:+18651234567" class="phone-highlight">(865) 123-4567</a>
+            <p style="margin-top: 25px;">Or send us your Call-to-Arms Brief below:</p>
+            <form>
+                <input type="text" placeholder="Your Full Name" required aria-label="Your Full Name">
+                <input type="email" placeholder="Your Email Address" required aria-label="Your Email Address">
+                <input type="tel" placeholder="Your Phone Number (Optional)" aria-label="Your Phone Number">
+                <textarea placeholder="Briefly describe your trial. Every detail aids the forging of your case." rows="6" required aria-label="Description of your legal trial"></textarea>
+                <button type="submit" class="btn">Forge Alliance</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 Hartsoe Law Firm. All Rights Reserved. The Saga of Volholla Continues.</p>
+            <p>Champion-Warriors, fiercely loyal and deeply rooted in East Tennessee.</p>
+            <p><a href="#">Privacy Lore</a> | <a href="#">Terms of Alliance</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Subtle Animations: Sections fade in as they become visible
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll('section');
+
+            const observerOptions = {
+                root: null, // relative to the viewport
+                rootMargin: '0px',
+                threshold: 0.1 // 10% of the section must be visible to trigger animation
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target); // Stop observing once visible
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => {
+                // The hero section is designed to be immediately visible and animated, so it's not observed for scroll.
+                if (!section.classList.contains('hero')) {
+                    observer.observe(section);
+                }
+            });
+
+            // Smooth scroll for internal navigation links, adjusting for sticky header
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+
+                    if (targetElement) {
+                        const headerOffset = document.querySelector('.top-nav').offsetHeight;
+                        const elementPosition = targetElement.getBoundingClientRect().top + window.pageYOffset;
+                        const offsetPosition = elementPosition - headerOffset - 30; // Added extra padding for better visual alignment below header
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

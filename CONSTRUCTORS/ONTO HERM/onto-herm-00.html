@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hartsoe Law Firm: Your Hometown Advocate</title>
+    <!--
+    *   THE ONTO-HERMENEUTIC INTERFACE: IMPUTING CULTURAL MEANING
+    *   Font Voices: Playfair Display for established wisdom, Inter for local friendliness and clarity.
+    -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /*
+        *   SACRAL CRAFTSMAN'S PALETTE & TOOLKIT
+        *   CSS as Semiotic Force, Mood Conductor, and Sacred Geometry.
+        */
+
+        :root {
+            /* Invoking Local Trust, Credibility, and Factuality */
+            --gold: #B8860B; /* Dark Goldenrod - Value, Consequence, Divine Seal */
+            --deep-green: #2F4F4F; /* Dark Slate Gray - Rootedness, Stability, Authority */
+            --light-cream: #FDF9F3; /* Near White - Breathable, Clarity, Open Space */
+            --subtle-blue-gradient-start: #E0EBF5; /* Light Steel Blue - Confidence, Structure */
+            --subtle-blue-gradient-end: #C6DDEB; /* Light Blue - Empathy, Calm */
+            --warm-tone-start: #FFF5E1; /* Moccasin - Tactile, Welcoming */
+            --warm-tone-end: #FFEBCD; /* Blanched Almond - Empathy, Comfort */
+            --text-dark: #333; /* For legibility on light backgrounds */
+            --text-light: #FDF9F3; /* For legibility on dark backgrounds */
+            --border-color: rgba(0, 0, 0, 0.1); /* Gentle separation, not harsh division */
+
+            /* Font Voices: Serif for established wisdom, sans-serif for local friendliness. */
+            --font-wisdom: 'Playfair Display', serif;
+            --font-friendliness: 'Inter', sans-serif;
+        }
+
+        /* Global Reset & Body Styles - The Cosmic Canvas */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-friendliness);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--light-cream);
+            overflow-x: hidden; /* Prevents horizontal scroll from animations */
+        }
+
+        /* Typography - Moral Voices and Liturgical Steps */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-wisdom);
+            color: var(--deep-green);
+            margin-bottom: 0.8em;
+            text-align: center; /* Headings as liturgical steps */
+        }
+
+        h1 { font-size: 3em; color: var(--gold); margin-top: 0.5em; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); }
+        h2 { font-size: 2.2em; }
+        h3 { font-size: 1.8em; }
+        p { margin-bottom: 1em; }
+        a {
+            color: var(--gold);
+            text-decoration: none;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+        }
+        a:hover {
+            color: var(--deep-green);
+            border-bottom: 1px solid var(--deep-green);
+        }
+
+        /* Container - The Ritual Enclosure for Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /*
+        *   ① THE SYSTEM OF SYMBOLS (HTML + CSS)
+        *   Rendering icons, emblems, and signifiers.
+        */
+
+        header {
+            background-color: var(--deep-green);
+            color: var(--text-light);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            padding-left: 2rem;
+        }
+        .logo img {
+            height: 50px; /* Represents the East Tennessee Mountain silhouette */
+            margin-right: 10px;
+            filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5)); /* Subtle glow for sacred emblem */
+        }
+        .logo span {
+            font-family: var(--font-wisdom);
+            font-size: 1.8em;
+            color: var(--text-light);
+            font-weight: 700;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            padding-right: 2rem;
+        }
+        nav ul li {
+            margin-left: 2em;
+        }
+        nav ul li a {
+            color: var(--text-light);
+            font-weight: 400;
+            position: relative;
+            padding-bottom: 5px;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        nav ul li a::after { /* Movement path & hierarchy indication */
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            display: block;
+            margin-top: 5px;
+            right: 0;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+        nav ul li a:hover::after {
+            width: 100%;
+            left: 0;
+            background: var(--gold);
+        }
+        nav ul li a:hover {
+            color: var(--gold);
+            transform: translateY(-2px);
+        }
+
+        /* CTAs - Moral Injunctions, glowing with consequence */
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--gold), #FFD700); /* Gold shimmer for consequence */
+            color: var(--deep-green);
+            padding: 0.9em 1.8em;
+            border-radius: 5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+            box-shadow: 0 0 10px rgba(184, 134, 11, 0.4); /* Gentle initial glow */
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-friendliness);
+        }
+        .cta-button:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 0 20px rgba(184, 134, 11, 0.8), 0 5px 15px rgba(0,0,0,0.2); /* Enhanced glow, lifted */
+            filter: brightness(1.1);
+        }
+
+        /*
+        *   ② MOODS & AFFECTIVE AURA (CSS + JS)
+        *   Translating affective states into immersive feeling-forms.
+        */
+
+        #hero-enactment {
+            background: linear-gradient(to bottom right, var(--subtle-blue-gradient-start), var(--subtle-blue-gradient-end)); /* Confidence via subtle blue gradients */
+            padding: 6rem 2rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 70vh;
+            position: relative;
+            overflow: hidden;
+        }
+        #hero-enactment::before { /* Conceptual sunrise gradient over mountains */
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://via.placeholder.com/1500x800/87CEEB/E6E6FA?text=East+Tennessee+Skyline') no-repeat center center/cover; /* Placeholder for mountain background */
+            opacity: 0.3; /* Subtle presence */
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0; /* For gentle fade-in animation */
+            transform: translateY(20px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+            will-change: opacity, transform;
+        }
+        .hero-content.fade-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-portrait {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--gold); /* Sanctifying the image */
+            box-shadow: 0 0 15px rgba(184, 134, 11, 0.5); /* Halo of trust */
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title {
+            color: var(--gold);
+            font-size: 3.5em;
+            margin-bottom: 0.5em;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .hero-tagline {
+            font-size: 1.6em;
+            color: var(--deep-green);
+            margin-bottom: 2em;
+            font-family: var(--font-friendliness);
+            font-weight: 300;
+        }
+
+        .phone-highlight {
+            font-size: 2.5em;
+            color: var(--deep-green);
+            font-weight: 700;
+            margin-top: 1.5em;
+            letter-spacing: 0.03em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .phone-highlight:hover { /* Urgency through subtle active animation */
+            color: var(--gold);
+            transform: scale(1.02);
+        }
+
+        /* Whitespace as a Ritual Field of Clarity */
+        section {
+            padding: 4rem 0;
+            border-bottom: 1px solid var(--border-color);
+            position: relative; /* For scroll-fade animation */
+            opacity: 0; /* For gentle fade-in animation */
+            transform: translateY(30px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+            will-change: opacity, transform;
+        }
+        section.fade-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        /*
+        *   ③ COSMOLOGIES OF ORDER (Structure & Information Logic)
+        *   Layout as sacred architecture, map of what this world believes is true.
+        */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr; /* Default to single column for smaller screens */
+            gap: 2.5rem; /* Sacred spacing */
+            align-items: center; /* Vertical alignment for balance */
+        }
+        @media (min-width: 768px) {
+            .grid-layout {
+                grid-template-columns: 1fr 1.5fr; /* Balances narrative (left) and action (right) */
+            }
+            .grid-layout.reverse-columns {
+                grid-template-columns: 1.5fr 1fr; /* Reverses flow for visual variety */
+            }
+            .grid-layout > *:first-child {
+                text-align: right;
+                padding-right: 2rem;
+            }
+            .grid-layout > *:last-child {
+                text-align: left;
+                padding-left: 2rem;
+            }
+        }
+
+        .icon-row { /* Organizing icon rows as ritual gestures */
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            padding: 1.5rem 0;
+            background-color: var(--warm-tone-start); /* Tactile, empathetic background */
+            border-radius: 8px;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+        .icon-row img {
+            height: 80px;
+            filter: drop-shadow(2px 2px 5px rgba(0,0,0,0.1)); /* Divine seals */
+            transition: transform 0.3s ease;
+        }
+        .icon-row img:hover {
+            transform: scale(1.08);
+        }
+
+        /*
+        *   ④ AURA OF FACTUALITY (Evidentiary Aesthetics)
+        *   Facts as witnesses, sacred inscription.
+        */
+        .metric { /* Typographic emphasis to sanctify metrics */
+            font-family: var(--font-wisdom);
+            font-size: 2.8em;
+            color: var(--gold);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.1em;
+            text-align: center;
+        }
+        .metric-label {
+            font-size: 1.1em;
+            color: var(--deep-green);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: block;
+            text-align: center;
+        }
+
+        .testimonial-block { /* Rendering testimonials as spoken ritual */
+            background-color: var(--warm-tone-end);
+            padding: 2.5rem;
+            border-left: 5px solid var(--gold); /* Ritual mark of authenticity */
+            margin: 2.5rem auto;
+            max-width: 800px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            position: relative;
+            font-style: italic;
+            color: var(--text-dark);
+        }
+        .testimonial-block blockquote {
+            font-size: 1.3em;
+            margin-bottom: 1em;
+            line-height: 1.8;
+            quotes: "“" "”" "‘" "’";
+        }
+        .testimonial-block blockquote::before {
+            content: open-quote;
+            font-size: 3em;
+            line-height: 0.1em;
+            margin-right: 0.25em;
+            vertical-align: -0.4em;
+            color: var(--gold);
+        }
+        .testimonial-block cite {
+            display: block;
+            text-align: right;
+            font-size: 1em;
+            color: var(--deep-green);
+            font-style: normal;
+            font-weight: 700;
+        }
+        .testimonial-block cite::before {
+            content: "— "; /* Enhancing attribution */
+        }
+
+        /*
+        *   ⑤ UNIQUE REALITY: SPECIFICITY AS SACRED DIFFERENCE
+        *   Weaving locality, narrative, and identity.
+        */
+        .local-detail { /* Locality: place-names, familial references, accents of tone */
+            font-family: var(--font-wisdom);
+            font-size: 1.1em;
+            color: var(--deep-green);
+            margin-top: 1em;
+            text-align: center;
+        }
+
+        .farmhouse-story-img { /* Narrative: specific imagery */
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            margin: 0 auto 1.5rem auto;
+            display: block;
+            border: 3px solid var(--deep-green); /* Rooted, authentic border */
+        }
+
+        /* Footer - Anchoring the World, affirming identity */
+        footer {
+            background-color: var(--deep-green);
+            color: var(--text-light);
+            padding: 2.5rem 0;
+            text-align: center;
+            font-size: 0.9em;
+        }
+        footer p {
+            margin-bottom: 0.5em;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: underline;
+        }
+        footer a:hover {
+            color: var(--light-cream);
+        }
+
+        /* Responsive Adjustments - A Cosmology Must Adapt */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5em; }
+            h2 { font-size: 1.8em; }
+            h3 { font-size: 1.5em; }
+
+            .logo span {
+                font-size: 1.4em;
+            }
+            nav ul {
+                display: none; /* For mobile simplicity, focus on central symbols */
+            }
+            header {
+                justify-content: center; /* Center logo on small screens */
+            }
+
+            .hero-title {
+                font-size: 2.5em;
+            }
+            .hero-tagline {
+                font-size: 1.2em;
+            }
+            .phone-highlight {
+                font-size: 1.8em;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+
+            .grid-layout {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .grid-layout > *:first-child,
+            .grid-layout > *:last-child {
+                text-align: center;
+                padding: 0;
+            }
+
+            .icon-row {
+                flex-direction: column; /* Stack badges vertically for smaller screens */
+                align-items: center;
+            }
+            .icon-row img {
+                height: 60px; /* Smaller badges for less visual dominance on mobile */
+            }
+
+            .testimonial-block {
+                padding: 1.5rem;
+                margin: 1.5rem auto;
+            }
+            .testimonial-block blockquote {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!--
+    *   THE ONTO-HERMENEUTIC INTERFACE FOR CULTURAL WEB ENACTMENT
+    *   Hartsoe Law Firm Homepage (Graphic-focused) - A Digital Ritual of Trust.
+    *   This is not web design. This is ritualized cultural transcription into light.
+    -->
+
+    <header role="banner" aria-label="Site Navigation">
+        <div class="logo">
+            <img src="https://via.placeholder.com/60x50/2F4F4F/B8860B?text=MTN" alt="Hartsoe Law Firm Mountain Logo - Symbol of East Tennessee roots and enduring strength, gold accent.">
+            <span>Hartsoe Law Firm</span>
+        </div>
+        <nav role="navigation" aria-label="Main Menu">
+            <ul>
+                <li><a href="#hero-enactment" aria-label="Navigate to Firm Overview">Home</a></li>
+                <li><a href="#our-approach" aria-label="Navigate to Our Approach">Our Approach</a></li>
+                <li><a href="#credentials" aria-label="Navigate to Credentials and Achievements">Credentials</a></li>
+                <li><a href="#our-story" aria-label="Navigate to Our Story and Community">Our Story</a></li>
+                <li><a href="#contact" aria-label="Navigate to Contact Information">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main role="main">
+        <!--
+        *   SECTION 1: HERO ENACTMENT - CONFIDENCE, EMPATHY, URGENCY
+        *   Ritual Enclosure: The Gateway to Trust.
+        *   Moods: Soothe, convey competence, induce call.
+        -->
+        <section id="hero-enactment" role="region" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <img src="https://via.placeholder.com/180x180/ADD8E6/2F4F4F?text=Attorney+Portrait" alt="Smiling and confident portrait of Attorney John Hartsoe, conveying trust and competence." class="hero-portrait">
+                <h1 id="hero-title" class="hero-title">Hartsoe Law Firm</h1>
+                <p class="hero-tagline">Your Proven Hometown Advocate in East Tennessee.</p>
+                <a href="#contact" class="cta-button" role="button">Request a Free Consultation</a>
+                <p class="phone-highlight">Call Now: <a href="tel:+18655551234" aria-label="Call Hartsoe Law Firm at 865-555-1234">(865) 555-1234</a></p>
+            </div>
+        </section>
+
+        <!--
+        *   SECTION 2: OUR APPROACH - COSMOLOGIES OF ORDER
+        *   Ritual Enclosure: The Unfolding of Justice.
+        *   Logic of Flow: "The world is not random. Here, justice unfolds lawfully."
+        -->
+        <section id="our-approach" role="region" aria-labelledby="approach-heading">
+            <div class="container">
+                <h2 id="approach-heading">Our Steadfast Approach to Your Justice</h2>
+                <div class="grid-layout">
+                    <div>
+                        <h3 class="local-detail">Understanding East Tennessee's Heart</h3>
+                        <p>We believe true advocacy begins with deep understanding. Our firm is built on the foundation of East Tennessee values—community, resilience, and unwavering support. We listen, we understand, and we act with the precision and care your unique situation demands.</p>
+                        <p>Our approach is not just about legal strategy; it's about restoring peace and ensuring that your story, lived among these very mountains, is heard and honored.</p>
+                    </div>
+                    <div>
+                        <!-- Legal frameworks and ethical imperatives as ritual pathways -->
+                        <p><strong>Step 1: Listening with Intent.</strong> We begin by dedicating ourselves to understanding every facet of your experience, ensuring no detail is overlooked.</p>
+                        <p><strong>Step 2: Crafting Your Path.</strong> Utilizing our profound legal knowledge, we forge a clear, strategic pathway tailored specifically to your needs and objectives.</p>
+                        <p><strong>Step 3: Relentless Advocacy.</strong> We stand by your side, tirelessly defending your rights and pursuing the justice you deserve, every step of the way.</p>
+                        <a href="#contact" class="cta-button" role="button">Begin Your Path to Justice</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--
+        *   SECTION 3: CREDENTIALS - AURA OF FACTUALITY
+        *   Ritual Enclosure: Seals of Authority.
+        *   Evidentiary Aesthetics: "This happened. This mattered. This matters now."
+        -->
+        <section id="credentials" role="region" aria-labelledby="credentials-heading">
+            <div class="container">
+                <h2 id="credentials-heading">Confirming Our Proven Excellence</h2>
+                <div class="icon-row">
+                    <!-- Display badges and logos as divine seals -->
+                    <img src="https://via.placeholder.com/100x100/2F4F4F/B8860B?text=Justia+10.0" alt="Justia 10.0 Superb Rating badge, signifying top-tier legal performance and credibility.">
+                    <img src="https://via.placeholder.com/100x100/2F4F4F/B8860B?text=AV+Preeminent" alt="Martindale-Hubbell AV Preeminent Rating badge, highest peer review rating for professional excellence.">
+                    <img src="https://via.placeholder.com/100x100/2F4F4F/B8860B?text=Top+100+Lawyers" alt="National Trial Lawyers Top 100 Trial Lawyers seal, confirming elite trial advocacy skills.">
+                    <img src="https://via.placeholder.com/100x100/2F4F4F/B8860B?text=Board+Member" alt="Icon representing active board memberships and community leadership.">
+                </div>
+                <!-- Render testimonials as spoken ritual -->
+                <div class="testimonial-block">
+                    <blockquote>"When our family faced unthinkable trauma, Hartsoe Law Firm stepped in not just as lawyers, but as guardians. Their relentless pursuit of justice and genuine care for our well-being was truly sacred. They made us feel safe again. We are forever grateful."</blockquote>
+                    <cite>— Sarah L., Knoxville, TN (Pandemic-related case)</cite>
+                </div>
+                <div class="grid-layout reverse-columns">
+                    <div>
+                        <!-- Typographic emphasis to sanctify metrics -->
+                        <span class="metric">25+</span>
+                        <span class="metric-label">Years of Dedicated Service</span>
+                    </div>
+                    <div>
+                        <p>For over two decades, Hartsoe Law Firm has been a pillar of legal strength in East Tennessee. Our commitment to justice is etched in every case we've championed, every client we've uplifted. This is not merely a business; it is a lifetime of advocacy—evidence of ethical being.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--
+        *   SECTION 4: OUR STORY - UNIQUE REALITY
+        *   Ritual Enclosure: The Grain of a Life Lived Among the People.
+        *   Specificity as Sacred Difference: "No other site could be this site."
+        -->
+        <section id="our-story" role="region" aria-labelledby="story-heading">
+            <div class="container">
+                <h2 id="story-heading">Our Story: Rooted in East Tennessee</h2>
+                <div class="grid-layout">
+                    <div>
+                        <!-- Narrative: Farmhouse origin imagery -->
+                        <img src="https://via.placeholder.com/600x400/8B4513/FFF8DC?text=Historic+Farmhouse" alt="Historic East Tennessee farmhouse, representing the firm's humble and authentic origins." class="farmhouse-story-img">
+                    </div>
+                    <div>
+                        <h3>From Humble Roots to Hometown Heroes</h3>
+                        <p>The Hartsoe Law Firm began not in a gleaming city tower, but in a small, historic farmhouse right here in East Tennessee. This origin story, steeped in the soil and spirit of our community, informs every action we take. We understand the sacrifices, the dreams, and the struggles of our neighbors because we are one of them.</p>
+                        <p>Our commitment extends beyond legal battles. We are actively involved in local charities, support youth programs, and provide pro bono assistance because giving back is not a policy; it's an imperative woven into the fabric of who we are. It is the unmistakable grain of a life lived among the people.</p>
+                        <p class="local-detail">Our office is conveniently located across from the TARGET in downtown Knoxville, a familiar landmark making us easily accessible for all our neighbors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--
+        *   SECTION 5: CONTACT ENACTMENT - URGENCY & CONSEQUENCE
+        *   Ritual Enclosure: The Final Injunction.
+        -->
+        <section id="contact" role="region" aria-labelledby="contact-heading" style="background-color: var(--deep-green); color: var(--text-light); padding: 4rem 0;">
+            <div class="container" style="text-align: center;">
+                <h2 id="contact-heading" style="color: var(--gold);">Take the First Step Towards Justice</h2>
+                <p style="font-size: 1.2em; margin-bottom: 2em; max-width: 700px; margin-left: auto; margin-right: auto;">Your journey to resolution begins with a conversation. Reach out to our dedicated team today for a free, confidential consultation. Let us hear your story and help you find your path forward.</p>
+                <a href="tel:+18655551234" class="cta-button" role="button" aria-label="Call Hartsoe Law Firm Now">(865) 555-1234</a>
+                <a href="mailto:info@hartsoelaw.com" class="cta-button" role="button" aria-label="Email Hartsoe Law Firm">Email Us Directly</a>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p>© 2023 Hartsoe Law Firm. All Rights Reserved. Protecting East Tennessee since [Firm Established Year].</p>
+            <p>
+                <a href="#" aria-label="Read our Privacy Policy">Privacy Policy</a> |
+                <a href="#" aria-label="Review our Terms of Service">Terms of Service</a> |
+                <a href="#" aria-label="View Legal Disclaimer">Disclaimer</a>
+            </p>
+            <p>This is not web design. This is ritualized cultural transcription into light.</p>
+        </div>
+    </footer>
+
+    <script>
+        /*
+        *   TEMPORAL PERMISSION - Motion as Trust Emergence
+        *   JavaScript for gentle fade-ins on scroll, allowing meaning to land.
+        */
+        document.addEventListener('DOMContentLoaded', () => {
+            const faders = document.querySelectorAll('.hero-content, section');
+
+            const appearOptions = {
+                threshold: 0.2, /* Element is 20% in view */
+                rootMargin: "0px 0px -50px 0px" /* Adjust when it appears */
+            };
+
+            const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    } else {
+                        entry.target.classList.add('fade-in');
+                        appearOnScroll.unobserve(entry.target); /* Observe once, then stop */
+                    }
+                });
+            }, appearOptions);
+
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+        });
+    </script>
+</body>
+</html>

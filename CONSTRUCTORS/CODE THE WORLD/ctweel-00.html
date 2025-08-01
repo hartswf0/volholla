@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Saga of Volholla: Hartsoe Law Firm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-R7rJc3wK7p4zP8m4F71t2UjV1b6+S8lK2+8o0+j7GzX0j6y1G3aX0j8Q6w4x+3t2q5bW2A7p0+5X0+0+A9k2Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* Energetic Tuning, Consecrating Space */
+
+        :root {
+            --color-steel-blue-gray: #4F6D7A; /* For strength, justice, loyalty */
+            --color-dark-forest-green: #264653; /* For deep roots, growth, endurance */
+            --color-valor-gold: #E9C46A; /* For victory, honor, excellence */
+            --color-sunstone-orange: #F4A261; /* For warmth, energy, compassion */
+            --color-soft-parchment: #FDF9F3; /* For ancient scrolls, inviting touch */
+            --color-shadow-cinder: #2C3E50; /* For solemnity, weight */
+            --color-mountain-mist: #ECEFF1; /* For clarity, silent contracts */
+
+            --font-saga: 'Playfair Display', serif; /* For headlines, gravitas, historic strength */
+            --font-scribe: 'Open Sans', sans-serif; /* For body, clarity, universal readability */
+
+            --unit-of-measure: 1.5rem;
+            --cosmic-boundary: 1100px;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-scribe);
+            line-height: 1.6;
+            color: var(--color-shadow-cinder);
+            background-color: var(--color-soft-parchment);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-saga);
+            color: var(--color-dark-forest-green);
+            margin-top: calc(var(--unit-of-measure) * 2.5);
+            margin-bottom: var(--unit-of-measure);
+            line-height: 1.2;
+            text-align: center;
+        }
+        h1 { font-size: 3.2rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); color: var(--color-valor-gold); }
+        h2 { font-size: 2.6rem; }
+        h3 { font-size: 2rem; color: var(--color-shadow-cinder); }
+        h4 { font-size: 1.5rem; color: var(--color-shadow-cinder); }
+
+        p {
+            margin-bottom: var(--unit-of-measure);
+            font-size: 1.15rem;
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        a {
+            color: var(--color-sunstone-orange);
+            text-decoration: none;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+        }
+        a:hover {
+            color: var(--color-valor-gold);
+            border-bottom: 1px solid var(--color-valor-gold);
+        }
+
+        .button {
+            display: inline-block;
+            padding: var(--unit-of-measure) calc(var(--unit-of-measure) * 2);
+            background-color: var(--color-sunstone-orange);
+            color: var(--color-shadow-cinder);
+            font-family: var(--font-saga);
+            font-size: 1.3rem;
+            font-weight: bold;
+            border: 2px solid var(--color-sunstone-orange);
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .button:hover {
+            background-color: var(--color-valor-gold);
+            color: var(--color-dark-forest-green);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+
+        header {
+            background: linear-gradient(to right, var(--color-dark-forest-green), var(--color-steel-blue-gray));
+            color: var(--color-soft-parchment);
+            padding: calc(var(--unit-of-measure) * 1) 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--color-valor-gold);
+        }
+        header h1 {
+            color: var(--color-valor-gold);
+            margin: 0;
+            font-size: 3rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.2rem;
+            color: var(--color-mountain-mist);
+            margin-bottom: var(--unit-of-measure);
+        }
+
+        nav {
+            margin-top: var(--unit-of-measure);
+            font-family: var(--font-scribe);
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: calc(var(--unit-of-measure) * 1);
+        }
+        nav ul li a {
+            color: var(--color-mountain-mist);
+            font-size: 1.1rem;
+            font-weight: 600;
+            padding: 0.75rem 1.25rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+            white-space: nowrap;
+            border-bottom: none;
+        }
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: var(--color-valor-gold);
+            transform: translateY(-2px);
+        }
+
+        main {
+            flex-grow: 1;
+            padding-bottom: calc(var(--unit-of-measure) * 4);
+        }
+
+        .section {
+            padding: calc(var(--unit-of-measure) * 4) 0;
+            text-align: center;
+            background-color: var(--color-soft-parchment);
+            position: relative;
+            overflow: hidden;
+        }
+        .section-alt {
+            background-color: var(--color-mountain-mist);
+        }
+
+        .container {
+            max-width: var(--cosmic-boundary);
+            margin: 0 auto;
+            padding: 0 var(--unit-of-measure);
+            box-sizing: border-box;
+        }
+
+        .hero {
+            background-image: linear-gradient(rgba(79, 109, 122, 0.8), rgba(38, 70, 83, 0.8)), url('https://raw.githubusercontent.com/faraazshaukat/random-files/main/stone-texture.jpeg');
+            background-size: cover;
+            background-blend-mode: overlay;
+            padding: calc(var(--unit-of-measure) * 6) 0;
+            color: var(--color-shadow-cinder);
+            text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 1;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(var(--color-soft-parchment), 0.2);
+            z-index: -1;
+        }
+        .hero .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: calc(var(--unit-of-measure) * 2);
+        }
+        .hero-content {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-image {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid var(--color-valor-gold);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transition: transform 0.5s ease;
+        }
+        .hero-image:hover {
+            transform: scale(1.03);
+        }
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: var(--unit-of-measure);
+            color: var(--color-valor-gold);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+        }
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: calc(var(--unit-of-measure) * 2);
+            color: var(--color-soft-parchment);
+            font-weight: 300;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .badges-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: calc(var(--unit-of-measure) * 1.5);
+            margin-top: calc(var(--unit-of-measure) * 2);
+        }
+        .badge-item img {
+            height: 110px;
+            width: auto;
+            object-fit: contain;
+            filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.15));
+            transition: transform 0.3s ease;
+        }
+        .badge-item img:hover {
+            transform: scale(1.08);
+        }
+
+        .firm-story-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: calc(var(--unit-of-measure) * 3);
+            text-align: left;
+            margin-top: calc(var(--unit-of-measure) * 3);
+        }
+        @media (min-width: 768px) {
+            .firm-story-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        .story-block {
+            padding: calc(var(--unit-of-measure) * 1.5);
+            background-color: var(--color-soft-parchment);
+            border-left: 6px solid var(--color-sunstone-orange);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .story-block h3 {
+            margin-top: 0;
+            color: var(--color-dark-forest-green);
+            text-align: left;
+        }
+        .story-block p {
+            font-size: 1.05rem;
+            text-align: left;
+            margin-left: 0;
+            margin-right: 0;
+            margin-bottom: 1rem;
+        }
+        .landmark-map {
+            width: 100%;
+            height: 350px;
+            border: 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            filter: grayscale(10%);
+            margin-top: var(--unit-of-measure);
+        }
+
+        .practice-areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: calc(var(--unit-of-measure) * 2);
+            margin-top: calc(var(--unit-of-measure) * 2);
+        }
+        .practice-card {
+            background-color: #fff;
+            padding: calc(var(--unit-of-measure) * 1.5);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 6px solid var(--color-dark-forest-green);
+            display: flex;
+            flex-direction: column;
+        }
+        .practice-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .practice-card h4 {
+            color: var(--color-valor-gold);
+            margin-top: 0.5rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .practice-card p {
+            font-size: 1rem;
+            color: #555;
+            text-align: center;
+            margin-left: 0;
+            margin-right: 0;
+            flex-grow: 1;
+        }
+        .practice-areas .button {
+            margin-top: var(--unit-of-measure);
+        }
+        .practice-card .glyph-icon {
+            font-size: 2.5rem;
+            color: var(--color-steel-blue-gray);
+            margin-bottom: 0.5rem;
+            font-family: sans-serif; /* Ensure these specific glyphs render */
+        }
+
+        .giving-back-timeline {
+            display: flex;
+            flex-direction: column;
+            gap: calc(var(--unit-of-measure) * 3);
+            margin-top: calc(var(--unit-of-measure) * 3);
+            text-align: left;
+        }
+        .timeline-year {
+            position: relative;
+            padding-left: 50px;
+            border-left: 3px solid var(--color-dark-forest-green);
+        }
+        .timeline-year::before {
+            content: attr(data-year);
+            position: absolute;
+            left: -15px;
+            top: 0;
+            background-color: var(--color-sunstone-orange);
+            color: var(--color-shadow-cinder);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-family: var(--font-saga);
+            transform: translateX(-100%);
+        }
+        .timeline-content h3 {
+            text-align: left;
+            margin-top: 0;
+            margin-bottom: var(--unit-of-measure);
+        }
+        .timeline-content p {
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+        .timeline-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: var(--unit-of-measure);
+            margin-top: var(--unit-of-measure);
+        }
+        .timeline-images img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+        .timeline-images img:hover {
+            transform: scale(1.05);
+        }
+        .partner-logos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--unit-of-measure);
+            margin-top: calc(var(--unit-of-measure) * 2);
+        }
+        .partner-logos img {
+            max-height: 80px;
+            width: auto;
+            filter: grayscale(80%);
+            transition: filter 0.3s ease;
+        }
+        .partner-logos img:hover {
+            filter: grayscale(0%);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: calc(var(--unit-of-measure) * 2);
+            margin-top: calc(var(--unit-of-measure) * 2);
+        }
+        @media (min-width: 768px) {
+            .testimonials-grid {
+                grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            }
+        }
+        .testimonial-card {
+            background-color: #fff;
+            padding: calc(var(--unit-of-measure) * 1.5);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: left;
+            border-top: 4px solid var(--color-valor-gold);
+            font-style: italic;
+            position: relative;
+            overflow: hidden;
+        }
+        .testimonial-card p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+            margin-left: 0;
+            margin-right: 0;
+            position: relative;
+            z-index: 1;
+        }
+        .testimonial-card cite {
+            display: block;
+            text-align: right;
+            font-style: normal;
+            font-weight: 600;
+            color: var(--color-dark-forest-green);
+            margin-top: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+        .stars {
+            color: var(--color-sunstone-orange);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            text-align: right;
+            position: relative;
+            z-index: 1;
+        }
+        .testimonial-card .glyph-icon-quote {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 5rem;
+            color: rgba(var(--color-sunstone-orange), 0.1);
+            z-index: 0;
+            line-height: 1;
+            font-family: sans-serif; /* Ensure these specific glyphs render */
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: calc(var(--unit-of-measure) * 2);
+            margin-top: calc(var(--unit-of-measure) * 2);
+        }
+        @media (min-width: 768px) {
+            .blog-grid {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+        .blog-posts {
+            display: flex;
+            flex-direction: column;
+            gap: calc(var(--unit-of-measure) * 1.5);
+        }
+        .blog-post-preview {
+            background-color: #fff;
+            padding: calc(var(--unit-of-measure) * 1.5);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: left;
+            border-top: 4px solid var(--color-dark-forest-green);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .blog-post-preview:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+        .blog-post-preview h3 {
+            margin-top: 0;
+            text-align: left;
+            color: var(--color-valor-gold);
+            font-size: 1.7rem;
+        }
+        .blog-post-meta {
+            font-size: 0.9rem;
+            color: var(--color-steel-blue-gray);
+            margin-bottom: var(--unit-of-measure);
+            display: block;
+        }
+        .blog-post-meta strong {
+            color: var(--color-shadow-cinder);
+        }
+        .blog-post-preview p {
+            font-size: 1rem;
+            margin-left: 0;
+            margin-right: 0;
+        }
+        .blog-post-preview a.read-more {
+            display: inline-block;
+            margin-top: 1rem;
+            font-weight: 600;
+            color: var(--color-dark-forest-green);
+        }
+        .blog-sidebar {
+            background-color: #fff;
+            padding: calc(var(--unit-of-measure) * 1.5);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+        .blog-sidebar h4 {
+            margin-top: 0;
+            text-align: left;
+            color: var(--color-shadow-cinder);
+            border-bottom: 1px solid var(--color-mountain-mist);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .blog-sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .blog-sidebar ul li {
+            margin-bottom: 0.7rem;
+        }
+        .blog-sidebar ul li a {
+            font-size: 1rem;
+            color: var(--color-shadow-cinder);
+            transition: color 0.2s ease;
+        }
+        .blog-sidebar ul li a:hover {
+            color: var(--color-valor-gold);
+            border-bottom: none;
+        }
+        .blog-sidebar .search-form {
+            display: flex;
+            margin-bottom: calc(var(--unit-of-measure) * 1.5);
+        }
+        .blog-sidebar input[type="search"] {
+            flex-grow: 1;
+            padding: 0.75rem;
+            border: 1px solid var(--color-mountain-mist);
+            border-radius: 5px 0 0 5px;
+            font-size: 1rem;
+        }
+        .blog-sidebar button[type="submit"] {
+            padding: 0.75rem 1rem;
+            background-color: var(--color-dark-forest-green);
+            color: var(--color-valor-gold);
+            border: 1px solid var(--color-dark-forest-green);
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .blog-sidebar button[type="submit"]:hover {
+            background-color: var(--color-valor-gold);
+            color: var(--color-dark-forest-green);
+        }
+        .blog-sidebar button[type="submit"] .glyph-icon {
+            font-family: sans-serif; /* Ensure these specific glyphs render */
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: calc(var(--unit-of-measure) * 1.5);
+            margin-top: calc(var(--unit-of-measure) * 2);
+            text-align: left;
+        }
+        .news-item {
+            background-color: #fff;
+            padding: var(--unit-of-measure);
+            border-left: 4px solid var(--color-valor-gold);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .news-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+        .news-item h4 {
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+            color: var(--color-dark-forest-green);
+            text-align: left;
+            font-size: 1.3rem;
+        }
+        .news-item .news-date {
+            font-size: 0.9rem;
+            color: var(--color-steel-blue-gray);
+            margin-bottom: 0.8rem;
+            display: block;
+        }
+        .news-item p {
+            font-size: 1rem;
+            margin-left: 0;
+            margin-right: 0;
+            margin-bottom: 0.5rem;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1001;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.8);
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .modal-content {
+            background-color: var(--color-soft-parchment);
+            margin: auto;
+            padding: 20px;
+            border: 1px solid var(--color-valor-gold);
+            width: 90%;
+            max-width: 800px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            position: relative;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .modal-iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+            margin-bottom: 20px;
+        }
+        .modal-controls {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        .modal-control-btn {
+            background: none;
+            border: none;
+            font-size: 2.5rem;
+            color: var(--color-valor-gold);
+            cursor: pointer;
+            transition: color 0.3s ease, transform 0.2s ease;
+            padding: 5px 10px;
+            font-family: sans-serif; /* Ensure these specific glyphs render */
+        }
+        .modal-control-btn:hover {
+            color: var(--color-sunstone-orange);
+            transform: scale(1.1);
+        }
+        .modal-current-path {
+            color: var(--color-dark-forest-green);
+            font-family: var(--font-scribe);
+            font-size: 1rem;
+            margin-bottom: 15px;
+            text-align: center;
+            word-break: break-all;
+        }
+
+        aside.contact-cta {
+            background-color: var(--color-dark-forest-green);
+            color: var(--color-soft-parchment);
+            padding: calc(var(--unit-of-measure) * 3) 0;
+            text-align: center;
+            margin-top: calc(var(--unit-of-measure) * 4);
+            box-shadow: inset 0 5px 10px rgba(0,0,0,0.2);
+        }
+        aside.contact-cta h2 {
+            color: var(--color-valor-gold);
+            font-size: 2.5rem;
+            margin-bottom: var(--unit-of-measure);
+        }
+        aside.contact-cta p {
+            font-size: 1.3rem;
+            font-weight: 300;
+            margin-bottom: var(--unit-of-measure);
+            max-width: 900px;
+        }
+        aside.contact-cta .phone-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--color-valor-gold);
+            letter-spacing: 0.05em;
+            display: block;
+            margin-bottom: calc(var(--unit-of-measure) * 1.5);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+        aside.contact-cta .phone-number .glyph-icon {
+            font-size: 1.5em;
+            vertical-align: middle;
+            font-family: sans-serif; /* Ensure these specific glyphs render */
+        }
+        aside.contact-cta .contact-form-container {
+            background-color: rgba(255,255,255,0.1);
+            padding: calc(var(--unit-of-measure) * 2);
+            border-radius: 8px;
+            max-width: 600px;
+            margin: var(--unit-of-measure) auto;
+            text-align: left;
+        }
+        aside.contact-cta .contact-form-container label {
+            display: block;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--color-soft-parchment);
+            font-weight: 600;
+        }
+        aside.contact-cta .contact-form-container input[type="text"],
+        aside.contact-cta .contact-form-container input[type="email"],
+        aside.contact-cta .contact-form-container input[type="tel"],
+        aside.contact-cta .contact-form-container textarea {
+            width: calc(100% - 20px);
+            padding: 10px;
+            margin-bottom: var(--unit-of-measure);
+            border: 1px solid var(--color-sunstone-orange);
+            border-radius: 5px;
+            background-color: var(--color-soft-parchment);
+            color: var(--color-shadow-cinder);
+            font-size: 1rem;
+        }
+        aside.contact-cta .contact-form-container textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        aside.contact-cta .contact-form-container .button {
+            width: 100%;
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: var(--color-shadow-cinder);
+            color: var(--color-mountain-mist);
+            padding: calc(var(--unit-of-measure) * 2) 0;
+            text-align: center;
+            font-size: 0.95rem;
+            border-top: 6px solid var(--color-valor-gold);
+            margin-top: auto;
+        }
+        footer p {
+            margin: 0.5rem 0;
+            color: var(--color-mountain-mist);
+        }
+        footer a {
+            color: var(--color-sunstone-orange);
+        }
+        footer a:hover {
+            color: var(--color-valor-gold);
+        }
+
+        @media (max-width: 900px) {
+            h1 { font-size: 2.8rem; }
+            h2 { font-size: 2.2rem; }
+            h3 { font-size: 1.8rem; }
+            .hero h2 { font-size: 2.6rem; }
+            .hero p { font-size: 1.2rem; }
+            .hero-image { width: 220px; height: 220px; }
+            .button { font-size: 1.1rem; padding: 1rem 1.8rem; }
+            nav ul { flex-direction: column; gap: 0.5rem; }
+            nav ul li a { padding: 0.6rem; font-size: 1rem; }
+            .hero .container { flex-direction: column; }
+            .firm-story-grid, .testimonials-grid, .blog-grid, .news-grid { grid-template-columns: 1fr; }
+            .timeline-year::before { left: 0; top: -30px; transform: translateX(0); }
+            .timeline-year { padding-left: 0; border-left: none; }
+            aside.contact-cta .phone-number { font-size: 2.2rem; }
+            p { font-size: 1.05rem; }
+        }
+
+        [tabindex]:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+            outline: 3px solid var(--color-sunstone-orange);
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Saga of Volholla</h1>
+        <p>Hartsoe Law Firm: Champions Chosen by Fate, Bound by Oath.</p>
+        <nav aria-label="Paths within the Volholla Stronghold">
+            <ul>
+                <li><a href="#hero-altar">The Great Hall</a></li>
+                <li><a href="#our-credentials">Marks of Valor</a></li>
+                <li><a href="#practice-areas">Our War Crafts</a></li>
+                <li><a href="#giving-back">Hearth's Offerings</a></li>
+                <li><a href="#client-testimonials">Echoes of Gratitude</a></li>
+                <li><a href="#legal-insights">The Elder's Lore</a></li>
+                <li><a href="#firm-news">War Council Dispatches</a></li>
+                <li><a href="#contact-us">Enlist Your Warrior</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section: The Great Hall, where the saga truly begins -->
+        <section id="hero-altar" class="section hero">
+            <div class="container">
+                <img src="https://via.placeholder.com/280x280/E9C46A/264653?text=Champion+Mark+Hartsoe" alt="A resolute portrait of Mark Hartsoe, the seasoned Shield-Bearer of Volholla, ready to defend." class="hero-image">
+                <div class="hero-content">
+                    <h2>When the Fates Turn Against You, We Stand as Your Champion.</h2>
+                    <p>In the ancient lands of East Tennessee, where mountains rise like the shoulders of sleeping giants, a unique lineage of protectors emerges: The Volholla Warriors of Hartsoe Law Firm. We are not merely advocates; we are champions chosen by fate, bound by an unbreakable oath to the injured. Our strength is legend, our compassion a guiding light, and our victories echo through the valleys, assuring all who seek aid that there is no better choice to lead them through the trials.</p>
+                    <a href="#contact-us" class="button" aria-label="Summon your champion for a consultation">Summon Your Champion</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Credentials Section: The Marks of Divine Favor -->
+        <section id="our-credentials" class="section section-alt">
+            <div class="container">
+                <h2>Our Valor, Anointed by the Highest Councils</h2>
+                <p>The strength of our shield is not merely claimed; it is forged in countless trials and recognized by the grand tribunals that uphold the laws of the realm. Each mark signifies a blessing, a testament to our unwavering might in defense of the injured.</p>
+                <div class="badges-grid" role="group" aria-label="Formal Recognitions of Valour">
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x110/264653/E9C46A?text=Justia+10.0" alt="Justia 10.0 Rating: A Blessing of the Tribunal, signifying highest honor." tabindex="0">
+                    </div>
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x110/264653/E9C46A?text=AV+Preeminent" alt="Martindale-Hubbell AV Preeminent: A Mark of Divine Favor from the Elders." tabindex="0">
+                    </div>
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x110/264653/E9C46A?text=Top+100+Trial+Lawyers" alt="National Trial Lawyers Top 100: Seal of the Chosen, among the fiercest warriors." tabindex="0">
+                    </div>
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x110/264653/E9C46A?text=Super+Lawyers" alt="Super Lawyers: Recognized among the elite shield-bearers." tabindex="0">
+                    </div>
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x110/264653/E9C46A?text=Million+Dollar+Advocates" alt="Million Dollar Advocates Forum: Trophies of Triumph, marking grand victories." tabindex="0">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Firm Story Section: The Ancient Watchtowers of Volholla -->
+        <section class="section">
+            <div class="container">
+                <h2>Our Ancient Roots, Our Enduring Saga</h2>
+                <p>Hartsoe Law Firm is not merely a name; it is etched into the very stones of this land, born of the same earth and spirit as the people it defends. Our roots run deep, shaping every fiber of our protective oath.</p>
+                <div class="firm-story-grid">
+                    <div class="story-block">
+                        <h3>Our Garrison in the Valleys</h3>
+                        <p>Our stronghold is not just a place on the map; it is a beacon, a visible anchor in the daily rhythm of our community. Conveniently located <strong style="color:var(--color-sunstone-orange);">across from the Target in Maryville</strong>, we ensure that seeking justice is never an arduous journey. This is where your kin find solace, where local merchants find protection, and where the law becomes a tool for the people, not against them.</p>
+                        <iframe class="landmark-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3198.804961556858!2d-83.97495818468752!3d35.7533869801833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x885c306d5c36f235%3A0xe5a3c2a6d5c316d!2sTarget!5e0!3m2!1sen!2sus!4v1678901234567!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Map showing Hartsoe Law Firm's location across from Target in Maryville, TN."></iframe>
+                    </div>
+                    <div class="story-block">
+                        <h3>From Ancestral Homestead to Battle Hall</h3>
+                        <p>The spirit of our firm flows from the honest ground, from the very homestead where its foundations were first conceived. This is no mere corporate legion; it's a place where the virtues of tireless endeavor, unwavering integrity, and communal bond are paramount. We understand the true grit of East Tennessee, for we are of it. It is <strong style="color:var(--color-sunstone-orange);">Mark Hartsoe's sacred vow</strong>, brought to life for every ally, every clan, every lineage.</p>
+                        <p>We are often called upon by other champions who recognize our unique blend of local insight and strategic prowess. Our community pacts are not mere gestures; they are expressions of our deepest belief in giving back to the realm that has given us so much. This is how sacred institutions survive: by embodying their proof as ritualized form.</p>
+                    </div>
+                </div>
+                <!-- This button is for demonstrating the modal and its navigation, using glyphs -->
+                <a href="#" class="button" onclick="openIframeModal('mighty-morph-02.html'); return false;">𓊎 Explore a Sample Lore Scroll</a>
+            </div>
+        </section>
+
+        <!-- Practice Areas: Our War Crafts & Realms of Dominion -->
+        <section id="practice-areas" class="section section-alt">
+            <div class="container">
+                <h2>Our War Crafts: Realms of Dominion</h2>
+                <p>Each discipline we master is a distinct battlefield where we sculpt truth and manifest order, guiding you through the trials of your fate with heroic precision and the heart of a sworn protector. If you have been injured by another's folly, know that the Immutable Laws of Tennessee, particularly <strong style="color:var(--color-sunstone-orange);">Tenn. Code Ann. § 29-39-104</strong> regarding just recompense, provide a path to victory. As a Super Lawyer and Litigation Counsel of America Fellow, Mark Hartsoe leads with proven mastery.</p>
+                <div class="practice-areas-grid">
+                    <div class="practice-card">
+                        <span class="glyph-icon">𓃗</span>
+                        <h4>Chariot & War-Wagon Mishaps</h4>
+                        <p>From minor skirmishes to catastrophic collisions on the great roads, we navigate the intricacies of blame and bounty, ensuring your recovery of health and fortune is paramount.</p>
+                    </div>
+                    <div class="practice-card">
+                        <span class="glyph-icon">𓃰</span>
+                        <h4>Iron Steed Collisions</h4>
+                        <p>Known as the <strong style="color:var(--color-sunstone-orange);">"Guardian of the Iron Steeds"</strong> in East Tennessee, Mark Hartsoe understands the unique vulnerabilities and biases faced by riders. We fiercely protect your path on the open road.</p>
+                    </div>
+                    <div class="practice-card">
+                        <span class="glyph-icon">𓄀</span>
+                        <h4>Stronghold Invasions (Premises Liability)</h4>
+                        <p>When unsafe conditions within another's domain lead to injury—be it a stumble in a merchant's hall or an attack by a beast—we hold the domain lords accountable for their oath of care.</p>
+                    </div>
+                    <div class="practice-card">
+                        <span class="glyph-icon">𓃓</span>
+                        <h4>Sacred Passage Beyond (Wrongful Death)</h4>
+                        <p>The most profound loss demands the most compassionate and resolute advocacy. We guide families through the unbearable, seeking justice and dignity for those whose sagas ended too soon.</p>
+                    </div>
+                    <div class="practice-card">
+                        <span class="glyph-icon">𓏶</span>
+                        <h4>Spirit & Spine Afflictions</h4>
+                        <p>These life-altering injuries demand deep knowledge of healing and law. We work tirelessly to secure the resources necessary for lifelong care and rehabilitation, ensuring true restoration.</p>
+                    </div>
+                    <div class="practice-card">
+                        <span class="glyph-icon">𓋌</span>
+                        <h4>Waterway Skirmishes (Boating Accidents)</h4>
+                        <p>On the great lakes and winding rivers of East Tennessee, mishaps can devastate. We apply specific maritime and recreational lore to ensure justice on the waters.</p>
+                    </div>
+                </div>
+                <p style="margin-top:calc(var(--unit-of-measure)*2); font-weight: 600;">Defending our allies across Blount, Knox, Sevier, Loudon, Monroe, and surrounding Tennessee territories.</p>
+                <a href="#contact-us" class="button">Draft Your Battle Plan →</a>
+            </div>
+        </section>
+
+        <!-- Giving Back Section: The Sacred Acts of the Hearth Keepers -->
+        <section id="giving-back" class="section">
+            <div class="container">
+                <h2>The Hearth's Offerings: Our Sacred Pact with the Land</h2>
+                <p>Our oath of protection extends beyond the battlefield. We believe that true champions not only defend in battle but also nurture the well-being of the realm they serve. Our sustained offerings are a testament to this deeper truth, reflecting our gratitude and our vision for a stronger East Tennessee.</p>
+                <div class="giving-back-timeline">
+                    <div class="timeline-year" data-year="2024">
+                        <div class="timeline-content">
+                            <h3>Nurturing Young Minds & Sacred Waters</h3>
+                            <p>This cycle, we deepened our support for local school lore-reading programs, ensuring the next generation has the foundation for wisdom. We also allied with the Little River Watershed Guardians for their annual purification ritual, preserving the lifeblood of our realm.</p>
+                            <div class="timeline-images">
+                                <img src="https://via.placeholder.com/200x150/264653/F4A261?text=Champion+Reading+to+Kids" alt="Champion Mark Hartsoe reading to young apprentices at a local lore-sharing event.">
+                                <img src="https://via.placeholder.com/200x150/264653/F4A261?text=River+Purification" alt="Volunteers engaging in the river purification ritual.">
+                                <img src="https://via.placeholder.com/200x150/264653/F4A261?text=Lore+Donation" alt="A stack of donated scrolls (books) bearing the firm's sigil.">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-year" data-year="2023">
+                        <div class="timeline-content">
+                            <h3>Honoring Vanguard Heroes & Young Warriors</h3>
+                            <p>We honored our local frontline heroes with a special feast of gratitude. Additionally, we sponsored youth battle-training (sports) leagues, investing in the strength and camaraderie of Blount County's young champions.</p>
+                            <div class="timeline-images">
+                                <img src="https://via.placeholder.com/200x150/264653/F4A261?text=Heroes+Feast" alt="Champion Hartsoe serving a feast to local first responders.">
+                                <img src="https://via.placeholder.com/200x150/264653/F4A261?text=Youth+Squad" alt="A youth battle-training squad posing with their Hartsoe Law Firm sponsored war-tunics.">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-year" data-year="2022">
+                        <div class="timeline-content">
+                            <h3>Preserving Ancient Sanctuaries & Sustaining the Hearth</h3>
+                            <p>Our firm contributed significantly to the preservation of the sacred Blount County Hall of Justice, a symbol of law and heritage. Mark also personally tended to the establishment of a new communal hearth-garden, fostering abundance and self-reliance.</p>
+                            <div class="timeline-images">
+                                <img src="https://via.placeholder.com/200x150/264653/F4A261?text=Hall+Restoration" alt="Restoration work on the historic Blount County Hall of Justice.">
+                                <img src="https://via.placeholder.com/200x150/264653/F4A261?text=Communal+Garden" alt="Champion Hartsoe tending to a communal hearth-garden with community members.">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p style="margin-top: calc(var(--unit-of-measure) * 2); font-weight: 600;">We proudly forge alliances with:</p>
+                <div class="partner-logos" role="group" aria-label="Sacred Alliances and Partner Organizations">
+                    <img src="https://via.placeholder.com/120x60/7F8C8D/FDF9F3?text=LRWA" alt="Little River Watershed Guardians Emblem">
+                    <img src="https://via.placeholder.com/120x60/7F8C8D/FDF9F3?text=Local+Schools" alt="Local Lore-Halls Emblem">
+                    <img src="https://via.placeholder.com/120x60/7F8C8D/FDF9F3?text=Boys+%26+Girls+Club" alt="Young Warrior's Training Grounds Emblem">
+                    <img src="https://via.placeholder.com/120x60/7F8C8D/FDF9F3?text=Local+Churches" alt="Local Houses of Worship Emblem">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section: The Echoes of Gratitude -->
+        <section id="client-testimonials" class="section section-alt">
+            <div class="container">
+                <h2>Echoes of Gratitude: Sagas of the Delivered</h2>
+                <p>The most profound proof of our sworn oath comes not from scrolls of honor, but from the hearts of those whose worlds we’ve helped restore. These shared sagas are the truest testament to our empathetic advocacy and unwavering dedication.</p>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <span class="glyph-icon-quote">𓀠</span>
+                        <p>"After my chariot's demise, I felt lost in a maelstrom of healer's debts and tribute calls. Mark was a straightforward and honorable chieftain. He commanded my case with such care, constantly sent dispatches, and kept me informed. I never felt alone. He truly brought peace back into a chaotic time."</p>
+                        <div class="stars" role="img" aria-label="5 out of 5 stars">
+                            ★★★★★
+                        </div>
+                        <cite>— Sarah L., Maryville (Chariot Mishap, 2023)</cite>
+                    </div>
+                    <div class="testimonial-card">
+                        <span class="glyph-icon-quote">𓀠</span>
+                        <p>"Chieftain Hartsoe proved to be an invaluable guide through my complex spinal healing and subsequent legal battle. His legion's attention to detail, especially during the great plague, was remarkable. They truly made a difficult quest manageable and secured the bounties I needed for my future."</p>
+                        <div class="stars" role="img" aria-label="5 out of 5 stars">
+                            ★★★★★
+                        </div>
+                        <cite>— David R., Knoxville (Warrior's Trial, 2022)</cite>
+                    </div>
+                    <div class="testimonial-card">
+                        <span class="glyph-icon-quote">𓀠</span>
+                        <p>"When my kin was injured at the forge, we knew not where to turn. Mark Hartsoe explained every step of the artisan's pact with clarity and compassion. He fought tirelessly for us, and we felt like clan. We truly found a savior in our community."</p>
+                        <div class="stars" role="img" aria-label="5 out of 5 stars">
+                            ★★★★★
+                        </div>
+                        <cite>— Emily K., Blount County (Forge Mishap, 2021)</cite>
+                    </div>
+                    <div class="testimonial-card">
+                        <span class="glyph-icon-quote">𓀠</span>
+                        <p>"I summoned Mark after my iron steed faltered. From our first parley, I knew I was with the right champion. He's genuinely the 'Guardian of the Iron Steeds' for riders. His lore of iron steed laws is unmatched, and he achieved a grand victory, letting me focus on my healing."</p>
+                        <div class="stars" role="img" aria-label="5 out of 5 stars">
+                            ★★★★★
+                        </div>
+                        <cite>— Ben M., Sevierville (Iron Steed Collision, 2020)</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section: The Elder's Lore -->
+        <section id="legal-insights" class="section">
+            <div class="container">
+                <h2>The Elder's Lore: Ancient Wisdom for Modern Battles</h2>
+                <p>True mastery isn't merely wielded; it is shared. Our Lore Scrolls serve as a wellspring of wisdom, offering accessible insights into Tennessee's Immutable Laws, current rulings, and tactical counsel. We empower you with understanding, cementing our role as your trusted Elder and guide.</p>
+                <div class="blog-grid">
+                    <div class="blog-posts">
+                        <article class="blog-post-preview">
+                            <h3>Unraveling the Law of Shared Blame in Tennessee</h3>
+                            <span class="blog-post-meta">Published: April 15, 2024 | By <strong>Mark Hartsoe</strong> | Last Updated: April 20, 2024</span>
+                            <p>Tennessee operates under a modified system of shared blame. This means your ability to claim just recompense in an injury trial depends on your portion of fault. According to <strong style="color:var(--color-sunstone-orange);">Tenn. Code Ann. § 29-39-104</strong>, if you are found to bear 50% or more of the blame, you cannot claim any bounty. Learn how this crucial decree affects your quest...</p>
+                            <a href="#" class="read-more" aria-label="Read more about Tennessee's Law of Shared Blame">Read More <span style="font-family: 'Open Sans', sans-serif;">→</span></a>
+                        </article>
+                        <article class="blog-post-preview">
+                            <h3>Navigating Claims of Stronghold Invasions in Blount County</h3>
+                            <span class="blog-post-meta">Published: March 10, 2024 | By <strong>Mark Hartsoe</strong> | Last Updated: March 12, 2024</span>
+                            <p>Domain lords bear a sacred duty to maintain safe grounds for visitors. But what constitutes negligence in a stumble-and-fall or beast-attack? We break down the key elements of a victorious claim of stronghold invasion in our local halls of justice...</p>
+                            <a href="#" class="read-more" aria-label="Read more about Navigating Claims of Stronghold Invasions in Blount County">Read More <span style="font-family: 'Open Sans', sans-serif;">→</span></a>
+                        </article>
+                        <article class="blog-post-preview">
+                            <h3>The Sacred Weight of Healer's Scrolls in Your Trial</h3>
+                            <span class="blog-post-meta">Published: February 28, 2024 | By <strong>Mark Hartsoe</strong> | Last Updated: March 1, 2024</span>
+                            <p>Healer's scrolls are the bedrock of any injury claim. This lore explores why detailed medical records are essential, how they prove causation and bounties, and what steps you can take to strengthen your case for justice...</p>
+                            <a href="#" class="read-more" aria-label="Read more about The Sacred Weight of Healer's Scrolls in Your Trial">Read More <span style="font-family: 'Open Sans', sans-serif;">→</span></a>
+                        </article>
+                    </div>
+                    <aside class="blog-sidebar">
+                        <h4>Search the Lore Scrolls</h4>
+                        <form class="search-form" action="#" method="get" role="search">
+                            <label for="blog-search" class="visually-hidden">Search the lore scrolls</label>
+                            <input type="search" id="blog-search" name="s" placeholder="Seek ancient wisdom...">
+                            <button type="submit" aria-label="Search"><span class="glyph-icon">𓁇</span></button>
+                        </form>
+                        <h4>Lore Categories</h4>
+                        <ul>
+                            <li><a href="#">Chariot Mishaps (12)</a></li>
+                            <li><a href="#">Iron Steed Lore (7)</a></li>
+                            <li><a href="#">Stronghold Invasions (5)</a></li>
+                            <li><a href="#">Sacred Passages (3)</a></li>
+                            <li><a href="#">Spirit & Spine Afflictions (4)</a></li>
+                            <li><a href="#">New Decrees (8)</a></li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Firm News Section: War Council Dispatches -->
+        <section id="firm-news" class="section section-alt">
+            <div class="container">
+                <h2>War Council Dispatches: Chronicles of Valor & Leadership</h2>
+                <p>The saga of Hartsoe Law Firm is one of continuous growth, professional recognition, and unwavering commitment to our community. This chronicle documents the milestones that define our legacy as a preeminent legal authority in East Tennessee.</p>
+                <div class="news-grid">
+                    <article class="news-item">
+                        <h4>Mark Hartsoe Chosen as Chieftain of Blount County Tribunal</h4>
+                        <span class="news-date">December 2015</span>
+                        <p>Mark C. Hartsoe proudly served as Chieftain of the Blount County Bar Association, reinforcing his dedication to local legal excellence and collegiality. His leadership fostered collaboration and upheld the highest standards of justice in our community.</p>
+                    </article>
+                    <article class="news-item">
+                        <h4>Mark Hartsoe Shares Wisdom on Sacred Greenbelt Preservation</h4>
+                        <span class="news-date">August 2014</span>
+                        <p>A passionate guardian of local heritage, Mark delivered a compelling address on the importance of preserving Maryville's Sacred Greenbelt, emphasizing the intersection of law, land, and community legacy.</p>
+                    </article>
+                    <article class="news-item">
+                        <h4>Hartsoe Law Firm Expands Stronghold to New, Accessible Garrison</h4>
+                        <span class="news-date">June 2013</span>
+                        <p>To better serve our growing legion of allies, Hartsoe Law Firm moved to its current, more accessible location across from Target in Maryville, symbolizing our firm's growth and enduring presence in Blount County.</p>
+                    </article>
+                    <article class="news-item">
+                        <h4>Mark Hartsoe Proclaimed "Top 1% Litigation Counsel of America"</h4>
+                        <span class="news-date">January 2012</span>
+                        <p>Recognized for his exceptional trial skills and ethical conduct, Mark C. Hartsoe was inducted into the exclusive Litigation Counsel of America, an honor reserved for the top 1% of American trial champions.</p>
+                    </article>
+                    <article class="news-item">
+                        <h4>Mark Hartsoe Shares Lore on Local Broadcast for Injured Allies</h4>
+                        <span class="news-date">September 2010</span>
+                        <p>Mark shared his extensive lore of personal injury law on a local broadcast, providing valuable insights to the community and further solidifying his reputation as a trusted legal voice in East Tennessee.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Aside: Enlist Your Warrior: The whisper beside the altar -->
+    <aside id="contact-us" class="contact-cta">
+        <div class="container">
+            <h2>Sound the Horn: Enlist Your Warrior!</h2>
+            <p>The moment of crisis calls for immediate action, a swift and deliberate connection. When the need arises, our gates are open, our counsel ready. Let us be the first light in your time of shadows. There is no better choice for compassionate, expert legal advocacy in East Tennessee.</p>
+            <p class="phone-number" aria-label="Phone number for Hartsoe Law Firm: 865-804-1011">865.804.1011 <span class="glyph-icon">𐂃</span></p>
+            <p style="margin-top:2rem;">Your initial parley is free. This is the first step in a ritual of restoration.</p>
+
+            <div class="contact-form-container">
+                <form action="#" method="POST" aria-label="Summon your Champion Form">
+                    <label for="name">Your Sacred Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Full Name">
+
+                    <label for="email">Your Channel of Communication (Email):</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+
+                    <label for="phone">Your Voice (Phone, optional):</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(865) 555-1234">
+
+                    <label for="message">The Nature of Your Truth (Brief Battle Brief):</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Briefly describe what has transpired..."></textarea>
+
+                    <button type="submit" class="button">Forge Alliance</button>
+                </form>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Footer: The Eschaton—the final decree of the saga -->
+    <footer>
+        <div class="container">
+            <p>© <span id="current-year"></span> The Saga of Volholla: Hartsoe Law Firm. All Rights Reserved. Forged in the Heart of East Tennessee.</p>
+            <p>
+                <a href="#" aria-label="Link to Privacy Oath">Privacy Oath</a> |
+                <a href="#" aria-label="Link to Disclaimer of Prophecy">Disclaimer of Prophecy</a>
+            </p>
+            <p>The wisdom contained herein is for general understanding and does not constitute a formal decree of law.</p>
+        </div>
+    </footer>
+
+    <!-- Hidden Modal for Iframe Expansion -->
+    <div id="iframeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-controls">
+                <button id="modalClose" class="modal-control-btn" aria-label="Close modal">⍯</button>
+                <button id="modalPrev" class="modal-control-btn" aria-label="Previous page">⍇</button>
+                <button id="modalNext" class="modal-control-btn" aria-label="Next page">⍈</button>
+                <button id="modalGoPage" class="modal-control-btn" aria-label="Go to page">𓊍</button>
+            </div>
+            <p class="modal-current-path" id="currentPath"></p>
+            <iframe id="modalIframe" class="modal-iframe"></iframe>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                const headerHeight = document.querySelector('header').offsetHeight;
+
+                if (targetElement) {
+                    const elementPosition = targetElement.getBoundingClientRect().top + window.pageYOffset;
+                    const offsetPosition = elementPosition - headerHeight;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Glyph-based modal functionality
+        const lineagesData = {
+            "lineages": [
+                {
+                    "glyph": "⌹",
+                    "name": "Morphic",
+                    "children": [
+                        {
+                            "glyph": "⍄",
+                            "name": "Mighty Morph",
+                            "path": "mighty-morph-02.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "02", "path": "mighty-morph-02.html" },
+                                { "glyph": "𓉚", "name": "03", "path": "mighty-morph-03.html" },
+                                { "glyph": "𓉚", "name": "04", "path": "mighty-morph-04.html" },
+                                { "glyph": "𓉚", "name": "05", "path": "mighty-morph-05.html" },
+                                { "glyph": "𓉚", "name": "06", "path": "mighty-morph-06.html" },
+                                { "glyph": "𓉚", "name": "07", "path": "mighty-morph-07.html" },
+                                {
+                                    "glyph": "⍞",
+                                    "name": "08",
+                                    "path": "mighty-morph-08.html",
+                                    "children": [
+                                        {
+                                            "glyph": "⍌",
+                                            "name": "08b",
+                                            "path": "mighty-morph-08b.html",
+                                            "children": [
+                                                {
+                                                    "glyph": "𓉚",
+                                                    "name": "08bb",
+                                                    "path": "mighty-morph-08bb.html",
+                                                    "children": [
+                                                        { "glyph": "𓉛", "name": "08bbb", "path": "mighty-morph-08bbb.html" },
+                                                        { "glyph": "𓉛", "name": "08bbbb", "path": "mighty-morph-08bbbb.html" },
+                                                        { "glyph": "𓉛", "name": "08bbbc", "path": "mighty-morph-08bbbc.html" },
+                                                        { "glyph": "𓉛", "name": "08bbbd", "path": "mighty-morph-08bbbd.html" }
+                                                    ]
+                                                },
+                                                { "glyph": "𓉚", "name": "08bbc", "path": "mighty-morph-08bbc.html" },
+                                                {
+                                                    "glyph": "𓉚",
+                                                    "name": "08bbd",
+                                                    "path": "mighty-morph-08bbd.html",
+                                                    "children": [
+                                                        {
+                                                            "glyph": "𓉙",
+                                                            "name": "08bbdd",
+                                                            "path": "mighty-morph-08bbdd.html",
+                                                            "children": [
+                                                                {
+                                                                    "glyph": "𓉜",
+                                                                    "name": "08bbdde",
+                                                                    "path": "mighty-morph-08bbdde.html",
+                                                                    "children": [
+                                                                        {
+                                                                            "glyph": "𓉘",
+                                                                            "name": "08bbddee",
+                                                                            "path": "mighty-morph-08bbddee.html",
+                                                                            "children": [
+                                                                                {
+                                                                                    "glyph": "𓉝",
+                                                                                    "name": "08bbddeef",
+                                                                                    "path": "mighty-morph-08bbddeef.html"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                },
+                                                { "glyph": "𓉜", "name": "08bbe", "path": "mighty-morph-08bbe.html" }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                { "glyph": "𓉚", "name": "09", "path": "mighty-morph-09.html" },
+                                { "glyph": "𓉚", "name": "10", "path": "mighty-morph-10.html" },
+                                { "glyph": "𓉚", "name": "11", "path": "mighty-morph-11.html" },
+                                { "glyph": "𓉚", "name": "12", "path": "mighty-morph-12.html" },
+                                { "glyph": "𓉚", "name": "13", "path": "mighty-morph-13.html" },
+                                { "glyph": "𓉚", "name": "14", "path": "mighty-morph-14.html" },
+                                { "glyph": "𓉚", "name": "15", "path": "mighty-morph-15.html" },
+                                { "glyph": "𓉚", "name": "16", "path": "mighty-morph-16.html" },
+                                { "glyph": "𓉚", "name": "17", "path": "mighty-morph-17.html" },
+                                { "glyph": "𓉚", "name": "18", "path": "mighty-morph-18.html" },
+                                { "glyph": "𓉚", "name": "20", "path": "mighty-morph-20.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "Morph Field Portal",
+                            "path": "morph-field-portal-00.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "00", "path": "morph-field-portal-00.html" },
+                                { "glyph": "𓉚", "name": "01", "path": "morph-field-portal-01.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "morph-field-portal-02.html" },
+                                { "glyph": "𓉚", "name": "03", "path": "morph-field-portal-03.html" },
+                                { "glyph": "𓉚", "name": "04", "path": "morph-field-portal-04.html" },
+                                { "glyph": "𓉚", "name": "desktop", "path": "morph-field-portal-desktop.html" },
+                                { "glyph": "𓉚", "name": "final", "path": "morph-field-portal-final.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "General Morphic",
+                            "path": "live-morph.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "live", "path": "live-morph.html" },
+                                { "glyph": "𓉚", "name": "deck", "path": "morph-deck.html" },
+                                { "glyph": "𓉚", "name": "portal‑04", "path": "morph-portal-04.html" },
+                                { "glyph": "𓉚", "name": "might", "path": "morphic-might.html" },
+                                { "glyph": "𓉚", "name": "portal‑v2", "path": "morphic-portal-v2.html" },
+                                { "glyph": "𓉚", "name": "resonance‑deck", "path": "morphic-resonance-deck.html" }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "glyph": "⌹",
+                    "name": "Resonance",
+                    "children": [
+                        {
+                            "glyph": "⍄",
+                            "name": "Deep Resonance",
+                            "path": "deep-res-01.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "01", "path": "deep-res-01.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "deep-res-02.html" },
+                                { "glyph": "𓉚", "name": "phys", "path": "deep-res-phys.html" },
+                                { "glyph": "𓉚", "name": "desktop", "path": "deep-resonance-desktop/index.html" },
+                                { "glyph": "𓉚", "name": "drt", "path": "drt-portal.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "Hypnotic Resonance",
+                            "path": "hypno-res-01.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "01", "path": "hypno-res-01.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "hypno-res-02.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "General Resonance",
+                            "path": "res-engine.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "engine", "path": "res-engine.html" },
+                                { "glyph": "𓉚", "name": "hub‑01", "path": "res-hub-01.html" },
+                                { "glyph": "𓉚", "name": "phil‑01", "path": "res-phil-01.html" },
+                                { "glyph": "𓉚", "name": "phys", "path": "res-phys.html" },
+                                { "glyph": "𓉚", "name": "sim", "path": "res-sim.html" },
+                                { "glyph": "𓉚", "name": "social‑00", "path": "res-social-00.html" },
+                                { "glyph": "𓉚", "name": "social", "path": "res-social.html" },
+                                { "glyph": "𓉚", "name": "rese", "path": "rese.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "Rosa Deep",
+                            "path": "rosa-deep-00.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "00", "path": "rosa-deep-00.html" },
+                                { "glyph": "𓉚", "name": "01", "path": "rosa-deep-01.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "rosa-deep-02.html" },
+                                { "glyph": "𓉚", "name": "03", "path": "rosa-deep-03.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "RFT",
+                            "path": "rft-01.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "01", "path": "rft-01.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "rft-02.html" }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "glyph": "⌹",
+                    "name": "The 'M' Series",
+                    "children": [
+                        {
+                            "glyph": "⍄",
+                            "name": "MBeck",
+                            "path": "mbeck-00.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "00", "path": "mbeck-00.html" },
+                                { "glyph": "𓉚", "name": "01", "path": "mbeck-01.html" },
+                                { "glyph": "𓉚", "name": "03", "path": "mbeck-03.html" },
+                                { "glyph": "𓉚", "name": "04", "path": "mbeck-04.html" },
+                                { "glyph": "𓉚", "name": "05", "path": "mbeck-05.html" },
+                                { "glyph": "𓉚", "name": "06", "path": "mbeck-06.html" },
+                                { "glyph": "𓉚", "name": "07", "path": "mbeck-07.html" },
+                                { "glyph": "𓉚", "name": "08", "path": "mbeck-08.html" },
+                                { "glyph": "𓉚", "name": "09", "path": "mbeck-09.html" },
+                                { "glyph": "𓉚", "name": "10", "path": "mbeck-10.html" },
+                                { "glyph": "𓉚", "name": "11", "path": "mbeck-11.html" },
+                                { "glyph": "𓉚", "name": "12", "path": "mbeck-12.html" },
+                                { "glyph": "𓉚", "name": "13", "path": "mbeck-13.html" },
+                                { "glyph": "𓉚", "name": "14", "path": "mbeck-14.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "MBekitu",
+                            "path": "mbekitu-11-base.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "base", "path": "mbekitu-11-base.html" },
+                                { "glyph": "𓉚", "name": "11", "path": "mbekitu-11.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "MDeck",
+                            "path": "mdeck.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "root", "path": "mdeck.html" },
+                                { "glyph": "𓉚", "name": "01", "path": "mdeck-01.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "mdeck-02.html" },
+                                { "glyph": "𓉚", "name": "03", "path": "mdeck-03.html" },
+                                { "glyph": "𓉚", "name": "04", "path": "mdeck-04.html" },
+                                { "glyph": "𓉚", "name": "05", "path": "mdeck-05.html" },
+                                { "glyph": "𓉚", "name": "05b", "path": "mdeck-05b.html" },
+                                { "glyph": "𓉚", "name": "05c", "path": "mdeck-05c.html" },
+                                { "glyph": "𓉚", "name": "06", "path": "mdeck-06.html" },
+                                { "glyph": "𓉚", "name": "06b", "path": "mdeck-06b.html" },
+                                { "glyph": "𓉚", "name": "08", "path": "mdeck-08.html" },
+                                { "glyph": "𓉚", "name": "09", "path": "mdeck-09.html" },
+                                { "glyph": "𓉚", "name": "10", "path": "mdeck-10.html" },
+                                { "glyph": "𓉚", "name": "11", "path": "mdeck-11.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "MWUT",
+                            "path": "mwut.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "root", "path": "mwut.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "mwut-02.html" },
+                                { "glyph": "𓉚", "name": "03", "path": "mwut-03.html" },
+                                { "glyph": "𓉚", "name": "04", "path": "mwut-04.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "My Guy",
+                            "path": "my-guy.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "root", "path": "my-guy.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "my-guy-02.html" },
+                                { "glyph": "𓉚", "name": "03", "path": "my-guy-03.html" },
+                                { "glyph": "𓉚", "name": "04", "path": "my-guy-04.html" },
+                                { "glyph": "𓉚", "name": "05", "path": "my-guy-05.html" },
+                                { "glyph": "𓉚", "name": "06", "path": "my-guy-06.html" }
+                            ]
+                        },
+                        {
+                            "glyph": "⍄",
+                            "name": "MZUK",
+                            "path": "mzuk.html",
+                            "children": [
+                                { "glyph": "𓉚", "name": "root", "path": "mzuk.html" },
+                                { "glyph": "𓉚", "name": "2", "path": "mzuk-2.html" },
+                                { "glyph": "𓉚", "name": "02", "path": "mzuk-02.html" }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "glyph": "⌹",
+                    "name": "Oscillators",
+                    "path": "euler-oscillator.html",
+                    "children": [
+                        { "glyph": "𓉚", "name": "Euler", "path": "euler-oscillator.html" },
+                        { "glyph": "𓉚", "name": "Galileo", "path": "galileo-pendulum.html" },
+                        { "glyph": "𓉚", "name": "Int‑Osc", "path": "int-oscillator.html" },
+                        { "glyph": "𓉚", "name": "Game", "path": "oscillator-game.html" },
+                        { "glyph": "𓉚", "name": "Playground", "path": "oscillator-playground.html" }
+                    ]
+                },
+                {
+                    "glyph": "⌹",
+                    "name": "Chladni Plates",
+                    "path": "chladini-00.html",
+                    "children": [
+                        { "glyph": "𓉚", "name": "00", "path": "chladini-00.html" },
+                        { "glyph": "𓉚", "name": "01", "path": "chladini-plate-01.html" }
+                    ]
+                },
+                {
+                    "glyph": "⌹",
+                    "name": "Standalone & Core",
+                    "path": "index.html",
+                    "children": [
+                        { "glyph": "𓉚", "name": "Index", "path": "index.html" },
+                        { "glyph": "𓉚", "name": "Glyph‑Merge", "path": "glyph-merge.html" },
+                        { "glyph": "𓉚", "name": "Hook‑Explorer", "path": "hook-explorer.html" },
+                        { "glyph": "𓉚", "name": "Meaning‑Lattice", "path": "meaning-lattice.html" },
+                        { "glyph": "𓉚", "name": "Beck11", "path": "myuk-beck11.html" },
+                        { "glyph": "𓉚", "name": "Tetra‑Form", "path": "rosa-tetra-form.html" },
+                        { "glyph": "𓉚", "name": "SimSim2", "path": "simsim2.html" },
+                        { "glyph": "𓉚", "name": "Vibe‑Lab", "path": "vibe-lab.html" }
+                    ]
+                }
+            ]
+        };
+
+        let currentIframeIndex = 0;
+        let iframePaths = [];
+
+        function findPathsRecursively(nodes, parentPath = '') {
+            nodes.forEach(node => {
+                const fullPath = parentPath + node.name;
+                if (node.path) {
+                    iframePaths.push({ path: node.path, displayName: fullPath });
+                }
+                if (node.children) {
+                    findPathsRecursively(node.children, fullPath + ' > ');
+                }
+            });
+        }
+
+        // Initialize iframePaths array from the JSON data
+        findPathsRecursively(lineagesData.lineages);
+
+        const iframeModal = document.getElementById('iframeModal');
+        const modalIframe = document.getElementById('modalIframe');
+        const modalCloseBtn = document.getElementById('modalClose');
+        const modalPrevBtn = document.getElementById('modalPrev');
+        const modalNextBtn = document.getElementById('modalNext');
+        const modalGoPageBtn = document.getElementById('modalGoPage');
+        const currentPathDisplay = document.getElementById('currentPath');
+
+        function openIframeModal(src) {
+            const index = iframePaths.findIndex(item => item.path === src);
+            if (index !== -1) {
+                currentIframeIndex = index;
+                loadIframe(currentIframeIndex);
+                iframeModal.style.display = 'flex';
+            } else {
+                console.warn(`Path not found in hierarchy: ${src}`);
+            }
+        }
+
+        function loadIframe(index) {
+            if (index >= 0 && index < iframePaths.length) {
+                modalIframe.src = iframePaths[index].path;
+                currentPathDisplay.textContent = iframePaths[index].displayName;
+                currentIframeIndex = index;
+            }
+        }
+
+        modalCloseBtn.onclick = () => {
+            iframeModal.style.display = 'none';
+            modalIframe.src = 'about:blank'; // Clear iframe content
+        };
+
+        modalPrevBtn.onclick = () => {
+            if (currentIframeIndex > 0) {
+                loadIframe(currentIframeIndex - 1);
+            } else {
+                loadIframe(iframePaths.length - 1); // Loop to last
+            }
+        };
+
+        modalNextBtn.onclick = () => {
+            if (currentIframeIndex < iframePaths.length - 1) {
+                loadIframe(currentIframeIndex + 1);
+            } else {
+                loadIframe(0); // Loop to first
+            }
+        };
+
+        modalGoPageBtn.onclick = () => {
+            if (modalIframe.src && modalIframe.src !== 'about:blank') {
+                window.open(modalIframe.src, '_blank');
+            }
+        };
+    </script>
+
+</body>
+</html>

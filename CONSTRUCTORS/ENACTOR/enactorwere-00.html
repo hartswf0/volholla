@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hartsoe Law Firm: Guardians of Justice in East Tennessee</title>
+    <style>
+        /* Global Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', 'Open Sans', sans-serif; /* Secondary Font: Clarity, Readability */
+            line-height: 1.6;
+            color: #333;
+            background-color: #f0f0f0; /* Spartan, lucid background */
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Color Palette (Sharpened, Modern) */
+        :root {
+            --color-steel-blue-gray: #4F6D7A; /* Primary: Strength, Justice, Loyalty */
+            --color-dark-forest-green: #264653; /* Primary: Deep roots, endurance */
+            --color-valor-gold: #E9C46A; /* Secondary: Victory, Honor, Excellence (Subtle gleam) */
+            --color-sunstone-orange: #F4A261; /* Secondary: Warmth, Energy, Compassion (Guiding light) */
+            --color-light-bg: #fdfdfd; /* Clean, spartan sections */
+            --color-dark-text: #222; /* Bold readability */
+            --color-subtle-gray: #777; /* Discreet supporting text */
+        }
+
+        /* Typography (Spartan & Resolute) */
+        h1, h2, h3, h4, h5, h6,
+        .btn, .logo-wordmark, .logo-wordmark-small, .phone-highlight,
+        .credential-badge strong, .track-record-proof {
+            font-family: 'Playfair Display', 'Merriweather', serif; /* Primary Font: Gravitas, Enduring Strength */
+            color: var(--color-dark-forest-green); /* Authority and deep roots */
+            margin-bottom: 0.5em;
+            font-weight: 700;
+        }
+
+        h1 { font-size: 4.2em; line-height: 1; text-shadow: 2px 2px 8px rgba(0,0,0,0.2); text-transform: uppercase; letter-spacing: -0.02em; }
+        h2 { font-size: 3em; line-height: 1.1; margin-bottom: 0.7em; }
+        h3 { font-size: 2.2em; line-height: 1.2; }
+        h4 { font-size: 1.7em; }
+
+        p, ul, ol, blockquote, cite, input, textarea {
+            font-family: 'Lato', 'Open Sans', sans-serif; /* Secondary Font: Modern Clarity */
+            color: var(--color-dark-text);
+            font-weight: 400; /* Clean and legible */
+        }
+
+        a {
+            color: var(--color-steel-blue-gray);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--color-valor-gold);
+            text-decoration: underline;
+        }
+
+        /* Layout & Structure (LUCID) */
+        .container {
+            max-width: 1300px; /* Expansive feel */
+            margin: 0 auto;
+            padding: 0 40px; /* Generous side padding */
+        }
+
+        section {
+            padding: 120px 0; /* Ample vertical whitespace for clarity */
+            margin-bottom: 40px; /* Clear separation */
+            background-color: var(--color-light-bg);
+            border-bottom: 1px solid #e0e0e0;
+            position: relative;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1.2s ease-out, transform 1.2s ease-out; /* Deliberate, assuring transition */
+            box-shadow: 0 8px 30px rgba(0,0,0,0.07); /* Clean, modern depth */
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 90px;
+            padding: 0 30px;
+        }
+        .section-header p {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.3em;
+            color: var(--color-subtle-gray);
+        }
+
+        .two-column-layout {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 100px; /* Distinct separation */
+            align-items: flex-start;
+        }
+
+        .two-column-layout > div {
+            flex: 1;
+            min-width: 400px; /* Ensures substantial content blocks */
+        }
+
+        /* Buttons (Heroic Precision) */
+        .btn {
+            display: inline-block;
+            padding: 20px 40px;
+            background-color: var(--color-valor-gold);
+            color: var(--color-dark-forest-green); /* Authority text on valor */
+            font-weight: bold;
+            text-transform: uppercase;
+            border: none;
+            border-radius: 10px; /* Subtly softened for ergonomic grip */
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.35); /* Forged metal depth */
+            letter-spacing: 0.1em; /* Bold and clear */
+            font-size: 1.3em;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+        }
+
+        .btn:hover {
+            background-color: #F8D882; /* Brighter gleam of victory */
+            transform: translateY(-7px); /* Decisive lift */
+            box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+        }
+
+        .btn-steel {
+            background-color: var(--color-steel-blue-gray);
+            color: white;
+        }
+
+        .btn-steel:hover {
+            background-color: #5A7E8C;
+        }
+
+        .btn-forest {
+            background-color: var(--color-dark-forest-green);
+            color: white;
+        }
+        .btn-forest:hover {
+            background-color: #1F3841;
+        }
+        .btn-sunstone {
+             background-color: var(--color-sunstone-orange);
+             color: white;
+        }
+        .btn-sunstone:hover {
+            background-color: #F8B47E;
+        }
+
+        /* Specific Section Styles */
+
+        /* Hero Section (The Great Hall / Opening of the Sacred Scrolls) */
+        .hero {
+            background: linear-gradient(to right top, #6A8CA1, #B9D1E0); /* Muted, stoic sky */
+            color: var(--color-dark-text);
+            padding: 180px 0 150px; /* Majestic vertical presence */
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 2.5s ease-out; /* Grand entrance */
+            opacity: 1; transform: translateY(0);
+            text-align: center;
+        }
+
+        /* Mountain/Shield background element - THE EMBLEM OF STEADFAST RESOLVE */
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 250px; /* Imposing mountain range */
+            background: linear-gradient(to top, var(--color-dark-forest-green) 0%, rgba(38,70,83, 0) 100%),
+                        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 25"><path fill="%23264653" d="M0 25 L20 5 L40 25 L60 5 L80 25 L100 5 V25 Z"/></svg>') repeat-x bottom center;
+            background-size: auto 250px;
+            opacity: 0.95; /* Resolute presence */
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1100px; /* Grand narrative width */
+            margin: 0 auto;
+        }
+
+        .logo-wordmark {
+            font-size: 6.5em; /* Monumental scale */
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: var(--color-dark-forest-green);
+        }
+        .logo-wordmark::after {
+            content: "Law Firm 𐂃"; /* Axe/Decisive Action glyph integrated into wordmark */
+            font-size: 0.25em; /* Smaller relative size */
+            letter-spacing: 0.25em; /* More pronounced */
+            color: var(--color-valor-gold);
+            margin-top: -25px;
+            font-weight: normal;
+            display: block; /* Ensure it's on a new line below */
+        }
+
+        .attorney-portrait {
+            width: 280px; /* Command presence */
+            height: 280px;
+            background-color: var(--color-steel-blue-gray); /* Stoic background */
+            border-radius: 50%;
+            margin: 60px auto 50px;
+            border: 10px solid var(--color-valor-gold); /* Prominent golden border */
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2em; /* Bold name */
+            color: white;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5); /* Deep shadow for gravitas */
+            text-align: center;
+            line-height: 1.1;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+            font-weight: bold;
+        }
+        .attorney-portrait::before {
+            content: "Mark Hartsoe:\A Principled Guardian 𓀠"; /* Human figure glyph for principled advocate */
+            white-space: pre-wrap;
+            padding: 10px;
+        }
+
+        .hero h2 {
+            font-size: 3.2em; /* Impactful prophecy */
+            color: var(--color-steel-blue-gray);
+            margin-bottom: 40px;
+            font-weight: 600;
+            max-width: 900px; margin-left: auto; margin-right: auto;
+        }
+
+        .hero p {
+            font-size: 1.5em; /* Clear narrative */
+            color: #333;
+            margin-bottom: 60px;
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .phone-highlight { /* The Call for Guidance */
+            font-size: 3.5em; /* Command attention */
+            font-weight: bold;
+            color: var(--color-sunstone-orange); /* Fiery urgency */
+            margin-top: 50px;
+            display: block;
+            animation: pulse 1.5s infinite ease-in-out; /* Resolute pulse */
+            text-shadow: 2px 2px 7px rgba(0,0,0,0.3);
+            letter-spacing: 0.08em;
+        }
+
+        /* Top Navigation Bar (Paths to Clarity) */
+        .top-nav {
+            background-color: var(--color-dark-forest-green);
+            padding: 25px 0; /* Substantial padding */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.35); /* Stronger shadow */
+        }
+
+        .top-nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-nav .logo-wordmark-small {
+            font-size: 2em; /* Clear small logo */
+            line-height: 1.1;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .top-nav .logo-wordmark-small span {
+            color: var(--color-valor-gold);
+            font-size: 0.6em;
+            display: block;
+            margin-top: -12px;
+            letter-spacing: 0.15em;
+            font-weight: normal;
+        }
+
+        .top-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 50px; /* Defined separation between paths */
+        }
+
+        .top-nav ul li a {
+            color: white;
+            font-family: 'Lato', sans-serif;
+            font-weight: 600;
+            padding: 10px 0;
+            position: relative;
+            text-transform: uppercase;
+            font-size: 1.05em;
+            letter-spacing: 0.08em;
+            opacity: 0.9;
+            transition: opacity 0.3s ease;
+        }
+
+        .top-nav ul li a:hover {
+            opacity: 1;
+        }
+
+        .top-nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0%;
+            height: 5px; /* Thicker, more substantial marker */
+            bottom: -10px;
+            left: 0;
+            background-color: var(--color-valor-gold);
+            transition: width 0.3s ease-in-out;
+        }
+
+        .top-nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* Credentials Section (Emblem of Integrity) */
+        .credentials-section .icon-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 60px; /* Emphasized spacing */
+            margin-top: 50px;
+            margin-bottom: 100px;
+        }
+
+        .credential-badge {
+            width: 180px; /* Imposing badges */
+            height: 180px;
+            background-color: var(--color-steel-blue-gray); /* Steel-gray background */
+            border-radius: 20px; /* Strong, modern curvature */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            font-size: 1.1em;
+            padding: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25); /* Resolute shadow */
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .credential-badge:hover {
+            transform: translateY(-12px); /* Decisive lift */
+            background-color: #5A7E8C;
+        }
+        .credential-badge.gold-accent {
+            background-color: var(--color-valor-gold);
+            color: var(--color-dark-forest-green);
+        }
+        .credential-badge.gold-accent:hover {
+            background-color: #F8D882;
+        }
+        .credential-badge.green-accent {
+            background-color: var(--color-dark-forest-green);
+        }
+        .credential-badge.green-accent:hover {
+            background-color: #1F3841;
+        }
+        .credential-badge strong {
+            display: block;
+            margin-top: 12px;
+            font-size: 1.6em; /* Commanding presence */
+            letter-spacing: 0.08em;
+        }
+        .credential-badge span {
+            font-size: 1em;
+            opacity: 0.9;
+        }
+        /* Glyph for shield, justice, protection */
+        .credential-badge::before {
+            content: '𓍝'; /* Shield glyph for integrity/protection */
+            font-family: 'Lato', sans-serif; /* Ensure glyph is rendered correctly */
+            font-size: 2.5em; /* Prominent glyph */
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 5px;
+        }
+        .credential-badge.gold-accent::before {
+            color: rgba(38,70,83,0.7); /* Darker glyph on gold */
+        }
+
+
+        /* Services Section (Our Strategic Pursuits) */
+        .services-section .service-item {
+            padding: 45px; /* Substantial padding */
+            border: 1px solid #d0d0d0;
+            border-radius: 15px;
+            margin-bottom: 35px;
+            background-color: white;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .services-section .service-item:hover {
+            transform: translateY(-12px);
+        }
+        .services-section .service-item h4 {
+            color: var(--color-steel-blue-gray);
+            margin-bottom: 18px;
+        }
+        .services-section .action-block ol {
+            list-style: none;
+            counter-reset: my-awesome-counter;
+            padding-left: 0;
+            margin-bottom: 30px;
+        }
+        .services-section .action-block ol li {
+            counter-increment: my-awesome-counter;
+            padding: 15px 0 15px 55px; /* Ample space for number */
+            position: relative;
+            margin-bottom: 12px;
+            font-size: 1.25em; /* Clear guidance */
+            color: #444;
+            line-height: 1.5;
+        }
+        .services-section .action-block ol li::before {
+            content: '𓁇 ' counter(my-awesome-counter); /* Eye glyph for insight/guidance with number */
+            font-family: 'Lato', sans-serif; /* Ensure glyph is legible */
+            background-color: var(--color-valor-gold);
+            color: var(--color-dark-forest-green);
+            width: 45px; /* Larger circle */
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1em;
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-weight: bold;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+        .services-section .action-block h3 {
+            color: var(--color-sunstone-orange); /* Warm invitation */
+        }
+        .services-list h3 {
+            color: var(--color-dark-forest-green); /* Authoritative */
+        }
+
+
+        /* Testimonials Section (Testimonies of Principled Outcomes) */
+        .factuality-section {
+            background-color: #ededed;
+        }
+        .client-testimonial {
+            background-color: white;
+            border-left: 10px solid var(--color-sunstone-orange); /* Bold empathetic border */
+            padding: 50px; /* Generous padding */
+            margin-bottom: 50px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+            font-style: italic;
+            position: relative;
+        }
+        .client-testimonial blockquote {
+            margin: 0;
+            padding: 0;
+            font-size: 1.35em; /* Emphasized voices */
+            color: #333;
+            line-height: 1.8;
+        }
+        .client-testimonial cite {
+            display: block;
+            text-align: right;
+            margin-top: 30px;
+            font-style: normal;
+            font-weight: bold;
+            color: var(--color-steel-blue-gray);
+            font-size: 1.2em;
+        }
+        .client-testimonial cite::before {
+            content: '— ';
+        }
+        /* Glyph for client voices (subtle background watermark) */
+        .client-testimonial::after {
+            content: '𓀀'; /* Human figure glyph for real people */
+            font-family: 'Lato', sans-serif; /* Ensure glyph is rendered correctly */
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            font-size: 3em;
+            color: rgba(79,109,122,0.1); /* Subtle watermark */
+        }
+
+        .track-record-proof {
+            text-align: center;
+            font-weight: bold;
+            color: var(--color-dark-forest-green);
+            font-size: 2.5em; /* Resolute declaration */
+            margin-top: 80px;
+            line-height: 1.4;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.15);
+        }
+        .track-record-proof span {
+            color: var(--color-valor-gold);
+        }
+
+        /* Blog Section (Insights and Principles) */
+        .blog-section .blog-post {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            padding: 40px;
+            margin-bottom: 40px;
+            border-left: 8px solid var(--color-steel-blue-gray); /* Authority of knowledge */
+        }
+        .blog-section .blog-post h3 {
+            color: var(--color-steel-blue-gray);
+            margin-bottom: 15px;
+        }
+        .blog-section .blog-post .meta {
+            font-size: 1em;
+            color: var(--color-subtle-gray);
+            margin-bottom: 20px;
+        }
+        .blog-section .blog-post .citation {
+            font-style: italic;
+            font-size: 0.95em;
+            color: #555;
+            margin-top: 20px;
+        }
+        /* Glyph for section header */
+        .blog-section .section-header h2::before {
+            content: '𓁇 '; /* Eye glyph for insight/wisdom */
+            font-family: 'Lato', sans-serif;
+            font-size: 1.2em;
+            color: var(--color-sunstone-orange);
+            margin-right: 10px;
+        }
+
+        /* Firm News Section (Leadership in Action) */
+        .firm-news-section {
+            background-color: #f9f9f9;
+        }
+        .firm-news-section .news-item {
+            background-color: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            margin-bottom: 35px;
+            border-bottom: 5px solid var(--color-valor-gold); /* Triumph and recognition */
+        }
+        .firm-news-section .news-item h4 {
+            color: var(--color-valor-gold);
+            margin-bottom: 12px;
+        }
+        .firm-news-section .news-item .date {
+            font-size: 1.05em;
+            color: var(--color-subtle-gray);
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        /* Glyph for news items */
+        .firm-news-section .news-item h4::before {
+            content: '𓍝 '; /* Shield glyph for protection/integrity */
+            font-family: 'Lato', sans-serif;
+            font-size: 1.2em;
+            color: var(--color-steel-blue-gray);
+            margin-right: 10px;
+        }
+
+
+        /* Local Identity & Giving Back Section (Stewardship of Community) */
+        .local-identity-section {
+            background-color: #f6f6f6;
+        }
+
+        .local-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 60px;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .local-detail {
+            flex: 1;
+            min-width: 420px; /* Robust blocks */
+            padding: 50px; /* Ample internal space */
+            border: 1px solid #e5e5e5;
+            border-radius: 20px;
+            background-color: white;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.09);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .landmark-callout {
+            font-weight: bold;
+            color: var(--color-dark-forest-green);
+            font-size: 1.5em; /* Prominent and direct */
+            margin-top: 20px;
+            line-height: 1.5;
+        }
+        .landmark-callout::after {
+            content: ' 𓍝'; /* Shield glyph for protection/integrity */
+            font-family: 'Lato', sans-serif;
+            font-size: 0.8em;
+            color: var(--color-steel-blue-gray);
+        }
+
+        .farmhouse-origin {
+            height: 220px; /* Significant visual element */
+            background-color: #A08365;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 35px;
+            margin-bottom: 30px;
+            font-family: 'Playfair Display', serif;
+            color: white;
+            font-size: 1.35em;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.7);
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="%23A08365"/><path d="M50 10 L20 40 L20 90 L80 90 L80 40 Z M35 60 V75 H45 V60 Z M55 60 V75 H65 V60 Z" fill="%235C3317"/></svg>');
+            background-size: 70% auto; /* More prominent */
+            background-repeat: no-repeat;
+            background-position: center 35%;
+            position: relative;
+        }
+        .farmhouse-origin span {
+            position: absolute;
+            bottom: 25px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .community-highlights ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-top: 30px;
+        }
+        .community-highlights ul li {
+            background-color: #edf5ed;
+            padding: 18px 25px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border-left: 6px solid var(--color-dark-forest-green);
+            display: flex;
+            align-items: center;
+            font-size: 1.15em;
+        }
+        /* Glyphs for hearth-keeper actions */
+        .community-highlights ul li::before {
+            font-family: 'Lato', sans-serif; /* Ensure glyphs render well */
+            font-size: 1.5em;
+            margin-right: 15px;
+            color: var(--color-sunstone-orange); /* Warmth of hearth */
+        }
+        .community-highlights ul li:nth-child(1)::before { content: '𓏃'; } /* Food drives - plant/growth/nurturing */
+        .community-highlights ul li:nth-child(2)::before { content: '𓏆'; } /* Sports - structure/foundation/community initiative */
+        .community-highlights ul li:nth-child(3)::before { content: '𓁇'; } /* Workshops - eye/knowledge */
+        .community-highlights ul li:nth-child(4)::before { content: '𓏄'; } /* Reading - water/flow/connection */
+        .community-highlights ul li:nth-child(5)::before { content: '𓏆'; } /* Clean-ups - structure/foundation/community initiative */
+        .community-highlights ul li:nth-child(6)::before { content: '𓏃'; } /* School supplies - plant/growth/nurturing */
+
+        /* Glyph for section header */
+        .local-identity-section .section-header h2::before {
+            content: '𓃓 '; /* Pig glyph for nurturing/generosity */
+            font-family: 'Lato', sans-serif;
+            font-size: 1.2em;
+            color: var(--color-dark-forest-green);
+            margin-right: 10px;
+        }
+
+
+        /* Contact Section (Commit to Justice) */
+        #contact {
+            background: linear-gradient(to right, var(--color-steel-blue-gray), #3d5e6e);
+            color: white;
+            padding-bottom: 80px;
+        }
+        #contact h2 {
+            color: white;
+            font-weight: 600;
+        }
+        #contact p {
+            color: #cfe0ea;
+            font-size: 1.3em;
+        }
+        #contact .phone-highlight {
+            color: var(--color-valor-gold);
+            animation: none;
+            margin-bottom: 50px;
+            font-size: 3.5em;
+            text-shadow: none;
+        }
+        #contact form {
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 60px; /* Grand form padding */
+            border-radius: 20px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+            display: flex;
+            flex-direction: column;
+            gap: 25px; /* Clear spacing */
+        }
+        #contact form input,
+        #contact form textarea {
+            width: 100%;
+            padding: 18px 22px; /* Substantial input fields */
+            border: 1px solid #bbb;
+            border-radius: 10px;
+            font-size: 1.2em;
+            font-family: 'Lato', sans-serif;
+            color: var(--color-dark-text);
+        }
+        #contact form textarea {
+            resize: vertical;
+            min-height: 180px; /* Ample text area */
+        }
+        #contact form .btn {
+            align-self: flex-end;
+            background-color: var(--color-sunstone-orange);
+            color: white;
+        }
+        #contact form .btn:hover {
+            background-color: #F8B47E;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--color-dark-forest-green);
+            color: white;
+            text-align: center;
+            padding: 60px 30px;
+            font-size: 1.1em;
+            margin-top: 0;
+            line-height: 1.8;
+        }
+        footer p {
+            color: #d0dcdc;
+            margin-bottom: 12px;
+        }
+        footer a {
+            color: var(--color-valor-gold);
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Navigational Menu Hierarchy (Simulated for illustrative purposes of glyph structure) */
+        .nav-glyph-menu {
+            margin-top: 50px;
+            padding: 40px;
+            background-color: var(--color-dark-forest-green);
+            color: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            text-align: left;
+        }
+        .nav-glyph-menu h3 {
+            color: var(--color-valor-gold);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        .nav-glyph-menu .menu-item {
+            padding: 12px 0;
+            border-bottom: 1px dashed rgba(255,255,255,0.2);
+            font-size: 1.1em;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-glyph-menu .menu-item:last-child {
+            border-bottom: none;
+        }
+        .nav-glyph-menu .menu-item span {
+            font-family: 'Lato', sans-serif;
+            margin-right: 15px;
+            flex-grow: 1;
+        }
+        .nav-glyph-menu .menu-item .glyph {
+            font-family: monospace; /* For clear glyph display */
+            font-size: 1.5em;
+            margin-right: 10px;
+            color: var(--color-sunstone-orange);
+        }
+        .nav-glyph-menu .menu-controls {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+            justify-content: center;
+        }
+        .nav-glyph-menu .menu-control-btn {
+            background-color: var(--color-steel-blue-gray);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            font-size: 1.2em;
+        }
+        .nav-glyph-menu .menu-control-btn:hover {
+            background-color: #5A7E8C;
+        }
+        .nav-glyph-menu .menu-control-btn:disabled {
+            background-color: #777;
+            cursor: not-allowed;
+        }
+
+
+        /* Responsive Design (Adaptive Formations) */
+        @media (max-width: 1200px) {
+            .container { padding: 0 30px; }
+            h1 { font-size: 3.8em; }
+            h2 { font-size: 2.8em; }
+            .hero h2 { font-size: 2.5em; }
+            .attorney-portrait { width: 250px; height: 250px; font-size: 1.8em; }
+            .logo-wordmark { font-size: 5.8em; }
+            .phone-highlight { font-size: 3em; }
+        }
+
+        @media (max-width: 992px) {
+            section { padding: 90px 0; }
+            .section-header { margin-bottom: 70px; }
+            h1 { font-size: 3.2em; }
+            h2 { font-size: 2.4em; }
+            h3 { font-size: 1.9em; }
+
+            .logo-wordmark { font-size: 4.5em; }
+            .hero h2 { font-size: 2.2em; }
+            .hero p { font-size: 1.25em; }
+            .attorney-portrait { width: 200px; height: 200px; font-size: 1.5em; }
+            .phone-highlight { font-size: 2.5em; }
+
+            .top-nav .container {
+                flex-direction: column;
+                gap: 25px;
+            }
+            .top-nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 30px;
+            }
+            .top-nav .logo-wordmark-small { font-size: 1.8em; }
+
+            .two-column-layout {
+                flex-direction: column;
+                gap: 60px;
+            }
+            .two-column-layout > div {
+                min-width: unset;
+            }
+
+            .credential-badge {
+                width: 150px;
+                height: 150px;
+                font-size: 1em;
+            }
+            .credential-badge strong { font-size: 1.4em; }
+
+            .services-section .service-item { padding: 35px; }
+            .services-section .action-block ol li { padding-left: 50px; }
+            .services-section .action-block ol li::before { width: 40px; height: 40px; font-size: 1em; }
+
+            .client-testimonial { padding: 40px; }
+            .client-testimonial blockquote { font-size: 1.2em; }
+            .track-record-proof { font-size: 2em; }
+
+            .local-detail {
+                min-width: unset;
+                flex-basis: 100%;
+            }
+            .farmhouse-origin { height: 180px; font-size: 1.1em; }
+            .community-highlights ul li { font-size: 1.05em; padding: 15px 20px; }
+
+            #contact form { padding: 45px; }
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 70px 0; }
+            .section-header { margin-bottom: 50px; }
+            h1 { font-size: 2.8em; }
+            h2 { font-size: 2.1em; }
+            h3 { font-size: 1.7em; }
+
+            .logo-wordmark { font-size: 3.8em; }
+            .logo-wordmark::after { font-size: 0.2em; margin-top: -15px; }
+            .hero { padding: 120px 0 100px; }
+            .attorney-portrait { width: 170px; height: 170px; font-size: 1.3em; }
+            .phone-highlight { font-size: 2.2em; }
+            .hero p { font-size: 1.15em; }
+
+            .btn {
+                padding: 15px 28px;
+                font-size: 1.1em;
+            }
+
+            .credential-badge {
+                width: 120px;
+                height: 120px;
+                font-size: 0.8em;
+            }
+            .credential-badge strong { font-size: 1.1em; }
+            .credential-badge::before { font-size: 2em; }
+
+            .services-section .service-item { padding: 30px; }
+            .services-section .action-block ol li { padding-left: 45px; font-size: 1.1em; }
+            .services-section .action-block ol li::before { width: 35px; height: 35px; font-size: 0.9em; }
+
+            .client-testimonial { padding: 35px; }
+            .client-testimonial blockquote { font-size: 1.1em; }
+            .client-testimonial::after { font-size: 2.5em; top: 10px; left: 10px; }
+            .track-record-proof { font-size: 1.8em; }
+
+            .blog-section .blog-post { padding: 35px; }
+            .firm-news-section .news-item { padding: 30px; }
+
+            .farmhouse-origin { height: 150px; font-size: 1em; }
+            .local-detail { padding: 35px; }
+            .community-highlights ul li { padding: 12px 18px; font-size: 0.95em; }
+            .community-highlights ul li::before { font-size: 1.3em; margin-right: 10px; }
+
+            #contact form { padding: 35px; }
+            #contact form input, #contact form textarea { padding: 15px 18px; }
+            #contact .phone-highlight { font-size: 2.8em; }
+        }
+
+        @media (max-width: 480px) {
+            .container { padding: 0 20px; }
+            h1 { font-size: 2.4em; }
+            h2 { font-size: 1.8em; }
+            h3 { font-size: 1.5em; }
+
+            .logo-wordmark { font-size: 3.2em; }
+            .logo-wordmark::after { font-size: 0.18em; margin-top: -12px; }
+            .hero { padding: 90px 0 70px; }
+            .attorney-portrait { width: 140px; height: 140px; font-size: 1.1em; }
+            .phone-highlight { font-size: 2em; }
+
+            .top-nav ul { gap: 10px; }
+            .top-nav ul li a { font-size: 0.9em; padding: 8px 0; }
+            .top-nav ul li a::after { bottom: -7px; height: 3px; }
+
+            .credential-badge {
+                width: 100px;
+                height: 100px;
+                font-size: 0.7em;
+                border-radius: 15px;
+            }
+            .credential-badge strong { font-size: 1em; }
+            .credential-badge::before { font-size: 1.8em; }
+
+            .btn {
+                padding: 12px 20px;
+                font-size: 1em;
+                letter-spacing: 0.08em;
+            }
+
+            .services-section .service-item { padding: 25px; }
+            .services-section .action-block ol li { padding-left: 38px; font-size: 1em; }
+            .services-section .action-block ol li::before { width: 30px; height: 30px; font-size: 0.9em; }
+
+            .client-testimonial { padding: 25px; }
+            .client-testimonial blockquote { font-size: 1em; }
+            .client-testimonial cite { font-size: 0.95em; }
+
+            .blog-section .blog-post { padding: 25px; }
+            .firm-news-section .news-item { padding: 20px; }
+
+            .farmhouse-origin { height: 120px; font-size: 0.9em; }
+            .local-detail { padding: 25px; }
+            .community-highlights ul li { padding: 10px; font-size: 0.9em; }
+            .community-highlights ul li::before { font-size: 1.2em; margin-right: 8px; }
+
+            #contact form { padding: 25px; }
+            #contact form input, #contact form textarea { padding: 12px 15px; }
+            #contact .phone-highlight { font-size: 2.4em; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation Bar (Paths to Clarity) -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="logo-wordmark-small">Hartsoe <span>Law Firm</span></div>
+            <ul>
+                <li><a href="#home" title="The foundation of our commitment to justice.">The Great Hall</a></li>
+                <li><a href="#about" title="Meet Mark C. Hartsoe, the steadfast leader of our principled advocacy.">The Guardian's Path</a></li>
+                <li><a href="#practice-areas" title="Explore the strategic pursuits and precise actions we master for your cause.">Our Strategic Pursuits</a></li>
+                <li><a href="#blog" title="Insights and wisdom shared to empower your understanding of legal principles.">Insights & Principles</a></li>
+                <li><a href="#results" title="A testament to our unwavering resolve and proven outcomes for those we protect.">Ledger of Outcomes</a></li>
+                <li><a href="#news" title="Updates on our leadership, achievements, and ongoing commitment to our values.">Leadership in Action</a></li>
+                <li><a href="#community" title="Our dedication to community well-being, an extension of our core principles.">Stewardship of Community</a></li>
+                <li><a href="#contact" title="Connect with us to begin your journey toward justice.">Commit to Justice</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section (The Great Hall / Upholding Justice's Natural Order) -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="logo-wordmark">Hartsoe</h1>
+            <h2>In the enduring landscape of East Tennessee, a principled guardian of justice awaits.</h2>
+            <div class="attorney-portrait" role="img" aria-label="Portrait of Mark Hartsoe, the Principled Guardian 𓀠, embodying resolve and empathy."></div>
+            <p>When the inherent order is disrupted, and individuals face crisis, our firm stands as a pillar of integrity. We are driven by a profound commitment to those who seek protection and fair recompense. Find assurance. Reach out for clarity.</p>
+            <a href="#contact" class="btn">Seek Your Guide</a>
+            <a href="tel:+18651234567" class="phone-highlight" aria-label="Call Hartsoe Law Firm for immediate guidance">(865) 123-4567</a>
+        </div>
+    </section>
+
+    <!-- About Us Section (The Guardian's Path / Foundation of Integrity) -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Guardian's Path: Integrity Rooted in East Tennessee.</h2>
+                <p>Our firm's presence is a testament to deep local understanding and an unwavering commitment to foundational principles. We are of this land, grounded in its values, ensuring trust and providing an unparalleled choice for protection.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="local-detail">
+                    <h3>Our Nexus Point</h3>
+                    <p>123 Champion's Lane, Suite 101<br>Maryville, TN 37801</p>
+                    <p class="landmark-callout">Located across from TARGET & Shoney’s! Your path to our protection is clear. 𓍝</p>
+                    <a href="https://maps.google.com/?q=Hartsoe+Law+Firm" target="_blank" class="btn btn-steel" style="margin-top: 25px;">Map Our Location →</a>
+                </div>
+                <div class="local-detail">
+                    <h3>Our Origin: A Legacy of Principles</h3>
+                    <div class="farmhouse-origin" role="img" aria-label="A stylized farmhouse, symbolizing the firm's authentic, grounded beginnings in East Tennessee.">
+                        <span>From Grounded Beginnings to Enduring Resolve</span>
+                    </div>
+                    <p>Our firm's values are deeply tied to the industrious spirit of East Tennessee, stemming from generations of local presence. This authentic origin story embodies our unique realism and dedication to foundational principles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials & Expertise Section (Emblem of Integrity / Ledger of Outcomes) -->
+    <section class="credentials-section" id="credentials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Emblem of Integrity 𓍝: Expertise Proven, Claims Legitimized.</h2>
+                <p>Our professional standing is a testament to a proven track record. Rely on an advocate whose expertise is validated by the highest standards, assuring you of a principled choice.</p>
+            </div>
+            <div class="icon-row">
+                <div class="credential-badge gold-accent" role="img" aria-label="Justia 10.0 Rating Badge: Symbolizing high credibility and trustworthiness.">
+                    <span>Justia</span>
+                    <strong>10.0 Rating</strong>
+                </div>
+                <div class="credential-badge" role="img" aria-label="Martindale-Hubbell AV Preeminent Badge: Signifying peer-reviewed excellence.">
+                    <span>Martindale-Hubbell</span>
+                    <strong>AV Preeminent</strong>
+                </div>
+                <div class="credential-badge green-accent" role="img" aria-label="ATLA Top 100 Trial Lawyers Seal: Recognizing top trial advocacy.">
+                    <span>ATLA</span>
+                    <strong>Top 100 Trial Lawyers</strong>
+                </div>
+                <div class="credential-badge" role="img" aria-label="Super Lawyers Badge: Honored by professional recognition.">
+                    <span>Selected By</span>
+                    <strong>Super Lawyers</strong>
+                </div>
+                <div class="credential-badge gold-accent" role="img" aria-label="33+ Years of Legal Experience: Decades of steadfast practice.">
+                    <span>Over</span>
+                    <strong>33 Years' Experience</strong>
+                </div>
+            </div>
+             <div style="text-align: center; margin-top: 40px;">
+                <a href="#results" class="btn btn-steel">Explore Our Principles & Outcomes</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas Section (Our Strategic Pursuits) -->
+    <section class="services-section" id="practice-areas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Strategic Pursuits: Clarity in Legal Recourse.</h2>
+                <p>Wrongful conduct necessitates a just remedy. Our expertise ensures a clear path through legal requirements, reflecting our core belief in a predictable and accessible legal system.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="services-list">
+                    <h3>Our Core Expertise: Decisive Legal Action</h3>
+                    <div class="service-item">
+                        <h4>Personal Injury Law</h4>
+                        <p>Compassionate representation for those affected by negligence, ensuring the path to justice is clear and effective. Our protection empowers your resolution.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Motorcycle Accidents</h4>
+                        <p>The trusted guide for motorcycle cases in East Tennessee. Our focused expertise addresses the unique complexities, making us the unparalleled choice.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Workers' Compensation</h4>
+                        <p>Guiding injured workers through structured legal frameworks to secure rightful compensation and uphold their integrity.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Social Security Disability</h4>
+                        <p>Providing clear guidance through the process to secure vital benefits, upholding your path to stability.</p>
+                    </div>
+                </div>
+                <div class="action-block">
+                    <h3>Initiate Guidance: Your Path to Resolution.</h3>
+                    <p>Understanding your options is the essential first step. Legal insight 𓁇 should be accessible, empowering informed action.</p>
+                    <div class="service-item">
+                        <h4>What to Expect in Your Free Initial Consultation:</h4>
+                        <ol>
+                            <li>The Guardian will listen to your unique circumstances with empathetic understanding.</li>
+                            <li>We will analyze your legal standing within established frameworks.</li>
+                            <li>Your rights and strategic avenues will be illuminated with clarity.</li>
+                            <li>A principled course of action, step-by-step, will be outlined.</li>
+                            <li>All your inquiries will be addressed with precise, assuring answers.</li>
+                        </ol>
+                    </div>
+                    <p>Do not delay. Commit to justice and secure your principled advocate.</p>
+                    <a href="#contact" class="btn btn-forest">Begin Your Consultation →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section (Testimonies of Principled Outcomes) -->
+    <section class="factuality-section" id="results">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ledger of Outcomes: Trust Proven Through Real Experience.</h2>
+                <p>Our track record demonstrates unwavering competence. Hear directly from those we have guided, whose outcomes resonate with our commitment to principled advocacy. Volume and authenticity underscore our claims.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="client-testimonial">
+                    <blockquote>
+                        "After my devastating accident, I felt like my very essence was adrift. Hartsoe Law Firm's unwavering commitment brought clarity and guidance. They secured an outcome that truly re-established my path. I was in truly capable hands."
+                    </blockquote>
+                    <cite>— Sarah L., Knoxville, TN (Motor Vehicle Incident)</cite>
+                </div>
+                <div class="client-testimonial">
+                    <blockquote>
+                        "Mark is truly the trusted guide for motorcycle cases. He understood the profound impact of my situation and fought with relentless precision. His straightforward and honest approach proved his genuine commitment."
+                    </blockquote>
+                    <cite>— David R., Blount County (Motorcycle Collision)</cite>
+                </div>
+                 <div class="client-testimonial">
+                    <blockquote>
+                        "I was apprehensive about my worker's comp claim, but Hartsoe Law Firm provided such empathetic reassurance, like a steady hand guiding through uncertainty. They illuminated every step and always followed up. Their expertise is undeniable, a true foundation of trust."
+                    </blockquote>
+                    <cite>— Michael T., Maryville, TN (Workplace Injury)</cite>
+                </div>
+                 <div class="client-testimonial">
+                    <blockquote>
+                        "When unexpected challenges disrupted my disability application, Mark's firm was a beacon of clarity and resolve. They understood the complexities and guided me successfully. An absolutely principled choice, affirming true uniqueness."
+                    </blockquote>
+                    <cite>— Emily V., Sevier County (Disability Claim)</cite>
+                </div>
+            </div>
+            <p class="track-record-proof">Our track record proves competence. Our commitment to individuals is <span>real and measured</span> through positive outcomes. We build credibility through documented integrity.</p>
+        </div>
+    </section>
+
+    <!-- Firm News Section (Leadership in Action) -->
+    <section class="firm-news-section" id="news">
+        <div class="container">
+            <div class="section-header">
+                <h2>Leadership in Action: Milestones of Principle.</h2>
+                <p>A continuous chronicle of our achievements, leadership, and engagement, demonstrating our proactive role in upholding justice and serving our community.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="news-item">
+                    <h4>Named "Best Personal Injury Firm - Maryville"</h4>
+                    <p class="date">October 2023</p>
+                    <p>Formal recognition from the local authority for our outstanding service and client triumphs. Our steadfast principles are acknowledged.</p>
+                </div>
+                <div class="news-item">
+                    <h4>Mark Hartsoe Re-elected to TN Bar Association Board</h4>
+                    <p class="date">June 2023</p>
+                    <p>Continuing our leadership within the Tennessee legal framework, upholding the integrity of the justice system.</p>
+                </div>
+                <div class="news-item">
+                    <h4>Honored as "Super Lawyer" for 10th Consecutive Year</h4>
+                    <p class="date">March 2023</p>
+                    <p>A decade of peer-reviewed excellence, solidifying our reputation as a consistent and trusted advocate.</p>
+                </div>
+                <div class="news-item">
+                    <h4>Successful Resolution in Landmark Motorcycle Case</h4>
+                    <p class="date">January 2023</p>
+                    <p>Secured a significant outcome for a client, demonstrating our specialized expertise and precise action in motorcycle advocacy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section (Insights and Principles) -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>𓁇 Insights & Principles: Knowledge for Informed Action.</h2>
+                <p>Legal knowledge can and should be publicly disseminated. We provide ongoing legal insights, grounded in real statutes and cases, fostering intellectual engagement and absolute trust in our guidance.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="blog-post">
+                    <h3>Understanding Tennessee's Comparative Fault Law: A Key Principle</h3>
+                    <p class="meta">Published: November 15, 2023 | Last Updated: Dec 1, 2023</p>
+                    <p>A deep dive into how shared responsibility impacts personal injury claims in Tennessee, crucial for informed action and understanding legal frameworks.</p>
+                    <p class="citation"><em>Per Foundational Statutes: Tenn. Code Ann. § 29-11-101 et seq.</em></p>
+                </div>
+                <div class="blog-post">
+                    <h3>What to Do After a Motorcycle Accident in Blount County: Local Insight</h3>
+                    <p class="meta">Published: October 28, 2023 | Last Updated: Nov 10, 2023</p>
+                    <p>Specific guidance for riders, emphasizing the unique aspects of local legal practices in our East Tennessee area. This is how legal recourse works here.</p>
+                    <p class="citation"><em>Based on local legal precedent and traffic statutes.</em></p>
+                </div>
+                <div class="blog-post">
+                    <h3>Navigating Workers' Compensation During Complex Times: Clarity in Crisis</h3>
+                    <p class="meta">Published: September 5, 2023 | Last Updated: Oct 1, 2023</p>
+                    <p>Expert advice on claims amidst challenging scenarios, offering clarity and assurance in uncertain times. Our expertise provides the path forward.</p>
+                    <p class="citation"><em>Refer to TN Workers' Compensation Act, specifically during declared emergencies.</em></p>
+                </div>
+                <div class="blog-post">
+                    <h3>Demystifying Social Security Disability: Your Rights & Understanding</h3>
+                    <p class="meta">Published: August 10, 2023 | Last Updated: Sept 5, 2023</p>
+                    <p>Breaking down the application process and common pitfalls, ensuring you have the knowledge to pursue your benefits. Learning leads to decisive action.</p>
+                    <p class="citation"><em>Per Social Security Act Title II & XVI regulations.</em></p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#" class="btn btn-forest">Explore More Insights</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community & Giving Back Section (Stewardship of Community) -->
+    <section class="local-identity-section" id="community">
+        <div class="container">
+            <div class="section-header">
+                <h2>𓃓 Stewardship of Community: Justice Extends to Shared Well-being.</h2>
+                <p>Our commitment to community is a core principle, reflecting how legal practice is inseparable from civic stewardship. Our philanthropy record is real and measurable, affirming our holistic approach to care.</p>
+            </div>
+            <div class="local-info">
+                <div class="local-detail community-highlights" style="flex: 2; min-width: 500px;">
+                    <h3>Our Commitment in Action: A Chronicle of Shared Values</h3>
+                    <ul>
+                        <li><p><strong>2023: Annual Food Drives - Mark's Personal Participation:</strong> Mark personally engaged in nurturing our community, ensuring vital sustenance for families. 𓏃</p></li>
+                        <li><p><strong>2022: Youth Sports Sponsorship - Maryville Little League:</strong> Supported foundational community initiatives, fostering growth and shared identity. 𓏆</p></li>
+                        <li><p><strong>2021: Community Legal Workshops (Virtual) - Navigating Challenges:</strong> Shared insights, disseminating knowledge and offering assurance during times of great flux. 𓁇</p></li>
+                        <li><p><strong>2020: Library Story Time Sponsor - Mark Reading to Kids:</strong> Fostered early learning and connection, illustrating how our guidance flows into the community. 𓏄</p></li>
+                        <li><p><strong>2019: Local Park Clean-ups - Green Spaces for Blount County:</strong> Organized efforts to strengthen our community's foundational well-being. 𓏆</p></li>
+                        <li><p><strong>2018: School Supply Drive - Supporting Local Students:</strong> Nurtured the growth of young minds, providing essential tools for their path. 𓏃</p></li>
+                    </ul>
+                </div>
+                <div class="local-detail" style="flex: 1; min-width: 350px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <h3>Visual Proof of Our Dedication</h3>
+                    <div style="height: 180px; background-color: #ededed; border-radius: 10px; margin-bottom: 25px; display: flex; align-items: center; justify-content: center; font-size: 1em; color: #666; border: 1px dashed #ccc;" role="img" aria-label="Placeholder for an image showing Mark Hartsoe personally engaging in a community service event, demonstrating tangible results.">
+                        [Placeholder: Image of Mark's Community Engagement]
+                    </div>
+                    <p>Our commitment is not merely a declaration; it's manifested through consistent, verifiable action and the direct engagement of our principled advocate.</p>
+                    <a href="#" class="btn btn-steel">Review Our Full Impact</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Commit to Justice) -->
+    <section id="contact">
+        <div class="container" style="text-align: center;">
+            <h2>Commit to Justice: Your Path Begins Here.</h2>
+            <p>Your principled advocate is ready to guide you. We are here to navigate your legal challenges with unwavering resolve and clear insight. Compel immediate action towards your just peace.</p>
+            <a href="tel:+18651234567" class="phone-highlight">(865) 123-4567</a>
+            <p style="margin-top: 25px;">Or send us your request for guidance below:</p>
+            <form>
+                <input type="text" placeholder="Your Full Name" required aria-label="Your Full Name">
+                <input type="email" placeholder="Your Email Address" required aria-label="Your Email Address">
+                <input type="tel" placeholder="Your Phone Number (Optional)" aria-label="Your Phone Number">
+                <textarea placeholder="Briefly describe your situation. Every detail aids in forging your strategic path." rows="6" required aria-label="Description of your legal situation"></textarea>
+                <button type="submit" class="btn btn-sunstone">Begin Guidance</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Simulated Navigational Menu Hierarchy (for illustrative purposes of glyph structure) -->
+    <section class="nav-glyph-menu">
+        <div class="container">
+            <h3>𓁇 Glyphs of Order: Navigational Structure</h3>
+            <p style="text-align: center; color: rgba(255,255,255,0.8); margin-bottom: 30px;">This visualizes the structured principles guiding our digital domain, though the full interactive gateway requires more than a single scroll.</p>
+            <div class="menu-item">
+                <span class="glyph">⌹</span><span>Primary Category: Principles of Order</span>
+                <div class="menu-controls">
+                    <button class="menu-control-btn" disabled>⍇</button>
+                    <button class="menu-control-btn">𓊎</button>
+                    <button class="menu-control-btn" disabled>𓊍</button>
+                    <button class="menu-control-btn" disabled>⍯</button>
+                    <button class="menu-control-btn">⍈</button>
+                </div>
+            </div>
+            <div class="menu-item" style="padding-left: 30px;">
+                <span class="glyph">⍄</span><span>Subcategory: Strategic Principles</span>
+                <div class="menu-controls">
+                    <button class="menu-control-btn" disabled>⍇</button>
+                    <button class="menu-control-btn">𓊎</button>
+                    <button class="menu-control-btn" disabled>𓊍</button>
+                    <button class="menu-control-btn" disabled>⍯</button>
+                    <button class="menu-control-btn">⍈</button>
+                </div>
+            </div>
+            <div class="menu-item" style="padding-left: 60px;">
+                <span class="glyph">⍞</span><span>Strategic Principle - 08: Refined Application</span>
+                 <div class="menu-controls">
+                    <button class="menu-control-btn">⍇</button>
+                    <button class="menu-control-btn">𓊎</button>
+                    <button class="menu-control-btn" disabled>𓊍</button>
+                    <button class="menu-control-btn" disabled>⍯</button>
+                    <button class="menu-control-btn">⍈</button>
+                </div>
+            </div>
+            <div class="menu-item" style="padding-left: 90px;">
+                <span class="glyph">⍌</span><span>Strategic Principle - 08b: Deeper Insight</span>
+                 <div class="menu-controls">
+                    <button class="menu-control-btn">⍇</button>
+                    <button class="menu-control-btn">𓊎</button>
+                    <button class="menu-control-btn" disabled>𓊍</button>
+                    <button class="menu-control-btn" disabled>⍯</button>
+                    <button class="menu-control-btn">⍈</button>
+                </div>
+            </div>
+            <div class="menu-item" style="padding-left: 120px;">
+                <span class="glyph">𓉚</span><span>Strategic Principle - 08bb: Core Document</span>
+                 <div class="menu-controls">
+                    <button class="menu-control-btn">⍇</button>
+                    <button class="menu-control-btn">𓊎</button>
+                    <button class="menu-control-btn">𓊍</button>
+                    <button class="menu-control-btn">⍯</button>
+                    <button class="menu-control-btn">⍈</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 Hartsoe Law Firm. All Rights Reserved. Upholding Justice's Natural Order.</p>
+            <p>Principled Guardians, fiercely loyal and deeply rooted in East Tennessee. Our purpose: to ensure justice prevails.</p>
+            <p><a href="#">Privacy Principles</a> | <a href="#">Terms of Engagement</a> | <a href="#">Foundational Truths</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Subtle Animations: Sections fade in as they become visible
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll('section');
+
+            const observerOptions = {
+                root: null, // relative to the viewport
+                rootMargin: '0px',
+                threshold: 0.1 // 10% of the section must be visible to trigger animation
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target); // Stop observing once visible
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => {
+                // The hero section is designed to be immediately visible and animated, so it's not observed for scroll.
+                if (!section.classList.contains('hero')) {
+                    observer.observe(section);
+                }
+            });
+
+            // Smooth scroll for internal navigation links, adjusting for sticky header
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+
+                    if (targetElement) {
+                        const headerOffset = document.querySelector('.top-nav').offsetHeight;
+                        const elementPosition = targetElement.getBoundingClientRect().top + window.pageYOffset;
+                        const offsetPosition = elementPosition - headerOffset - 40; // Added extra padding for better visual alignment below header
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

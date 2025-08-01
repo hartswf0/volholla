@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hartsoe Law Firm | The Unseen Hand of Justice in Blount County</title>
+    <link href="https://fonts.googleapis.com/css2?family=Georgia:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS: Energetic Tuning, Consecrating Space */
+
+        /* Root of Being */
+        :root {
+            --color-deep-green: #1A4D2E; /* The unyielding earth, the enduring law */
+            --color-goldenrod: #DAA520; /* The gleam of justice, the light of truth */
+            --color-cream-soft: #FDF9F3; /* The warm embrace of understanding, the safe ground */
+            --color-charcoal-dark: #2C3E50; /* The solemnity of truth, the weight of consequence */
+            --color-ash-light: #ECEFF1; /* The clarity of structure, the quiet promise */
+
+            --font-serif-sacred: 'Georgia', serif; /* The voice of tradition, the ancient decree */
+            --font-sans-modern: 'Open Sans', sans-serif; /* The breath of meaning, the clear thought */
+
+            --spacing-unit: 1.5rem; /* A quantum of separation, a measured pause */
+            --max-width-container: 1000px; /* The boundary of the cosmos, the edge of the sacred space */
+        }
+
+        /* The Void Before Form */
+        body {
+            margin: 0;
+            font-family: var(--font-sans-modern);
+            line-height: 1.6;
+            color: var(--color-charcoal-dark);
+            background-color: var(--color-cream-soft); /* Empathy: porous boundaries, warmth */
+            display: flex; /* Order: architecture of justice */
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Hierarchy of Voice: Commandment, Whisper, Law, Intimacy */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-serif-sacred);
+            color: var(--color-deep-green);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        h1 { font-size: 3rem; text-align: center; color: var(--color-goldenrod); text-shadow: 1px 1px 2px rgba(0,0,0,0.1); } /* H1: The primal decree, the firm's unshakeable name */
+        h2 { font-size: 2.5rem; color: var(--color-deep-green); } /* H2: A core principle, a domain declared */
+        h3 { font-size: 1.8rem; color: var(--color-charcoal-dark); } /* H3: A truth revealed, a sub-domain */
+        h4 { font-size: 1.4rem; color: var(--color-charcoal-dark); } /* H4: A point of clarity, a specific fact */
+
+        /* P: The Breath of Meaning */
+        p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            max-width: 800px; /* Constraints for legibility, ensuring thought unfolds correctly */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* A: Ritual Passage */
+        a {
+            color: var(--color-goldenrod);
+            text-decoration: none;
+            transition: color 0.3s ease, border-bottom 0.3s ease; /* Trust: expected rhythms */
+        }
+        a:hover {
+            color: var(--color-deep-green);
+            border-bottom: 1px solid var(--color-deep-green);
+        }
+
+        /* Buttons: Consequences Made Tangible */
+        .button {
+            display: inline-block;
+            padding: var(--spacing-unit) calc(var(--spacing-unit) * 2);
+            background-color: var(--color-goldenrod);
+            color: var(--color-deep-green);
+            font-family: var(--font-serif-sacred);
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: 2px solid var(--color-goldenrod);
+            border-radius: 5px; /* Softness, approachability */
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease; /* Urgency: rapid motion on hover */
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Confidence: ontological solidity */
+        }
+        .button:hover {
+            background-color: var(--color-deep-green);
+            color: var(--color-goldenrod);
+            transform: translateY(-3px); /* Implies lifting, an invocation */
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+
+        /* Headers: The Cosmic Threshold */
+        header {
+            background: linear-gradient(to right, var(--color-deep-green), var(--color-charcoal-dark)); /* Energetic tuning: solemnity, weight */
+            color: var(--color-cream-soft);
+            padding: calc(var(--spacing-unit) * 1) 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Trust: expected rhythms */
+        }
+        header h1 {
+            color: var(--color-goldenrod);
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        /* Nav: Ritual Orientation */
+        nav {
+            margin-top: var(--spacing-unit);
+            font-family: var(--font-sans-modern);
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: calc(var(--spacing-unit) * 1.5); /* Spacing for each ritual passage */
+        }
+        nav ul li a {
+            color: var(--color-ash-light);
+            font-size: 1.1rem;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--color-goldenrod);
+            border-bottom: none; /* Removing underline for navigation */
+        }
+
+        /* Main: The Altar */
+        main {
+            flex-grow: 1; /* Allows it to expand, holding the sacred content */
+            padding-bottom: calc(var(--spacing-unit) * 4); /* Space before the eschaton */
+        }
+
+        /* Section: A Domain */
+        .section {
+            padding: calc(var(--spacing-unit) * 3) 0;
+            text-align: center;
+            background-color: var(--color-cream-soft); /* Default domain texture */
+            position: relative;
+            overflow: hidden; /* Contains potential gradients/backgrounds */
+        }
+        .section-dark {
+            background-color: var(--color-ash-light);
+            color: var(--color-charcoal-dark);
+        }
+
+        /* Container: A Cosmos */
+        .container {
+            max-width: var(--max-width-container);
+            margin: 0 auto;
+            padding: 0 var(--spacing-unit);
+            box-sizing: border-box; /* Ensures padding is within boundary */
+        }
+
+        /* Hero Section: The Genesis Field */
+        .hero {
+            background: linear-gradient(to bottom, rgba(235, 245, 240, 0.9), rgba(150, 180, 160, 0.7)), url('https://via.placeholder.com/1600x900/1A4D2E/DAA520?text=East+Tennessee+Mountains') center center / cover no-repeat;
+            /* Mood: Empathy (warm gradients), Trust (temporal spaciousness of sunrise) */
+            padding: calc(var(--spacing-unit) * 5) 0;
+            color: var(--color-charcoal-dark);
+            text-shadow: 0 1px 3px rgba(0,0,0,0.1); /* Subtle definition */
+            position: relative;
+            z-index: 1;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(var(--color-cream-soft), 0.3); /* Porous boundaries */
+            z-index: -1;
+        }
+        .hero .container {
+            display: flex; /* Order: distributing being */
+            flex-direction: column;
+            align-items: center;
+            gap: calc(var(--spacing-unit) * 2);
+        }
+        .hero-content {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-image {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%; /* Softness, humanizing */
+            object-fit: cover;
+            border: 5px solid var(--color-goldenrod); /* Icon as presence, consecrated */
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3); /* Confidence: solidity */
+            transition: transform 0.5s ease; /* Temporal spaciousness */
+        }
+        .hero-image:hover {
+            transform: scale(1.02); /* Subtle life, inviting interaction */
+        }
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: var(--spacing-unit);
+            color: var(--color-deep-green);
+            text-transform: capitalize; /* A declaration of being */
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: calc(var(--spacing-unit) * 2);
+            color: var(--color-charcoal-dark);
+            font-weight: 300;
+        }
+
+        /* Factuality: Mechanism of Believability */
+        .badges-section {
+            background-color: var(--color-ash-light);
+            padding: calc(var(--spacing-unit) * 2) 0;
+        }
+        .badges-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: calc(var(--spacing-unit) * 1.5); /* Distribution of sacred tokens */
+        }
+        .badge-item img {
+            height: 100px; /* Totem of legitimacy */
+            width: auto;
+            object-fit: contain;
+            filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.1)); /* Aura of factuality */
+            transition: transform 0.3s ease;
+        }
+        .badge-item img:hover {
+            transform: scale(1.05); /* Animation for recognition */
+        }
+
+        /* Specificity: Banishment of the Generic */
+        .firm-story-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: calc(var(--spacing-unit) * 3);
+            text-align: left;
+            margin-top: calc(var(--spacing-unit) * 2);
+        }
+        @media (min-width: 768px) {
+            .firm-story-grid {
+                grid-template-columns: 1fr 1fr; /* Order: dual perspectives */
+            }
+        }
+        .story-block {
+            padding: calc(var(--spacing-unit) * 1.5);
+            background-color: var(--color-cream-soft);
+            border-left: 5px solid var(--color-goldenrod); /* A symbolic anchor */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .story-block h3 {
+            margin-top: 0;
+            color: var(--color-deep-green);
+        }
+        .story-block p {
+            font-size: 1rem;
+            text-align: left;
+            margin-left: 0;
+            margin-right: 0;
+        }
+        .landmark-map {
+            width: 100%;
+            height: 300px;
+            border: 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            filter: grayscale(10%); /* Evokes a historical, grounded feel */
+        }
+
+        /* Practice Areas: Distribution of Being */
+        .practice-areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: calc(var(--spacing-unit) * 2);
+            margin-top: calc(var(--spacing-unit) * 2);
+        }
+        .practice-card {
+            background-color: #fff;
+            padding: calc(var(--spacing-unit) * 1.5);
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 5px solid var(--color-deep-green); /* Consecrates the domain */
+        }
+        .practice-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+        .practice-card h4 {
+            color: var(--color-goldenrod);
+            margin-top: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        .practice-card p {
+            font-size: 0.95rem;
+            color: #555;
+            text-align: center;
+            margin-left: 0;
+            margin-right: 0;
+        }
+
+        /* Aside: The Whisper Beside the Altar */
+        aside {
+            background-color: var(--color-deep-green);
+            color: var(--color-cream-soft);
+            padding: calc(var(--spacing-unit) * 2);
+            text-align: center;
+            margin-top: calc(var(--spacing-unit) * 4);
+            box-shadow: inset 0 5px 10px rgba(0,0,0,0.2); /* A subtle boundary */
+        }
+        aside h2 {
+            color: var(--color-goldenrod);
+            font-size: 2rem;
+            margin-bottom: var(--spacing-unit);
+        }
+        aside p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-bottom: var(--spacing-unit);
+        }
+        aside .phone-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--color-goldenrod);
+            letter-spacing: 0.05em;
+            display: block;
+            margin-bottom: calc(var(--spacing-unit) * 1.5);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3); /* Urgency: sharp contrast */
+        }
+
+        /* Footer: The Eschaton */
+        footer {
+            background-color: var(--color-charcoal-dark);
+            color: var(--color-ash-light);
+            padding: calc(var(--spacing-unit) * 2) 0;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 5px solid var(--color-goldenrod); /* The final seal */
+            margin-top: auto; /* Pushes to bottom */
+        }
+        footer p {
+            margin: 0.5rem 0;
+            color: var(--color-ash-light);
+        }
+        footer a {
+            color: var(--color-goldenrod);
+        }
+        footer a:hover {
+            color: var(--color-cream-soft);
+        }
+
+        /* Responsive: Pliable Truth */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 2rem; }
+            .hero h2 { font-size: 2.2rem; }
+            .hero p { font-size: 1.1rem; }
+            .button { font-size: 1rem; padding: 1rem 1.5rem; }
+            nav ul { flex-direction: column; gap: 0.5rem; }
+            nav ul li a { padding: 0.5rem; }
+            .hero .container { flex-direction: column; }
+            .firm-story-grid { grid-template-columns: 1fr; }
+            aside .phone-number { font-size: 1.8rem; }
+        }
+
+        /* Accessibility: Ethical Design */
+        [tabindex]:focus-visible, a:focus-visible, button:focus-visible {
+            outline: 3px solid var(--color-goldenrod); /* Clarity for the blind, the broken, the slow */
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hartsoe Law Firm</h1>
+        <p>"Your Hometown Advocate in East Tennessee. Where Justice Meets Home."</p>
+        <nav aria-label="Main ritual orientation">
+            <ul>
+                <li><a href="#hero-altar">The Calling</a></li>
+                <li><a href="#our-truth">Our Foundational Truth</a></li>
+                <li><a href="#what-we-manifest">What We Manifest</a></li>
+                <li><a href="#sacred-contact">The Sacred Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- The Hero Section: The Genesis Field / Altar's Opening -->
+        <section id="hero-altar" class="section hero">
+            <div class="container">
+                <img src="https://via.placeholder.com/250x250/DAA520/1A4D2E?text=Attorney+Hartsoe" alt="A confident, smiling portrait of Attorney Hartsoe, conveying trust and competence." class="hero-image">
+                <div class="hero-content">
+                    <h2>When Your World Is Shaken, We Bring the Ground Back Beneath You.</h2>
+                    <p>In the heart of Blount County, we stand as a beacon of unwavering advocacy. Hartsoe Law Firm isn't just a practice; it's a legacy of commitment, a promise to those who call these mountains home. Here, your story is not just heard—it's woven into the very fabric of justice.</p>
+                    <a href="#sacred-contact" class="button" aria-label="Request a Free Consultation for your legal needs">Request a Free Consultation</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Factuality Section: The Anointed & Proved -->
+        <section id="our-truth" class="section badges-section">
+            <div class="container">
+                <h2>Our Oath, Vetted by the Sacred Guardians</h2>
+                <p>Truth in the legal landscape is forged through relentless dedication and peer recognition. Our authority is not claimed; it is bestowed, witnessed, and held firm by the very institutions that govern the path of justice.</p>
+                <div class="badges-grid" role="group" aria-label="Professional Accreditations and Recognitions">
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x100/1A4D2E/DAA520?text=Justia+10.0" alt="Justia 10.0 Rating Badge, indicating highest recognition." tabindex="0">
+                    </div>
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x100/1A4D2E/DAA520?text=AV+Preeminent" alt="Martindale-Hubbell AV Preeminent Peer Review Rating Badge." tabindex="0">
+                    </div>
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x100/1A4D2E/DAA520?text=Top+100+Trial+Lawyers" alt="National Trial Lawyers Top 100 Trial Lawyers Seal." tabindex="0">
+                    </div>
+                    <div class="badge-item">
+                        <img src="https://via.placeholder.com/150x100/1A4D2E/DAA520?text=Bar+Association" alt="Tennessee Bar Association Membership Logo." tabindex="0">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specificity Section: The Grain of Actual Reality -->
+        <section class="section">
+            <div class="container">
+                <h2>The Land We Serve, The Story We Embody</h2>
+                <p>Hartsoe Law Firm is not abstract; it is born of this soil, these communities, and the unique spirit of East Tennessee. Our roots run deep, shaping every fiber of our advocacy.</p>
+                <div class="firm-story-grid">
+                    <div class="story-block">
+                        <h3>Our Blount County Home</h3>
+                        <p>Our office is not merely an address; it is a landmark, a visible anchor in the daily rhythm of our community. Conveniently located <strong style="color:var(--color-goldenrod);">across from the Target in Maryville</strong>, we ensure that seeking justice is never an arduous journey. This is where your neighbors find solace, where local businesses find protection, and where the law becomes a tool for the people, not against them.</p>
+                        <iframe class="landmark-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3198.804961556858!2d-83.97495818468752!3d35.7533869801833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x885c306d5c36f235%3A0xe5a3c2a6d5c316d!2sTarget!5e0!3m2!1sen!2sus!4v1678901234567!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Map showing Hartsoe Law Firm's location across from Target in Maryville, TN."></iframe>
+                    </div>
+                    <div class="story-block">
+                        <h3>From the Farmhouse to the Courtroom</h3>
+                        <p>The spirit of our firm flows from the honest ground, from the very farmhouse where its foundations were first conceived. This isn't a corporate machine; it's a place where the values of hard work, integrity, and community are paramount. We understand the true grit of East Tennessee, because we are of it. It is <strong style="color:var(--color-goldenrod);">Mark Hartsoe's commitment</strong>, brought to life for every client, every family, every legacy.</p>
+                        <p>We are frequently referred by other attorneys who recognize our unique blend of local insight and legal prowess. Our community service initiatives are not just programs; they are expressions of our deepest belief in giving back to the place that has given us so much. This is how sacred institutions survive: by embodying their proof as ritualized form.</p>
+                        <p><a href="#contact" aria-label="Learn more about our firm's unique story and community involvement">Discover Our Full Legacy</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Areas: What We Manifest / Distribute Being -->
+        <section id="what-we-manifest" class="section section-dark">
+            <div class="container">
+                <h2>Domains Where Justice Is Manifested</h2>
+                <p>Each area of law we practice is a distinct domain where we sculpt truth and manifest order, guiding you through the complexities of your world with precision and compassion.</p>
+                <div class="practice-areas-grid">
+                    <div class="practice-card">
+                        <h4>Personal Injury</h4>
+                        <p>When the unforeseen shatters your peace, we restore your ground. From auto accidents to wrongful death, we are the architects of your recovery, ensuring your losses are seen, heard, and accounted for.</p>
+                    </div>
+                    <div class="practice-card">
+                        <h4>Divorce & Family Law</h4>
+                        <p>Navigating the dissolution of bonds requires the utmost sensitivity and unwavering resolve. We are the guides through this profound transition, safeguarding futures and honoring the fragile threads of family.</p>
+                    </div>
+                    <div class="practice-card">
+                        <h4>Criminal Defense</h4>
+                        <p>Facing accusation, your freedom, your very identity, is at stake. We stand as your shield, your voice, and your strategic mind, defending your rights with an unyielding commitment to due process.</p>
+                    </div>
+                    <div class="practice-card">
+                        <h4>Estate Planning & Probate</h4>
+                        <p>The legacy of a life, the future of a family, are sacred trusts. We provide the foresight and meticulous structure to ensure your wishes are etched into reality, protecting what matters most.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Aside: The Whisper Beside the Altar -->
+    <aside id="sacred-contact">
+        <div class="container">
+            <h2>The Sacred Contact: When to Reach Out</h2>
+            <p>The moment of crisis calls for immediate action, a swift and deliberate connection. When the need arises, our doors are open, our counsel ready. Let us be the first light in your time of shadows.</p>
+            <p class="phone-number" aria-label="Phone number for Hartsoe Law Firm: 865-555-1234">865.555.1234</p>
+            <a href="mailto:info@hartsoelaw.com" class="button">Email Our Firm</a>
+            <p style="margin-top:2rem;">Your initial consultation is free. This is the first step in a ritual of restoration.</p>
+        </div>
+    </aside>
+
+    <!-- Footer: The Eschaton -->
+    <footer>
+        <div class="container">
+            <p>© <span id="current-year"></span> Hartsoe Law Firm. All Rights Reserved. Manifested from the Heart of Blount County.</p>
+            <p>
+                <a href="#" aria-label="Link to Privacy Policy">Privacy Policy</a> |
+                <a href="#" aria-label="Link to Disclaimer">Disclaimer</a>
+            </p>
+            <p>The information contained herein is for symbolic and general informational purposes only and does not constitute legal advice.</p>
+        </div>
+    </footer>
+
+    <!-- Script: A subtle invocation at body's end -->
+    <script>
+        // Set the current year for the copyright notice, a timeless truth
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Simple smooth scroll for navigation, a gentle ritual passage
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

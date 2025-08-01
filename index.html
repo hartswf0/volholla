@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOLHOLLA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Teko:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-url: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"%3E%3Cg fill-rule="evenodd"%3E%3Cg fill="%232e2e2e" fill-opacity="0.4"%3E%3Cpath d="M0 38.59l2.83-2.83 1.41 1.41L1.41 40H0v-1.41zM0 1.4l2.83 2.83 1.41-1.41L1.41 0H0v1.41zM38.59 40l-2.83-2.83 1.41-1.41L40 38.59V40h-1.41zM40 1.41l-2.83 2.83-1.41-1.41L38.59 0H40v1.41zM20 18.6l2.83-2.83 1.41 1.41L21.41 20l2.83 2.83-1.41 1.41L20 21.41l-2.83 2.83-1.41-1.41L18.59 20l-2.83-2.83 1.41-1.41L20 18.59z"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');
+            --bg-color: #1a1a1a;
+            --text-color: #e0e0e0;
+            --accent-orange: #D54A0D;
+            --myth-color: #8A2BE2; /* Cosmic Purple */
+            --base-color: #A0522D; /* Earthy Brown */
+            --tech-grey: #888888;
+            --glow-color: rgba(230, 230, 230, 0.8);
+            --card-bg: rgba(26, 26, 26, 0.65);
+            --card-border: rgba(255, 255, 255, 0.15);
+            --card-hover-border: rgba(213, 74, 13, 0.7);
+            --font-heading: 'Teko', sans-serif;
+            --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --font-dotmatrix: 'VT323', monospace;
+        }
+        body {
+            background-color: var(--bg-color);
+            background-image: var(--bg-url);
+            color: var(--text-color);
+            font-family: var(--font-body);
+            margin: 0;
+            padding: 3rem;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .header h1 {
+            font-family: var(--font-heading);
+            font-weight: 400;
+            font-size: clamp(4rem, 10vw, 6rem);
+            color: var(--glow-color);
+            text-shadow: 0 0 15px rgba(230, 230, 230, 0.3);
+            margin: 0;
+            letter-spacing: 0.1em;
+        }
+        .header p {
+            font-family: var(--font-dotmatrix);
+            font-size: 1.5rem;
+            color: var(--tech-grey);
+            margin: 0.5rem 0 0 0;
+            letter-spacing: 0.05em;
+        }
+        h2 {
+            font-family: var(--font-heading);
+            font-weight: 300;
+            font-size: 2.5rem;
+            border-bottom: 1px solid var(--card-border);
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+            color: var(--glow-color);
+            letter-spacing: 0.05em;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-color);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: var(--card-hover-border);
+            box-shadow: 0 0 20px rgba(213, 74, 13, 0.2);
+        }
+        .iframe-container {
+            width: 100%;
+            height: 200px; /* Fixed height for the preview area */
+            overflow: hidden;
+            border-bottom: 1px solid var(--card-border);
+            position: relative;
+        }
+        .iframe-container iframe {
+            width: 1024px; /* Set a base width for scaling */
+            height: 768px; /* Set a base height for scaling */
+            transform-origin: 0 0;
+            transform: scale(calc(var(--card-width) / 1024px));
+            border: none;
+            pointer-events: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        .card-info {
+            padding: 1rem 1.25rem;
+        }
+        .card-title {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 400;
+            margin: 0.5rem 0 0 0;
+            color: var(--glow-color);
+        }
+        .card-label {
+            font-family: var(--font-dotmatrix);
+            color: #fff;
+            padding: 0.25rem 0.6rem;
+            border-radius: 3px;
+            font-size: 1.1rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+        }
+        .label-myth { background-color: var(--myth-color); }
+        .label-base { background-color: var(--base-color); }
+        .label-core { background-color: var(--accent-orange); }
+        .label-pre-core, .label-interactive { background-color: var(--tech-grey); }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>VOLHOLLA</h1>
+        <p>A Hall for Digital Constructs</p>
+    </header>
+
+    <h2>Constructors</h2>
+    <div class="gallery">
+        <a href="CONSTRUCTORS/CONWAY/conwayweye-00.html" class="card">
+            <div class="iframe-container"><iframe src="CONSTRUCTORS/CONWAY/conwayweye-00.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-myth">MYTH</span><p class="card-title">CONWAY</p></div>
+        </a>
+        <a href="CONSTRUCTORS/CONWAY/conwayut-00.html" class="card">
+            <div class="iframe-container"><iframe src="CONSTRUCTORS/CONWAY/conwayut-00.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-base">BASE</span><p class="card-title">CONWAY</p></div>
+        </a>
+        <a href="CONSTRUCTORS/ENACTOR/enactor-00.html" class="card">
+            <div class="iframe-container"><iframe src="CONSTRUCTORS/ENACTOR/enactor-00.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-base">BASE</span><p class="card-title">ENACTOR</p></div>
+        </a>
+        <a href="CONSTRUCTORS/ENACTOR/enactort-bc01.html" class="card">
+            <div class="iframe-container"><iframe src="CONSTRUCTORS/ENACTOR/enactort-bc01.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-myth">MYTH</span><p class="card-title">ENACTOR</p></div>
+        </a>
+        <a href="CONSTRUCTORS/ONTO HERM/onto-hermit-00.html" class="card">
+            <div class="iframe-container"><iframe src="CONSTRUCTORS/ONTO HERM/onto-hermit-00.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-base">BASE</span><p class="card-title">ONTO HERM</p></div>
+        </a>
+        <a href="CONSTRUCTORS/ONTO HERM/onto-hermitwego-00.html" class="card">
+            <div class="iframe-container"><iframe src="CONSTRUCTORS/ONTO HERM/onto-hermitwego-00.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-myth">MYTH</span><p class="card-title">ONTO HERM</p></div>
+        </a>
+        <a href="CONSTRUCTORS/CODE THE WORLD/ctwhy-00.html" class="card">
+            <div class="iframe-container"><iframe src="CONSTRUCTORS/CODE THE WORLD/ctwhy-00.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-base">BASE</span><p class="card-title">CODE THE WORLD</p></div>
+        </a>
+    </div>
+
+    <h2>Cultural Systems</h2>
+    <div class="gallery">
+        <a href="CULTURAL SYSTEMS/cs-02.html" class="card">
+            <div class="iframe-container"><iframe src="CULTURAL SYSTEMS/cs-02.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-core">CORE</span><p class="card-title">CULTURAL SYSTEMS</p></div>
+        </a>
+        <a href="CULTURAL SYSTEMS/cs-01.html" class="card">
+            <div class="iframe-container"><iframe src="CULTURAL SYSTEMS/cs-01.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-pre-core">PRE-CORE</span><p class="card-title">CULTURAL SYSTEMS</p></div>
+        </a>
+    </div>
+
+    <h2>3D Landscapes</h2>
+    <div class="gallery">
+        <a href="mountains-00.html" class="card">
+            <div class="iframe-container"><iframe src="mountains-00.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-interactive">INTERACTIVE</span><p class="card-title">Mountain Scene</p></div>
+        </a>
+        <a href="mountain-range-01.html" class="card">
+            <div class="iframe-container"><iframe src="mountain-range-01.html"></iframe></div>
+            <div class="card-info"><span class="card-label label-interactive">INTERACTIVE</span><p class="card-title">Mountain Range</p></div>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const galleries = document.querySelectorAll('.gallery');
+            const setCardWidthProperty = () => {
+                galleries.forEach(gallery => {
+                    const cards = gallery.querySelectorAll('.card');
+                    cards.forEach(card => {
+                        const cardWidth = card.clientWidth;
+                        card.style.setProperty('--card-width', cardWidth);
+                    });
+                });
+            };
+
+            // Set on initial load
+            setCardWidthProperty();
+
+            // Adjust on window resize
+            window.addEventListener('resize', setCardWidthProperty);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hartsoe Law Firm: Your Hometown Advocate in East Tennessee</title>
+    <style>
+        /* General Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+            scroll-behavior: smooth;
+        }
+
+        /* Color Palette & Typography */
+        :root {
+            --color-gold: #DAA520; /* Primary accent */
+            --color-deep-green: #2F4F4F; /* Secondary accent / Dark Slate Gray */
+            --color-professional-blue: #4682B4; /* Trust/Confidence */
+            --color-light-bg: #fdfdfd;
+            --color-dark-text: #222;
+            --font-serif: Georgia, serif;
+            --font-sans-serif: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-serif);
+            color: var(--color-deep-green);
+            margin-bottom: 0.5em;
+        }
+
+        h1 { font-size: 2.8em; }
+        h2 { font-size: 2.2em; }
+        h3 { font-size: 1.8em; }
+
+        p {
+            font-family: var(--font-sans-serif);
+            margin-bottom: 1em;
+            color: var(--color-dark-text);
+        }
+
+        a {
+            color: var(--color-professional-blue);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Layout & Structure */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            padding: 60px 0;
+            margin-bottom: 20px;
+            background-color: var(--color-light-bg);
+            border-bottom: 1px solid #eee;
+            position: relative; /* For animations */
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .two-column-layout {
+            display: flex;
+            flex-wrap: wrap; /* Allows wrapping on smaller screens */
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .two-column-layout > div {
+            flex: 1;
+            min-width: 300px; /* Ensures columns don't get too narrow */
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: var(--color-gold);
+            color: white;
+            font-family: var(--font-serif);
+            font-weight: bold;
+            text-transform: uppercase;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background-color: #DAA520; /* Slightly darker gold */
+            transform: translateY(-2px);
+        }
+
+        .btn-green {
+            background-color: var(--color-deep-green);
+        }
+
+        .btn-green:hover {
+            background-color: #263e3e;
+        }
+
+        /* Specific Section Styles */
+
+        /* 1. System of Symbols & 2. Moods/Motivations (Hero Section) */
+        .hero {
+            background: linear-gradient(to right top, #87CEEB, #FFFACD); /* Sunrise gradient */
+            color: var(--color-dark-text);
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden; /* For mountain effect */
+            animation: fadeIn 1.5s ease-out;
+            opacity: 1; /* Override initial section opacity */
+            transform: translateY(0); /* Override initial section transform */
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px; /* Simulating mountains */
+            background: linear-gradient(to top, var(--color-deep-green) 0%, rgba(47,79,79, 0) 100%),
+                        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20"><path fill="%232F4F4F" d="M0 20 L20 0 L40 20 L60 0 L80 20 L100 0 V20 Z"/></svg>') repeat-x bottom center;
+            background-size: auto 100px;
+            opacity: 0.8;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .logo-wordmark {
+            font-family: var(--font-serif);
+            font-size: 3.5em;
+            font-weight: bold;
+            color: var(--color-deep-green);
+            margin-bottom: 10px;
+            position: relative;
+            display: inline-block;
+        }
+        .logo-wordmark::after {
+            content: "Law Firm";
+            display: block;
+            font-size: 0.5em;
+            letter-spacing: 0.1em;
+            color: var(--color-gold);
+            text-transform: uppercase;
+            margin-top: -10px;
+        }
+
+        .attorney-portrait {
+            width: 180px;
+            height: 180px;
+            background-color: var(--color-professional-blue); /* Placeholder for image */
+            border-radius: 50%;
+            margin: 30px auto 20px;
+            border: 5px solid var(--color-gold);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-serif);
+            font-size: 1.2em;
+            color: white;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+        .attorney-portrait::before {
+            content: "Smiling, Confident Attorney"; /* Text to simulate image */
+            text-align: center;
+            padding: 10px;
+        }
+
+        .hero h2 {
+            font-size: 2em;
+            color: var(--color-dark-text);
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .phone-highlight {
+            font-size: 2em;
+            font-weight: bold;
+            color: var(--color-deep-green);
+            margin-top: 30px;
+            display: block;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Top Navigation Bar */
+        .top-nav {
+            background-color: var(--color-deep-green);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .top-nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .top-nav ul li a {
+            color: white;
+            font-family: var(--font-sans-serif);
+            font-weight: bold;
+            padding: 5px 0;
+            position: relative;
+        }
+
+        .top-nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0%;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--color-gold);
+            transition: width 0.3s ease-in-out;
+        }
+
+        .top-nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* 3. Conceptions of Order (Badges & Services) */
+        .credentials-section .icon-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            margin-bottom: 60px;
+        }
+
+        .credential-badge {
+            width: 120px;
+            height: 120px;
+            background-color: var(--color-professional-blue);
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            font-size: 0.9em;
+            padding: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .credential-badge:hover {
+            transform: translateY(-5px);
+            background-color: #3e74a8;
+        }
+        .credential-badge.gold-accent {
+            background-color: var(--color-gold);
+        }
+        .credential-badge.green-accent {
+            background-color: var(--color-deep-green);
+        }
+
+        .credential-badge span {
+            display: block;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+
+        .services-section .service-item {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        .services-section .service-item:hover {
+            transform: translateY(-5px);
+        }
+
+        /* 4. Aura of Factuality (Testimonials/Expertise) */
+        .factuality-section {
+            background-color: #f9f9f9;
+        }
+        .client-testimonial {
+            background-color: white;
+            border-left: 5px solid var(--color-gold);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            font-style: italic;
+            position: relative;
+        }
+        .client-testimonial blockquote {
+            margin: 0;
+            padding: 0;
+        }
+        .client-testimonial cite {
+            display: block;
+            text-align: right;
+            margin-top: 15px;
+            font-style: normal;
+            font-weight: bold;
+            color: var(--color-deep-green);
+        }
+        .client-testimonial cite::before {
+            content: '— ';
+        }
+
+        .track-record-proof {
+            text-align: center;
+            font-weight: bold;
+            color: var(--color-deep-green);
+            font-size: 1.5em;
+            margin-top: 40px;
+        }
+        .track-record-proof span {
+            color: var(--color-gold);
+        }
+
+
+        /* 5. Uniquely Realistic (Local Identity) */
+        .local-identity-section {
+            background-color: var(--color-light-bg);
+        }
+
+        .local-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .local-detail {
+            flex: 1;
+            min-width: 280px;
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .landmark-callout {
+            font-weight: bold;
+            color: var(--color-deep-green);
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        .farmhouse-origin {
+            height: 150px;
+            background-color: #D2B48C; /* Tan for rustic feel */
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+            font-family: var(--font-serif);
+            color: white;
+            font-size: 1.1em;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" fill="%23D2B48C"/><path d="M50 10 L20 40 L20 90 L80 90 L80 40 Z M35 60 V75 H45 V60 Z M55 60 V75 H65 V60 Z" fill="%238B4513"/></svg>'); /* Simple farmhouse icon */
+            background-size: 50% auto;
+            background-repeat: no-repeat;
+            background-position: center 30%;
+        }
+        .farmhouse-origin span {
+            margin-top: 80px; /* Adjust to place text below implied image */
+        }
+
+        .community-highlights ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-top: 15px;
+        }
+        .community-highlights ul li {
+            background-color: #f0f8f0; /* Light green */
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            border-left: 3px solid var(--color-deep-green);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--color-deep-green);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9em;
+            margin-top: 40px;
+        }
+        footer p {
+            color: white;
+            margin-bottom: 5px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2em; }
+            h2 { font-size: 1.8em; }
+            .hero { padding: 80px 0; }
+            .hero-content { padding: 0 20px; }
+            .attorney-portrait { width: 150px; height: 150px; }
+            .phone-highlight { font-size: 1.6em; }
+
+            .top-nav .container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .top-nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .two-column-layout {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .credential-badge {
+                width: 100px;
+                height: 100px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 1.8em; }
+            h2 { font-size: 1.5em; }
+            .hero { padding: 60px 0; }
+            .logo-wordmark { font-size: 2.5em; }
+            .logo-wordmark::after { font-size: 0.4em; }
+            .attorney-portrait { width: 120px; height: 120px; }
+            .phone-highlight { font-size: 1.4em; }
+
+            .btn {
+                padding: 12px 20px;
+                font-size: 0.9em;
+            }
+
+            .credential-badge {
+                width: 80px;
+                height: 80px;
+                font-size: 0.7em;
+            }
+
+            .local-detail {
+                min-width: unset; /* Allow it to shrink more */
+                flex-basis: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation Bar (Orients & Guides) -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="logo-wordmark-small" style="font-family: var(--font-serif); font-weight: bold; color: white; font-size: 1.5em;">Hartsoe <span style="color: var(--color-gold); font-size: 0.6em; display: block; margin-top: -5px;">Law Firm</span></div>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#practice-areas">Practice Areas</a></li>
+                <li><a href="#credentials">Our Credentials</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 1. System of Symbols & 2. Moods / Motivations (Hero Section) -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="logo-wordmark">Hartsoe</h1>
+            <h2>Firm rooted in East Tennessee, trust hometown advocate.</h2>
+            <div class="attorney-portrait" role="img" aria-label="Portrait of Mark Hartsoe, smiling and confident attorney."></div>
+            <p>In safe hands after trauma. We're here to guide you, every step of the way, with integrity and local understanding. <br>Relax enough to pick up the phone.</p>
+            <a href="#contact" class="btn">Request a Free Consultation</a>
+            <a href="tel:+18651234567" class="phone-highlight">(865) 123-4567</a>
+        </div>
+    </section>
+
+    <!-- 3. Conceptions of Order - Badges & Expertise (Aura of Factuality overlap) -->
+    <section class="credentials-section" id="credentials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Peer-Reviewed Excellence Is Real.</h2>
+                <p>Choose a proven winner. Our accolades reflect our unwavering commitment to justice.</p>
+            </div>
+            <div class="icon-row">
+                <div class="credential-badge gold-accent">
+                    <span>Justia</span>
+                    <strong>10.0 Rating</strong>
+                </div>
+                <div class="credential-badge">
+                    <span>Martindale-Hubbell</span>
+                    <strong>AV Preeminent</strong>
+                </div>
+                <div class="credential-badge green-accent">
+                    <span>ATLA</span>
+                    <strong>Top 100 Trial Lawyers</strong>
+                </div>
+                <div class="credential-badge">
+                    <span>Board Membership</span>
+                    <strong>Local Bar Assn.</strong>
+                </div>
+                <div class="credential-badge gold-accent">
+                    <span>Years of Service</span>
+                    <strong>33+ Experience</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Conceptions of Order - Services & Information Flow -->
+    <section class="services-section" id="practice-areas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Information Flows Logically. Your Legal Journey, Clearly Defined.</h2>
+                <p>Wrongful conduct must be remedied through law. We guide you through the process.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="services-list">
+                    <h3>Practice Areas</h3>
+                    <div class="service-item">
+                        <h4>Personal Injury Law</h4>
+                        <p>Compassionate representation for accident victims, ensuring you get the compensation you deserve.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Motorcycle Accidents</h4>
+                        <p>The go-to guy for motorcycle cases in East Tennessee. Understanding the unique challenges riders face.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Workers' Compensation</h4>
+                        <p>Protecting the rights of injured workers, navigating complex claims.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Social Security Disability</h4>
+                        <p>Assisting individuals in securing the benefits they need for a stable future.</p>
+                    </div>
+                </div>
+                <div class="action-block">
+                    <h3>Ready for Action?</h3>
+                    <p>Understanding your options is the first step. Legal knowledge can and should be publicly disseminated.</p>
+                    <div class="service-item">
+                        <h4>What to Expect in Your Consultation:</h4>
+                        <ol>
+                            <li>Listen to your story.</li>
+                            <li>Analyze your legal situation.</li>
+                            <li>Explain your rights and options.</li>
+                            <li>Outline potential next steps.</li>
+                            <li>Answer all your questions.</li>
+                        </ol>
+                    </div>
+                    <p>Don't hesitate, compel immediate action for your peace of mind.</p>
+                    <a href="#contact" class="btn btn-green">Get Your Free Case Review Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Aura of Factuality (Testimonials) -->
+    <section class="factuality-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Track Record Proves Competence.</h2>
+                <p>Hear directly from our clients about their experience and the results we delivered.</p>
+            </div>
+            <div class="two-column-layout">
+                <div class="client-testimonial">
+                    <blockquote>
+                        "After my accident, I felt lost. Hartsoe Law Firm handled everything with such care and professionalism. They got me a settlement that truly changed my life. I was in safe hands after trauma."
+                    </blockquote>
+                    <cite>— Sarah L., Knoxville, TN</cite>
+                </div>
+                <div class="client-testimonial">
+                    <blockquote>
+                        "Mark is truly the 'go-to guy' for motorcycle cases. He understood the nuances of my situation and fought tirelessly for my rights. Highly recommend!"
+                    </blockquote>
+                    <cite>— David R., Blount County</cite>
+                </div>
+            </div>
+            <p class="track-record-proof">Our commitment to clients is <span>real and measurable.</span></p>
+        </div>
+    </section>
+
+    <!-- 5. Uniquely Realistic (Local Immersion & Community) -->
+    <section class="local-identity-section" id="community">
+        <div class="container">
+            <div class="section-header">
+                <h2>A True Neighborhood Law Office. Visit With Ease.</h2>
+                <p>Deep local roots, committed to East Tennessee and our community.</p>
+            </div>
+            <div class="local-info">
+                <div class="local-detail">
+                    <h3>Our Location</h3>
+                    <p>123 Hometown Lane, Suite 101<br>Maryville, TN 37801</p>
+                    <p class="landmark-callout">Right across from TARGET! Easy to find.</p>
+                    <a href="https://maps.google.com/?q=Hartsoe+Law+Firm" target="_blank" class="btn btn-green" style="margin-top: 15px;">Get Directions</a>
+                </div>
+                <div class="local-detail">
+                    <h3>Our Roots</h3>
+                    <div class="farmhouse-origin">
+                        <span>Celebrating Our Family's Farmhouse Origin</span>
+                    </div>
+                    <p>Our firm's values are deeply tied to the hardworking spirit of East Tennessee, stemming from generations of local presence.</p>
+                    <p><small>Explore our history and personal backstory (details on file for in-person visits).</small></p>
+                </div>
+                <div class="local-detail community-highlights">
+                    <h3>Giving Back to Blount County</h3>
+                    <ul>
+                        <li><p><strong>Annual Food Drives:</strong> Mark's personal participation ensures hundreds of families are fed.</p></li>
+                        <li><p><strong>Youth Sports Sponsorship:</strong> Supporting local teams and healthy development.</p></li>
+                        <li><p><strong>Community Legal Workshops:</strong> Disseminating knowledge to empower our neighbors, even during pandemic chaos scenarios.</p></li>
+                        <li><p><strong>Local Park Clean-ups:</strong> Keeping Blount County beautiful (Mark gardening and leading).</p></li>
+                    </ul>
+                    <p>Our philanthropy record is <span>real and measurable.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background-color: var(--color-professional-blue); color: white;">
+        <div class="container" style="text-align: center;">
+            <h2 style="color: white;">Contact Us Today for a Free Consultation</h2>
+            <p style="color: white;">We're here to help you navigate through your legal challenges with confidence and empathy.</p>
+            <a href="tel:+18651234567" class="phone-highlight" style="color: white; animation: none;">(865) 123-4567</a>
+            <p style="color: white; margin-top: 20px;">Or fill out the form below:</p>
+            <form style="max-width: 600px; margin: 0 auto; background-color: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
+                <input type="text" placeholder="Your Name" style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <input type="email" placeholder="Your Email" style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <input type="tel" placeholder="Your Phone Number" style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <textarea placeholder="Tell us about your case" rows="5" style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 5px; resize: vertical;"></textarea>
+                <button type="submit" class="btn">Submit Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 Hartsoe Law Firm. All Rights Reserved. Your Hometown Advocate.</p>
+            <p>Firmly rooted in East Tennessee.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Subtle Animations (JS/CSS): Gentle transitions for sections on scroll
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll('section');
+
+            const observerOptions = {
+                root: null, // relative to the viewport
+                rootMargin: '0px',
+                threshold: 0.1 // 10% of the section must be visible
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target); // Stop observing once visible
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => {
+                if (!section.classList.contains('hero')) { // Hero section is always visible
+                    observer.observe(section);
+                }
+            });
+
+            // Smooth scroll for internal links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

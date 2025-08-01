@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Saga of Volholla: Hartsoe Law Firm – Champions of East Tennessee</title>
+    <!--
+    *   The Ancient Scrolls speak of the font choices: Playfair Display for the whispers of ancient wisdom, Inter for the clear, true voice of kin.
+    -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /*
+        *   The War-Painter's Palette & Forge-Tools.
+        *   CSS as the weave of destiny, conductor of the warrior's spirit, and sacred geometry.
+        */
+
+        :root {
+            /* Hues of Valor and Earth: Gold for divine power, Deep Green for rooted strength. */
+            --gold: #B8860B; /* Dark Goldenrod - The gleam of victory, the sacred seal */
+            --deep-green: #2F4F4F; /* Dark Slate Gray - The enduring mountains, the warrior's resolve */
+            --light-cream: #FDF9F3; /* The calm of the sheltered valley, breath for ancient lore */
+            --subtle-blue-gradient-start: #E0EBF5; /* The serene sky before triumph, confidence */
+            --subtle-blue-gradient-end: #C6DDEB; /* The gentle dawn, empathy and clarity */
+            --warm-tone-start: #FFF5E1; /* The warmth of the communal hearth, reassurance */
+            --warm-tone-end: #FFEBCD; /* The soft glow of kinship, generosity */
+            --text-dark: #333; /* The clear script of ancient texts */
+            --text-light: #FDF9F3; /* The illuminated runes on dark stone */
+            --border-color: rgba(0, 0, 0, 0.1); /* The subtle demarcation of sacred spaces */
+
+            /* Voices of the Oracle: Serif for timeless sagas, Sans-serif for immediate truths. */
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+
+            /* Spacing for Sacred Geometry */
+            --spacing-unit: 1.5rem;
+            --section-padding: 4rem 0;
+        }
+
+        /* Basic Reset & The Cosmic Canvas */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--light-cream);
+            overflow-x: hidden; /* To prevent wandering beyond the realm's edge */
+        }
+
+        /* Typography: The Liturgical Steps of Truth */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-display);
+            color: var(--deep-green);
+            margin-bottom: 0.8em;
+            text-align: center;
+        }
+
+        h1 { font-size: 3.2em; color: var(--gold); margin-top: 0.5em; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); }
+        h2 { font-size: 2.5em; }
+        h3 { font-size: 2em; }
+        h4 { font-size: 1.5em; }
+        p { margin-bottom: 1em; }
+        a {
+            color: var(--gold);
+            text-decoration: none;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+        }
+        a:hover {
+            color: var(--deep-green);
+            border-bottom: 1px solid var(--deep-green);
+        }
+
+        /* The Ritual Enclosure for Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--spacing-unit) 2rem;
+        }
+
+        /*
+        *   ① THE SYSTEM OF SYMBOLS: HERALDIC DEVICES & ANCIENT MAPS
+        */
+
+        header {
+            background-color: var(--deep-green);
+            color: var(--text-light);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            padding-left: 2rem;
+        }
+        .logo img {
+            height: 50px; /* The Sigil of the Shielded Mountain */
+            margin-right: 10px;
+            filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5)); /* Aura of sacred emblem */
+        }
+        .logo span {
+            font-family: var(--font-display);
+            font-size: 1.8em;
+            color: var(--text-light);
+            font-weight: 700;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            padding-right: 2rem;
+        }
+        nav ul li {
+            margin-left: 2em;
+        }
+        nav ul li a {
+            color: var(--text-light);
+            font-weight: 400;
+            position: relative;
+            padding-bottom: 5px;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        nav ul li a::after { /* Paths to Wisdom: marked by gold */
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            display: block;
+            margin-top: 5px;
+            right: 0;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+        nav ul li a:hover::after {
+            width: 100%;
+            left: 0;
+            background: var(--gold);
+        }
+        nav ul li a:hover {
+            color: var(--gold);
+            transform: translateY(-2px);
+        }
+
+        /* CTAs: The Summoning Stone, glowing with consequence */
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--gold), #FFD700); /* Gold shimmer for destiny's call */
+            color: var(--deep-green);
+            padding: 0.9em 1.8em;
+            border-radius: 5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+            box-shadow: 0 0 10px rgba(184, 134, 11, 0.4); /* Gentle initial glow */
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-body);
+            margin: var(--spacing-unit) 0.5rem;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 0 20px rgba(184, 134, 11, 0.8), 0 5px 15px rgba(0,0,0,0.2); /* Enhanced glow, lifted */
+            filter: brightness(1.1);
+        }
+
+        /*
+        *   ② MOODS & AFFECTIVE AURA: The Stirring of the Warrior’s Spirit
+        */
+
+        section {
+            padding: var(--section-padding);
+            border-bottom: 1px solid var(--border-color);
+            position: relative;
+            opacity: 0; /* For the gentle fade-in of truth */
+            transform: translateY(30px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+            will-change: opacity, transform;
+        }
+        section.fade-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        /* Hero Section: The Prophecy Unveiled */
+        #hero-enactment {
+            background: linear-gradient(to bottom right, var(--subtle-blue-gradient-start), var(--subtle-blue-gradient-end)); /* The Warrior's Calm */
+            padding: 6rem 2rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 70vh;
+            position: relative;
+            overflow: hidden;
+        }
+        #hero-enactment::before { /* The Dawn over the Peaks */
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://via.placeholder.com/1500x800/87CEEB/E6E6FA?text=East+Tennessee+Skyline') no-repeat center center/cover;
+            opacity: 0.3;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-portrait { /* The Visage of the First Champion */
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--gold);
+            box-shadow: 0 0 15px rgba(184, 134, 11, 0.5);
+            margin-bottom: var(--spacing-unit);
+        }
+
+        .hero-title {
+            color: var(--gold);
+            font-size: 3.5em;
+            margin-bottom: 0.5em;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .hero-tagline {
+            font-size: 1.6em;
+            color: var(--deep-green);
+            margin-bottom: 2em;
+            font-family: var(--font-body);
+            font-weight: 300;
+        }
+
+        .phone-highlight { /* The Urgent Call of the Horn */
+            font-size: 2.5em;
+            color: var(--deep-green);
+            font-weight: 700;
+            margin-top: var(--spacing-unit);
+            letter-spacing: 0.03em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .phone-highlight:hover { /* Urgency through subtle active animation */
+            color: var(--gold);
+            transform: scale(1.02);
+        }
+
+        /* Spaces of Contemplation */
+        .local-detail { /* Anchoring the myth in sacred place-names */
+            font-family: var(--font-display);
+            font-size: 1.1em;
+            color: var(--deep-green);
+            margin-top: 1em;
+            text-align: center;
+        }
+
+        /*
+        *   ③ COSMOLOGIES OF ORDER: The Cosmic Decree of Balance
+        */
+        .grid-layout { /* The Balanced Tablets of Lore */
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+        @media (min-width: 768px) {
+            .grid-layout {
+                grid-template-columns: 1fr 1.5fr;
+            }
+            .grid-layout.reverse-columns {
+                grid-template-columns: 1.5fr 1fr;
+            }
+            .grid-layout > *:first-child {
+                text-align: right;
+                padding-right: 2rem;
+            }
+            .grid-layout > *:last-child {
+                text-align: left;
+                padding-left: 2rem;
+            }
+        }
+
+        .icon-row { /* The Glyphs of Honor */
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--spacing-unit);
+            margin-top: 2rem;
+            padding: 1.5rem 0;
+            background-color: var(--warm-tone-start);
+            border-radius: 8px;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+        .icon-row img {
+            height: 80px;
+            filter: drop-shadow(2px 2px 5px rgba(0,0,0,0.1));
+            transition: transform 0.3s ease;
+        }
+        .icon-row img:hover {
+            transform: scale(1.08);
+        }
+
+        /* Ritual Pathways: The Champion's Guiding Hand */
+        .process-steps {
+            list-style: none;
+            padding: 0;
+            margin-top: 1.5rem;
+        }
+        .process-steps li {
+            background-color: var(--light-cream);
+            border-left: 4px solid var(--deep-green);
+            padding: 1em 1.5em;
+            margin-bottom: 1em;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .process-steps li:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .process-steps li strong {
+            color: var(--gold);
+        }
+
+        /*
+        *   ④ AURA OF FACTUALITY: SCROLLS OF PROPHECY & ECHOES OF LEGEND
+        */
+        .metric { /* Cycles of Battle */
+            font-family: var(--font-display);
+            font-size: 2.8em;
+            color: var(--gold);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.1em;
+            text-align: center;
+        }
+        .metric-label {
+            font-size: 1.1em;
+            color: var(--deep-green);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: block;
+            text-align: center;
+        }
+
+        .testimonial-block { /* Sagas of the Delivered */
+            background-color: var(--warm-tone-end);
+            padding: 2.5rem;
+            border-left: 5px solid var(--gold); /* Ritual mark of authenticity */
+            margin: 2.5rem auto;
+            max-width: 800px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            position: relative;
+            font-style: italic;
+            color: var(--text-dark);
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+        .testimonial-block.fade-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .testimonial-block blockquote { /* Voices of the Freed */
+            font-size: 1.3em;
+            margin-bottom: 1em;
+            line-height: 1.8;
+            quotes: "“" "”" "‘" "’";
+        }
+        .testimonial-block blockquote::before {
+            content: open-quote;
+            font-size: 3em;
+            line-height: 0.1em;
+            margin-right: 0.25em;
+            vertical-align: -0.4em;
+            color: var(--gold);
+        }
+        .testimonial-block cite {
+            display: block;
+            text-align: right;
+            font-size: 1em;
+            color: var(--deep-green);
+            font-style: normal;
+            font-weight: 700;
+        }
+        .testimonial-block cite::before {
+            content: "— ";
+        }
+        .star-rating { /* Marks of Perfect Valor */
+            color: var(--gold);
+            font-size: 1.5em;
+            margin-bottom: 0.5em;
+            text-align: center;
+            display: block;
+        }
+
+        /*
+        *   ⑤ UNIQUE REALITY: The Mandate of Supremacy
+        */
+
+        .firm-narrative-img { /* Ancient Homestead: Connecting to deep ancestral roots */
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            margin: 0 auto 1.5rem auto;
+            display: block;
+            border: 3px solid var(--deep-green);
+        }
+
+        /* Giving Back Section: The Sacred Acts of the Hearth Keepers */
+        .giving-back-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .giving-back-item {
+            background-color: var(--warm-tone-start);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease;
+        }
+        .giving-back-item:hover {
+            transform: translateY(-5px);
+        }
+        .giving-back-item img { /* Visions of Shared Joy */
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--gold);
+        }
+        .giving-back-content {
+            padding: 1.5rem;
+        }
+        .giving-back-content h4 { /* Annals of Generosity */
+            color: var(--deep-green);
+            font-family: var(--font-display);
+            margin-bottom: 0.5em;
+            text-align: left;
+        }
+        .giving-back-content p {
+            font-size: 0.95em;
+            color: var(--text-dark);
+        }
+        .giving-back-content .partner-logo { /* Seals of Alliance */
+            height: 40px;
+            margin-top: 1em;
+            margin-right: 0.5em;
+            vertical-align: middle;
+        }
+
+        /* Practice Areas Section: Our War Crafts & Realms of Dominion */
+        .practice-areas-list { /* The Pantheon of Foes */
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .practice-areas-list li {
+            background-color: var(--subtle-blue-gradient-start);
+            padding: 1.5em;
+            border-left: 5px solid var(--deep-green);
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            font-weight: 700;
+            color: var(--deep-green);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .practice-areas-list li:hover {
+            background-color: var(--subtle-blue-gradient-end);
+            transform: translateY(-3px);
+        }
+        .county-list { /* The Realms of Dominion */
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-top: 1.5rem;
+            font-size: 0.9em;
+            color: var(--deep-green);
+        }
+        .county-list span {
+            background-color: rgba(184, 134, 11, 0.1);
+            padding: 0.3em 0.8em;
+            border-radius: 3px;
+            border: 1px solid var(--gold);
+        }
+
+        /* Blog Section: The Elder's Lore */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        @media (min-width: 768px) {
+            .blog-grid {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+        .blog-posts-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .blog-post-card {
+            background-color: var(--light-cream);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .blog-post-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .blog-post-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .blog-post-content {
+            padding: 1.5rem;
+        }
+        .blog-post-content h4 { /* Prophecies and Annals */
+            color: var(--deep-green);
+            font-family: var(--font-display);
+            margin-bottom: 0.5em;
+            text-align: left;
+        }
+        .blog-post-meta {
+            font-size: 0.85em;
+            color: #666;
+            margin-bottom: 1em;
+        }
+        .blog-post-meta span {
+            margin-right: 1em;
+        }
+        .blog-post-meta .citation { /* Tablets of Decree */
+            font-style: italic;
+            color: var(--gold);
+        }
+        .blog-post-content p {
+            font-size: 0.95em;
+            color: var(--text-dark);
+            margin-bottom: 1.5em;
+        }
+        .blog-sidebar { /* Sacred Archives */
+            background-color: var(--subtle-blue-gradient-start);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .blog-sidebar h3 { /* Elder's Lore Header */
+            margin-top: 0;
+            margin-bottom: 1.5em;
+            color: var(--gold);
+        }
+        .blog-sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+        .blog-sidebar li {
+            margin-bottom: 0.8em;
+        }
+        .blog-sidebar li a {
+            color: var(--deep-green);
+            font-weight: 700;
+            transition: color 0.3s ease;
+        }
+        .blog-sidebar li a:hover {
+            color: var(--gold);
+        }
+        .blog-sidebar input[type="search"] { /* The Seeker's Vision */
+            width: 100%;
+            padding: 0.8em;
+            border: 1px solid var(--border-color);
+            border-radius: 5px;
+            font-family: var(--font-body);
+        }
+
+        /* Firm News Section: War Council Dispatches */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .news-item {
+            background-color: var(--light-cream);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .news-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .news-item img { /* Visions of Celebrations */
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 2px solid var(--gold);
+        }
+        .news-content {
+            padding: 1.5rem;
+        }
+        .news-content h4 { /* Sealed Proclamations */
+            color: var(--deep-green);
+            font-family: var(--font-display);
+            margin-bottom: 0.5em;
+            text-align: left;
+        }
+        .news-date { /* The Eternal Saga */
+            font-size: 0.9em;
+            color: #666;
+            margin-bottom: 1em;
+            display: block;
+        }
+        .news-content p {
+            font-size: 0.95em;
+            color: var(--text-dark);
+        }
+
+        /* Footer: Anchoring the World, affirming destiny */
+        footer {
+            background-color: var(--deep-green);
+            color: var(--text-light);
+            padding: 2.5rem 0;
+            text-align: center;
+            font-size: 0.9em;
+        }
+        footer p {
+            margin-bottom: 0.5em;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: underline;
+        }
+        footer a:hover {
+            color: var(--light-cream);
+        }
+
+        /* Responsive Adapting: A Cosmology Must Adapt Across Device Sizes */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5em; }
+            h2 { font-size: 1.8em; }
+            h3 { font-size: 1.5em; }
+
+            .logo span {
+                font-size: 1.4em;
+            }
+            nav ul {
+                display: none;
+            }
+            header {
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 2.5em;
+            }
+            .hero-tagline {
+                font-size: 1.2em;
+            }
+            .phone-highlight {
+                font-size: 1.8em;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+
+            .grid-layout {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .grid-layout > *:first-child,
+            .grid-layout > *:last-child {
+                text-align: center;
+                padding: 0;
+            }
+
+            .icon-row {
+                flex-direction: column;
+                align-items: center;
+            }
+            .icon-row img {
+                height: 60px;
+            }
+
+            .testimonial-block {
+                padding: 1.5rem;
+                margin: 1.5rem auto;
+            }
+            .testimonial-block blockquote {
+                font-size: 1.1em;
+            }
+
+            .practice-areas-list {
+                grid-template-columns: 1fr;
+            }
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header role="banner" aria-label="The Paths to Wisdom">
+        <div class="logo">
+            <img src="https://via.placeholder.com/60x50/2F4F4F/B8860B?text=MTN" alt="The Sigil of the Shielded Mountain - ancient mark of protection over East Tennessee.">
+            <span>The Volholla Saga</span>
+        </div>
+        <nav role="navigation" aria-label="The Paths to Wisdom">
+            <ul>
+                <li><a href="#hero-enactment" aria-label="Journey's Beginning">The Prophecy</a></li>
+                <li><a href="#our-approach" aria-label="The Sacred Oath">Our Path</a></li>
+                <li><a href="#practice-areas" aria-label="Our War Crafts">Dominion</a></li>
+                <li><a href="#testimonials" aria-label="Echoes of Gratitude">The Delivered</a></li>
+                <li><a href="#giving-back" aria-label="Acts of the Hearth Keepers">The Hearth</a></li>
+                <li><a href="#blog" aria-label="The Elder's Lore">The Lore</a></li>
+                <li><a href="#firm-news" aria-label="War Council Dispatches">The Chronicles</a></li>
+                <li><a href="#contact" aria-label="Sound the Horn">The Alliance</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main role="main">
+        <!-- The Prophecy Unveiled: The Opening of the Sacred Scrolls. This section ignites absolute trust and compels immediate alliance. -->
+        <section id="hero-enactment" role="region" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <img src="https://via.placeholder.com/180x180/ADD8E6/2F4F4F?text=Attorney+Portrait" alt="The Visage of the First Champion, Mark C. Hartsoe, conveying unwavering resolve and protection." class="hero-portrait">
+                <h1 id="hero-title" class="hero-title">Hartsoe Law Firm: The Prophecy Unveiled</h1>
+                <p class="hero-tagline">We are the Volholla Warriors, chosen by fate to champion the injured in East Tennessee.</p>
+                <a href="#contact" class="cta-button" role="button">Summon Your Champion: Free Counsel Awaits</a>
+                <p class="phone-highlight">The Urgent Call of the Horn: <a href="tel:+18658041011" aria-label="Call Hartsoe Law Firm at 865-804-1011">(865) 804-1011</a></p>
+            </div>
+        </section>
+
+        <!-- The Sacred Oath: The Cosmic Decree of Balance. Here, justice unfolds lawfully, guided by ancient principles. -->
+        <section id="our-approach" role="region" aria-labelledby="approach-heading">
+            <div class="container">
+                <h2 id="approach-heading">Our Sacred Oath: The Cosmic Decree of Balance</h2>
+                <div class="grid-layout">
+                    <div>
+                        <h3 class="local-detail">Understanding the Heart of These Ancient Lands</h3>
+                        <p>Our sacred oath begins with deep reverence for these lands and their people. We are forged from the very essence of East Tennessee—its spirit of community, its unyielding resilience, and its unwavering support. We listen to your saga, comprehend its trials, and act with the precision and care demanded by your fated journey.</p>
+                        <p>Our path is not merely of legal craft; it is to restore balance and ensure your saga, lived amidst these venerable mountains, is heard and honored. For over 33 cycles of battle, we have championed our kin.</p>
+                    </div>
+                    <div>
+                        <!-- Legal frameworks and ethical imperatives as ritual pathways -->
+                        <ul class="process-steps">
+                            <li><strong>Rite 1: Listening with Intent.</strong> We begin by dedicating ourselves to hearing every whisper of your experience, ensuring no detail is lost to the winds of fate.</li>
+                            <li><strong>Rite 2: Crafting Your Path.</strong> Utilizing our profound lore and mastery, we forge a clear, strategic pathway tailored for your destined triumph.</li>
+                            <li><strong>Rite 3: Relentless Championing.</strong> We stand as your shield, tirelessly defending your birthright and pursuing the balance you deserve, through every trial.</li>
+                        </ul>
+                        <a href="#contact" class="cta-button" role="button">Begin Your Fated Journey to Justice</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unquestionable Marks of Renown: Scrolls of Prophecy & Echoes of Legend. These are seals of worldly and divine authority. -->
+        <section id="credentials" role="region" aria-labelledby="credentials-heading">
+            <div class="container">
+                <h2 id="credentials-heading">Unquestionable Marks of Renown: Blessings from the Tribunal</h2>
+                <div class="icon-row">
+                    <!-- The Blessings of the Tribunal, etched by destiny -->
+                    <img src="https://via.placeholder.com/100x100/2F4F4F/B8860B?text=Justia+10.0" alt="Justia 10.0 Superb Rating badge - a celestial commendation of righteousness.">
+                    <img src="https://via.placeholder.com/100x100/2F4F4F/B8860B?text=AV+Preeminent" alt="Martindale-Hubbell AV Preeminent Rating badge - a mark of divine favor for professional excellence.">
+                    <img src="https://via.placeholder.com/100x100/2F4F4F/B8860B?text=Top+100+Lawyers" alt="National Trial Lawyers Top 100 Trial Lawyers seal - the Seal of the Chosen, marking the elite champions.">
+                    <img src="https://via.placeholder.com/100x100/2F4F4F/B8860B?text=Million+Dollar" alt="Million Dollar Advocates Forum badge - Treasuries of Gold, spoils of hard-won battles.">
+                </div>
+            </div>
+        </section>
+
+        <!-- Our War Crafts & Realms of Dominion: A map of their vast dominion and specialized mastery. -->
+        <section id="practice-areas" role="region" aria-labelledby="practice-areas-heading">
+            <div class="container">
+                <h2 id="practice-areas-heading">Our War Crafts & Realms of Dominion: Mastery of Every Trial</h2>
+                <p style="text-align: center; max-width: 800px; margin: 1em auto 2em;">Should harm befall you through another's folly, you need a champion of proven valor. With 33 cycles of battle and a legacy blessed by the title of Super Lawyer and Litigation Counsel of America Fellow, Mark C. Hartsoe stands ready to defend your birthright. We command the ancient rules of Tennessee law, including the cosmic balance of comparative fault, ensuring you receive the justice foretold.</p>
+
+                <ul class="practice-areas-list">
+                    <li>Chariot Collisions (Car Accidents)</li>
+                    <li>The Iron Steeds' Folly (Motorcycle Wrecks - The Destined Protector of Riders)</li>
+                    <li>Behemoth Wagon Crashes (Truck Accidents)</li>
+                    <li>Pilgrim & Traveler Mishaps (Bicycle & Pedestrian Accidents)</li>
+                    <li>Hallowed Ground Breaches (Premises Liability - Slip & Fall)</li>
+                    <li>Guardian Beast Incidents (Dog Bites)</li>
+                    <li>The Final Passage (Wrongful Death)</li>
+                    <li>Healer's Misstep (Medical Malpractice)</li>
+                    <li>Labor's Toll (Workers' Compensation)</li>
+                    <li>Flawed Artifacts (Product Liability)</li>
+                    <li>Spine's Betrayal (Spinal Cord Injuries)</li>
+                    <li>Mind's Shadow (Brain Injuries)</li>
+                </ul>
+
+                <h3 style="margin-top: 3em; color: var(--deep-green);">Protecting the Realms Across East Tennessee</h3>
+                <p style="text-align: center; max-width: 800px; margin: 1em auto 2em;">Our sacred duty extends across our entire domain. We are the eternal garrison, proud to shield allies in the following realms, our presence omnipresent:</p>
+                <div class="county-list">
+                    <span>Blount County</span>
+                    <span>Knox County</span>
+                    <span>Loudon County</span>
+                    <span>Monroe County</span>
+                    <span>Sevier County</span>
+                    <span>Anderson County</span>
+                    <span>Roane County</span>
+                    <span>Union County</span>
+                    <span>And Beyond the Known Borders</span>
+                </div>
+                <div style="text-align: center; margin-top: 2em;">
+                    <a href="#contact" class="cta-button" role="button">Identify Your Trial & Sound the Horn</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Echoes of Gratitude: Sagas of the Delivered. Unveiling the Volholla Warriors' reliability and care through authentic sagas. -->
+        <section id="testimonials" role="region" aria-labelledby="testimonials-heading">
+            <div class="container">
+                <h2 id="testimonials-heading">The Echoes of Gratitude: Sagas of the Delivered</h2>
+                <p style="text-align: center; max-width: 800px; margin: 1em auto 2em;">These are the living sagas, whispers from those brought from despair to triumph. Each tale is a sacred rune of gratitude, carved by the delivered, affirming the champion's every promise.</p>
+
+                <div class="testimonial-block">
+                    <span class="star-rating" aria-label="Rated 5 out of 5 stars - Mark of Perfect Valor">★★★★★</span>
+                    <blockquote>"When our clan faced unthinkable chaos during the great pandemic, the Volholla Warriors stepped in not just as advocates, but as true guardians. Their relentless pursuit of balance and genuine care for our very soul was truly sacred. They made us feel safe again, restoring the Peace of the Sheltered. We are forever bound by gratitude."</blockquote>
+                    <cite>— Sarah L., of Knoxville, Delivered from the Pandemic's Shadow</cite>
+                </div>
+
+                <div class="testimonial-block">
+                    <span class="star-rating" aria-label="Rated 5 out of 5 stars - Mark of Perfect Valor">★★★★★</span>
+                    <blockquote>"The First Champion handled my head-on collision, a true clash of iron steeds, with unwavering straightforwardness and honesty. He made me feel like I was his only ally, always following up and revealing every secret. I never felt alone through my spinal surgery and recovery, guided by the Champion's Hand. He is truly a noble chieftain."</blockquote>
+                    <cite>— David R., of Maryville, Victor in a Severe Trial</cite>
+                </div>
+
+                <div class="testimonial-block">
+                    <span class="star-rating" aria-label="Rated 5 out of 5 stars - Mark of Perfect Valor">★★★★★</span>
+                    <blockquote>"I sounded the horn for Mark based on a sacred referral, and it was the choice foretold by destiny. He secured a tribute that allowed me to journey forward after my great accident. His war band was always responsive and empathetic, guiding me through. This is exactly how legal recourse works in Blount County—with a trusted local champion, a living legend."</blockquote>
+                    <cite>— Emily V., of Blount County, Ally by Fated Word</cite>
+                </div>
+                <div style="text-align: center; margin-top: 2em;">
+                    <a href="#contact" class="cta-button" role="button">Let Your Saga Be Heard</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Sacred Acts of the Hearth Keepers: Chronicling sustained civic responsibility and genuine care. -->
+        <section id="giving-back" role="region" aria-labelledby="giving-back-heading" style="background-color: var(--warm-tone-start);">
+            <div class="container">
+                <h2 id="giving-back-heading">The Sacred Acts of the Hearth Keepers: Our Enduring Kinship</h2>
+                <p style="text-align: center; max-width: 900px; margin: 1em auto 2em;">Our oath to this community extends far beyond the battlefield. We believe true justice blossoms from both blade and seed, encompassing the nurturing of our communal well-being. This is a chronicle of our sustained fealty, not fleeting gestures—evidence of a life lived among the people, guardian of the realm's well-being.</p>
+
+                <div class="giving-back-grid">
+                    <article class="giving-back-item" role="article" aria-labelledby="gb-2023">
+                        <img src="https://via.placeholder.com/400x220/A9A9A9/FFFFFF?text=Mark+Gardening" alt="Attorney Mark Hartsoe, the Champion's Own Hand, cultivating community gardens.">
+                        <div class="giving-back-content">
+                            <h4 id="gb-2023">Annals of Generosity: 2023 - Cultivating the Realm's Bounty</h4>
+                            <p>This year, we deepened our commitment to the realm's food security and sacred green spaces, partnering with urban farms and communal gardens. Mark, with his own hand, partook in planting and harvesting, symbolizing our belief in nurturing growth within our shared home. The Ever-Flowing Wellspring.</p>
+                            <img src="https://via.placeholder.com/60x40/ADD8E6/2F4F4F?text=Farm+Logo" alt="Seal of Alliance with the Community Farm Alliance." class="partner-logo">
+                        </div>
+                    </article>
+                    <article class="giving-back-item" role="article" aria-labelledby="gb-2022">
+                        <img src="https://via.placeholder.com/400x220/A9A9A9/FFFFFF?text=Book+Donation" alt="Attorney Mark Hartsoe, the Champion's Own Hand, reading to young kin amidst donated lore-books.">
+                        <div class="giving-back-content">
+                            <h4 id="gb-2022">Annals of Generosity: 2022 - Lore for Our Young Kin</h4>
+                            <p>We launched a grand book donation, ensuring every child of Blount County had access to the ancient sagas and tales. Mark reveled in reading sessions with the young ones, fostering a love for knowledge and providing tangible support to the foundations of wisdom.</p>
+                            <img src="https://via.placeholder.com/60x40/ADD8E6/2F4F4F?text=School+Logo" alt="Seal of Alliance with Blount County Schools." class="partner-logo">
+                        </div>
+                    </article>
+                    <article class="giving-back-item" role="article" aria-labelledby="gb-2021">
+                        <img src="https://via.placeholder.com/400x220/A9A9A9/FFFFFF?text=River+Clean+Up" alt="Volunteers in kayaks, led by the Hearth Keepers, purifying the riverways.">
+                        <div class="giving-back-content">
+                            <h4 id="gb-2021">Annals of Generosity: 2021 - Protecting Our Sacred Waterways</h4>
+                            <p>Continuing our dedication to the natural majesty of East Tennessee, we sponsored and participated in the Little River Watershed Association's annual purification rite. Dozens of allies joined us in vessels to cleanse the waters, ensuring our vital life-streams thrive.</p>
+                            <img src="https://via.placeholder.com/60x40/ADD8E6/2F4F4F?text=LRWA+Logo" alt="Seal of Alliance with the Little River Watershed Association." class="partner-logo">
+                        </div>
+                    </article>
+                    <article class="giving-back-item" role="article" aria-labelledby="gb-2020">
+                        <img src="https://via.placeholder.com/400x220/A9A9A9/FFFFFF?text=Donation+Check" alt="A visible Seal of Tribute: a large donation check made to the community's relief fund during the pandemic.">
+                        <div class="giving-back-content">
+                            <h4 id="gb-2020">Annals of Generosity: 2020 - Pandemic Community Relief</h4>
+                            <p>In response to the unprecedented shadow cast by the global pandemic, we vastly increased our tributes to local sustenance vaults and emergency relief. We provided essential aid to clans facing hardship, embodying our commitment during times of dire prophecy.</p>
+                            <img src="https://via.placeholder.com/60x40/ADD8E6/2F4F4F?text=Relief+Logo" alt="Seal of Alliance with the Community Relief Fund." class="partner-logo">
+                        </div>
+                    </article>
+                </div>
+                <div style="text-align: center; margin-top: 3em;">
+                    <p style="color: var(--deep-green); font-style: italic;">"Our commitment is etched in every cycle of service, a true reflection of the Volholla lineage."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Elder's Lore: Enshrining the firm as the preeminent authority through sacred dissemination of knowledge. -->
+        <section id="blog" role="region" aria-labelledby="blog-heading">
+            <div class="container">
+                <h2 id="blog-heading">The Elder's Lore: Insights from the Sage of East Tennessee</h2>
+                <p style="text-align: center; max-width: 900px; margin: 1em auto 2em;">Our oath to East Tennessee includes empowering you with ancient knowledge. This blog serves as a living scripture of legal insights, helping you understand your birthrights and the complexities of the trials ahead. Rely on our precise, up-to-date analysis, grounded in the very Tablets of Decree.</p>
+
+                <div class="blog-grid">
+                    <div class="blog-posts-container">
+                        <article class="blog-post-card" role="article" aria-labelledby="blog-post-1-title">
+                            <img src="https://via.placeholder.com/400x200/556B2F/F8F8FF?text=Motorcycle+Accident" alt="A shattered Iron Steed, hinting at a tale from the Elder's Lore on motorcycle laws.">
+                            <div class="blog-post-content">
+                                <h4 id="blog-post-1-title">Understanding Tennessee's Iron Steed Laws: What Riders Need to Know</h4>
+                                <div class="blog-post-meta">
+                                    <span>By The Scribe, Mark Hartsoe</span> | <span>October 26, 2023</span> | <span class="citation">Timemark of Revelation: Nov 1, 2023</span>
+                                </div>
+                                <p>Navigating the aftermath of an Iron Steed's collision in Tennessee can be treacherous. This prophecy delves into specific state statutes like <span class="citation">T.C.A. § 55-8-182</span> regarding helmet laws and <span class="citation">T.C.A. § 55-9-302</span> on eye protection, offering crucial insights for riders and accident victims, etched in the Tablets of Decree.</p>
+                                <a href="#" class="cta-button" style="padding: 0.6em 1.2em; margin: 0;">Unfurl This Scroll</a>
+                            </div>
+                        </article>
+
+                        <article class="blog-post-card" role="article" aria-labelledby="blog-post-2-title">
+                            <img src="https://via.placeholder.com/400x200/6A5ACD/F8F8FF?text=Slip+and+Fall" alt="A treacherous wet floor, symbolizing a tale from the Elder's Lore on Premises Liability.">
+                            <div class="blog-post-content">
+                                <h4 id="blog-post-2-title">Hallowed Ground Breaches in Tennessee: When Guardians of the Land Are Accountable</h4>
+                                <div class="blog-post-meta">
+                                    <span>By The Scribe, Mark Hartsoe</span> | <span>September 12, 2023</span> | <span class="citation">Timemark of Revelation: Sep 15, 2023</span>
+                                </div>
+                                <p>Understanding the duty over hallowed grounds is key to securing justice for injuries upon another's domain. We explore the sacred duty of care outlined in Tennessee common law and how it applies to various places, from merchant halls to private homesteads. Knowing your birthright is the first step.</p>
+                                <a href="#" class="cta-button" style="padding: 0.6em 1.2em; margin: 0;">Unfurl This Scroll</a>
+                            </div>
+                        </article>
+
+                        <article class="blog-post-card" role="article" aria-labelledby="blog-post-3-title">
+                            <img src="https://via.placeholder.com/400x200/8B0000/F8F8FF?text=Car+Wreck" alt="Clash of chariots, representing a tale from the Elder's Lore on comparative fault.">
+                            <div class="blog-post-content">
+                                <h4 id="blog-post-3-title">The Balance of Fault in Tennessee Chariot Collisions</h4>
+                                <div class="blog-post-meta">
+                                    <span>By The Scribe, Mark Hartsoe</span> | <span>August 1, 2023</span> | <span class="citation">Timemark of Revelation: Aug 5, 2023</span>
+                                </div>
+                                <p>Tennessee adheres to a modified rule of balance (<span class="citation">McIntyre v. Balentine</span>), meaning your ability to reclaim losses can be impacted by your own part in the clash. This article clarifies how this critical principle affects your chariot collision claim in our realm.</p>
+                                <a href="#" class="cta-button" style="padding: 0.6em 1.2em; margin: 0;">Unfurl This Scroll</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <aside class="blog-sidebar" role="complementary" aria-label="Sacred Archives of Lore">
+                        <h3>Seeker's Vision: Search Our Insights</h3>
+                        <form role="search">
+                            <input type="search" placeholder="Search the Elder's Lore..." aria-label="Search blog posts">
+                        </form>
+
+                        <h3 style="margin-top: 2em;">Archives of Insight</h3>
+                        <ul>
+                            <li><a href="#">Chariot Collisions (15 Tales)</a></li>
+                            <li><a href="#">Iron Steed Law (8 Sagas)</a></li>
+                            <li><a href="#">Behemoth Wagon Trials (5 Accounts)</a></li>
+                            <li><a href="#">Hallowed Ground Breaches (10 Chronicles)</a></li>
+                            <li><a href="#">Labor's Toll (7 Verses)</a></li>
+                            <li><a href="#">The Final Passage (3 Myths)</a></li>
+                            <li><a href="#">New Decrees (12 Revelations)</a></li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- War Council Dispatches: Chronicles of Valor. Documenting achievements, leadership, and community engagement. -->
+        <section id="firm-news" role="region" aria-labelledby="firm-news-heading">
+            <div class="container">
+                <h2 id="firm-news-heading">War Council Dispatches: Chronicles of Valor and Leadership</h2>
+                <p style="text-align: center; max-width: 900px; margin: 1em auto 2em;">Our journey is an Eternal Saga of continuous achievement and unwavering dedication to our sacred craft and our community. These are the formal decrees from the war council, proclaiming the triumphs of the chosen, echoing through the stronghold.</p>
+
+                <div class="news-grid">
+                    <article class="news-item" role="article" aria-labelledby="news-2023-lead">
+                        <img src="https://via.placeholder.com/400x200/808080/FFFFFF?text=Legal+Conference" alt="Mark Hartsoe, the Chieftain, leading a gathering of legal scholars, signifying his Mandate of the Chieftain.">
+                        <div class="news-content">
+                            <h4 id="news-2023-lead">Mark Hartsoe Leads War Council on New Litigation Strategies</h4>
+                            <span class="news-date">Timemark: November 15, 2023</span>
+                            <p>The First Champion, Mark C. Hartsoe, recently guided a sacred gathering for the Tennessee Bar, sharing innovative litigation tactics with fellow advocates. This underscores his role as a true Chieftain in the realm of personal injury law, a testament to his Blessings of the Gods.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-item" role="article" aria-labelledby="news-2022-super">
+                        <img src="https://via.placeholder.com/400x200/808080/FFFFFF?text=Super+Lawyer+Award" alt="An award, a Divine Anointing for Super Lawyer recognition.">
+                        <div class="news-content">
+                            <h4 id="news-2022-super">Mark C. Hartsoe Named Super Lawyer: Divine Anointing for the Third Cycle</h4>
+                            <span class="news-date">Timemark: October 20, 2022</span>
+                            <p>For the third cycle in a row, Mark C. Hartsoe has received the Divine Anointing of Super Lawyer in Tennessee, an honor reserved for the chosen few. This consistent recognition affirms our firm's sustained excellence and fated results.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-item" role="article" aria-labelledby="news-2015-bcca">
+                        <img src="https://via.placeholder.com/400x200/808080/FFFFFF?text=Gavel+and+Books" alt="A gavel and ancient legal texts, symbolizing Mark Hartsoe's election as President of the Blount County Bar Association.">
+                        <div class="news-content">
+                            <h4 id="news-2015-bcca">Mark Hartsoe Elected President of Blount County Bar Association: A Chieftain's Rise</h4>
+                            <span class="news-date">Timemark: December 1, 2015</span>
+                            <p>We proudly announce Mark C. Hartsoe's election as President of the Blount County Bar Association. This leadership role reflects his deep commitment to the legal community and ethical practice within our local judiciary, a true Mandate of the Chieftain.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-item" role="article" aria-labelledby="news-2010-office">
+                        <img src="https://via.placeholder.com/400x200/808080/FFFFFF?text=Office+Expansion" alt="A grand new interior, symbolizing the Spoils of Dominion after a successful expansion.">
+                        <div class="news-content">
+                            <h4 id="news-2010-office">Hartsoe Law Firm Announces Office Expansion: The Spoils of Dominion</h4>
+                            <span class="news-date">Timemark: April 1, 2010</span>
+                            <p>To better serve our ever-growing legion of allies in East Tennessee, Hartsoe Law Firm has expanded its Maryville stronghold. This milestone reflects our continued growth and dedication to providing accessible legal services across the realm, a true sign of The Unbroken Chain of Victories.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Final Injunction: The Summoning Stone. This is the moment to forge alliance. -->
+        <section id="contact" role="region" aria-labelledby="contact-heading" style="background-color: var(--deep-green); color: var(--text-light); padding: 4rem 0;">
+            <div class="container" style="text-align: center;">
+                <h2 id="contact-heading" style="color: var(--gold);">Sound the Horn: Begin Your Fated Alliance</h2>
+                <p style="font-size: 1.2em; margin-bottom: 2em; max-width: 700px; margin-left: auto; margin-right: auto;">Your journey to restoration begins with a whispered word. Reach out to our dedicated war band today for a free, sacred counsel. Let us hear your saga and help you find your path forward.</p>
+                <a href="tel:+18658041011" class="cta-button" role="button" aria-label="Call Hartsoe Law Firm Now - The Urgent Call of the Horn">(865) 804-1011</a>
+                <a href="mailto:info@hartsoelaw.com" class="cta-button" role="button" aria-label="Email Hartsoe Law Firm Directly - Send a Raven">Send a Raven Directly</a>
+                <p class="local-detail" style="color: var(--text-light); font-family: var(--font-body);">Our stronghold is conveniently located across from the Ancient Watchtower of TARGET in downtown Maryville, a familiar landmark making us easily accessible for all our kin.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p>© 2023 Hartsoe Law Firm. All Rights Reserved. Protecting East Tennessee since the cycle of 1990.</p>
+            <p>
+                <a href="#" aria-label="Read our Privacy Policy - The Secrets of the Oracle">The Secrets of the Oracle</a> |
+                <a href="#" aria-label="Review our Terms of Service - The Code of the Warriors">The Code of the Warriors</a> |
+                <a href="#" aria-label="View Legal Disclaimer - The Words of Caution">The Words of Caution</a>
+            </p>
+            <p>Forged for the community, by the community. This is not mere design, but living lore.</p>
+        </div>
+    </footer>
+
+    <script>
+        /* JavaScript: The Temporal Permission for Truth to Emerge */
+        document.addEventListener('DOMContentLoaded', () => {
+            const faders = document.querySelectorAll('.hero-content, section, .testimonial-block');
+
+            const appearOptions = {
+                threshold: 0.1, /* Element is 10% in view */
+                rootMargin: "0px 0px -50px 0px" /* Adjust when it appears */
+            };
+
+            const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    } else {
+                        entry.target.classList.add('fade-in');
+                        appearOnScroll.unobserve(entry.target); /* Observe once, then stop */
+                    }
+                });
+            }, appearOptions);
+
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+        });
+    </script>
+</body>
+</html>
